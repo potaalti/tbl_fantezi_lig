@@ -16,69 +16,54 @@
    "yayin": "HT SPOR"
   },
   {
-   "id": 346008,
-   "lig": "tbl",
-   "hafta": 13,
-   "tarih": "2026-11-28T15:30:00",
-   "durum": "canli",
-   "ev": "GÖZTEPE ISONEM",
-   "dep": "YALOVA HAREM SPOR",
-   "evSkor": "42",
-   "depSkor": "45",
-   "salon": "Altındağ Atatürk Spor Kompleksi",
-   "yayin": "HT SPOR",
-   "canliDurum": {
-    "periyot": 2,
-    "saat": "00:00",
-    "uzatma": false
-   }
-  },
-  {
    "id": 346012,
    "lig": "tbl",
    "hafta": 13,
    "tarih": "2026-11-28T15:30:00",
-   "durum": "canli",
+   "durum": "bitti",
    "ev": "iLab BASKETBOL",
    "dep": "DARÜŞŞAFAKA",
-   "evSkor": "46",
-   "depSkor": "44",
+   "evSkor": "79",
+   "depSkor": "102",
    "salon": "Beşiktaş Akatlar Spor Kompleksi",
-   "yayin": "Youtube / TBF TV",
-   "canliDurum": {
-    "periyot": 2,
-    "saat": "00:00",
-    "uzatma": false
-   }
+   "yayin": "Youtube / TBF TV"
+  },
+  {
+   "id": 346008,
+   "lig": "tbl",
+   "hafta": 13,
+   "tarih": "2026-11-28T15:30:00",
+   "durum": "bitti",
+   "ev": "GÖZTEPE ISONEM",
+   "dep": "YALOVA HAREM SPOR",
+   "evSkor": "92",
+   "depSkor": "85",
+   "salon": "Altındağ Atatürk Spor Kompleksi",
+   "yayin": "HT SPOR"
   },
   {
    "id": 346010,
    "lig": "tbl",
    "hafta": 13,
    "tarih": "2026-11-28T16:00:00",
-   "durum": "canli",
+   "durum": "bitti",
    "ev": "MERSİN SPOR",
    "dep": "CEDİ OSMAN BASKETBOL",
-   "evSkor": "16",
-   "depSkor": "31",
+   "evSkor": "71",
+   "depSkor": "101",
    "salon": "Servet Tazegül Spor Salonu",
-   "yayin": "Youtube / TBF TV",
-   "canliDurum": {
-    "periyot": 2,
-    "saat": "07:37",
-    "uzatma": false
-   }
+   "yayin": "Youtube / TBF TV"
   },
   {
    "id": 346011,
    "lig": "tbl",
    "hafta": 13,
    "tarih": "2026-11-28T16:30:00",
-   "durum": "oynanmadi",
+   "durum": "bitti",
    "ev": "GAZİANTEP BASKETBOL",
    "dep": "FENERBAHÇE GELİŞİM",
-   "evSkor": null,
-   "depSkor": null,
+   "evSkor": "88",
+   "depSkor": "52",
    "salon": "Kamil Ocak Spor Salonu",
    "yayin": "Youtube / TBF TV"
   },
@@ -87,11 +72,11 @@
    "lig": "tbl",
    "hafta": 13,
    "tarih": "2026-11-28T18:00:00",
-   "durum": "oynanmadi",
+   "durum": "bitti",
    "ev": "BÜYÜKÇEKMECE BASKETBOL",
    "dep": "FİNALSPOR",
-   "evSkor": null,
-   "depSkor": null,
+   "evSkor": "74",
+   "depSkor": "75",
    "salon": "Gazanfer Bilge Spor Salonu",
    "yayin": "Youtube / TBF TV"
   },
@@ -100,11 +85,11 @@
    "lig": "tbl",
    "hafta": 13,
    "tarih": "2026-11-28T18:00:00",
-   "durum": "oynanmadi",
+   "durum": "bitti",
    "ev": "MKE ANKARAGÜCÜ",
    "dep": "TED ANKARA KOLEJLİLER",
-   "evSkor": null,
-   "depSkor": null,
+   "evSkor": "88",
+   "depSkor": "80",
    "salon": "Mamak Belediyesi Hidayet Türkoğlu Spor Salonu",
    "yayin": "Youtube / TBF TV"
   },

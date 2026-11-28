@@ -15,69 +15,54 @@
    "yayin": "HT SPOR"
   },
   {
-   "id": 346008,
-   "lig": "tbl",
-   "hafta": 13,
-   "tarih": "2026-11-28T15:30:00",
-   "durum": "canli",
-   "ev": "GÖZTEPE ISONEM",
-   "dep": "YALOVA HAREM SPOR",
-   "evSkor": "42",
-   "depSkor": "45",
-   "salon": "Altındağ Atatürk Spor Kompleksi",
-   "yayin": "HT SPOR",
-   "canliDurum": {
-    "periyot": 2,
-    "saat": "00:00",
-    "uzatma": false
-   }
-  },
-  {
    "id": 346012,
    "lig": "tbl",
    "hafta": 13,
    "tarih": "2026-11-28T15:30:00",
-   "durum": "canli",
+   "durum": "bitti",
    "ev": "iLab BASKETBOL",
    "dep": "DARÜŞŞAFAKA",
-   "evSkor": "46",
-   "depSkor": "44",
+   "evSkor": "79",
+   "depSkor": "102",
    "salon": "Beşiktaş Akatlar Spor Kompleksi",
-   "yayin": "Youtube / TBF TV",
-   "canliDurum": {
-    "periyot": 2,
-    "saat": "00:00",
-    "uzatma": false
-   }
+   "yayin": "Youtube / TBF TV"
+  },
+  {
+   "id": 346008,
+   "lig": "tbl",
+   "hafta": 13,
+   "tarih": "2026-11-28T15:30:00",
+   "durum": "bitti",
+   "ev": "GÖZTEPE ISONEM",
+   "dep": "YALOVA HAREM SPOR",
+   "evSkor": "92",
+   "depSkor": "85",
+   "salon": "Altındağ Atatürk Spor Kompleksi",
+   "yayin": "HT SPOR"
   },
   {
    "id": 346010,
    "lig": "tbl",
    "hafta": 13,
    "tarih": "2026-11-28T16:00:00",
-   "durum": "canli",
+   "durum": "bitti",
    "ev": "MERSİN SPOR",
    "dep": "CEDİ OSMAN BASKETBOL",
-   "evSkor": "16",
-   "depSkor": "31",
+   "evSkor": "71",
+   "depSkor": "101",
    "salon": "Servet Tazegül Spor Salonu",
-   "yayin": "Youtube / TBF TV",
-   "canliDurum": {
-    "periyot": 2,
-    "saat": "07:37",
-    "uzatma": false
-   }
+   "yayin": "Youtube / TBF TV"
   },
   {
    "id": 346011,
    "lig": "tbl",
    "hafta": 13,
    "tarih": "2026-11-28T16:30:00",
-   "durum": "oynanmadi",
+   "durum": "bitti",
    "ev": "GAZİANTEP BASKETBOL",
    "dep": "FENERBAHÇE GELİŞİM",
-   "evSkor": null,
-   "depSkor": null,
+   "evSkor": "88",
+   "depSkor": "52",
    "salon": "Kamil Ocak Spor Salonu",
    "yayin": "Youtube / TBF TV"
   },
@@ -86,11 +71,11 @@
    "lig": "tbl",
    "hafta": 13,
    "tarih": "2026-11-28T18:00:00",
-   "durum": "oynanmadi",
+   "durum": "bitti",
    "ev": "BÜYÜKÇEKMECE BASKETBOL",
    "dep": "FİNALSPOR",
-   "evSkor": null,
-   "depSkor": null,
+   "evSkor": "74",
+   "depSkor": "75",
    "salon": "Gazanfer Bilge Spor Salonu",
    "yayin": "Youtube / TBF TV"
   },
@@ -99,11 +84,11 @@
    "lig": "tbl",
    "hafta": 13,
    "tarih": "2026-11-28T18:00:00",
-   "durum": "oynanmadi",
+   "durum": "bitti",
    "ev": "MKE ANKARAGÜCÜ",
    "dep": "TED ANKARA KOLEJLİLER",
-   "evSkor": null,
-   "depSkor": null,
+   "evSkor": "88",
+   "depSkor": "80",
    "salon": "Mamak Belediyesi Hidayet Türkoğlu Spor Salonu",
    "yayin": "Youtube / TBF TV"
   },
@@ -338,11 +323,227 @@
     346015
    ]
   },
-  "786709": {
-   "ad": "Deandre Pinckney",
-   "takim": "GÖZTEPE ISONEM",
+  "223836": {
+   "ad": "Eray Akyüz",
+   "takim": "iLab BASKETBOL",
+   "vp": 15,
+   "saniye": 1849,
+   "maclar": [
+    346012
+   ]
+  },
+  "285246": {
+   "ad": "Batuhan Acar",
+   "takim": "iLab BASKETBOL",
+   "vp": 16,
+   "saniye": 1346,
+   "maclar": [
+    346012
+   ]
+  },
+  "288806": {
+   "ad": "Koralp Türk",
+   "takim": "iLab BASKETBOL",
    "vp": 6,
-   "saniye": 967,
+   "saniye": 1088,
+   "maclar": [
+    346012
+   ]
+  },
+  "776565": {
+   "ad": "Jeremiah Lamonure Tilmon Jr",
+   "takim": "iLab BASKETBOL",
+   "vp": 9,
+   "saniye": 1065,
+   "maclar": [
+    346012
+   ]
+  },
+  "386617": {
+   "ad": "Stefan Tyler Moody",
+   "takim": "iLab BASKETBOL",
+   "vp": 9,
+   "saniye": 1360,
+   "maclar": [
+    346012
+   ]
+  },
+  "287585": {
+   "ad": "Meriç Kuntker",
+   "takim": "iLab BASKETBOL",
+   "vp": 16,
+   "saniye": 1269,
+   "maclar": [
+    346012
+   ]
+  },
+  "419692": {
+   "ad": "Yücel Çağın Başaran",
+   "takim": "iLab BASKETBOL",
+   "vp": -2,
+   "saniye": 407,
+   "maclar": [
+    346012
+   ]
+  },
+  "231062": {
+   "ad": "Can Kaan Turgut",
+   "takim": "iLab BASKETBOL",
+   "vp": 0,
+   "saniye": 855,
+   "maclar": [
+    346012
+   ]
+  },
+  "214924": {
+   "ad": "Yesukan Onar",
+   "takim": "iLab BASKETBOL",
+   "vp": 2,
+   "saniye": 927,
+   "maclar": [
+    346012
+   ]
+  },
+  "257839": {
+   "ad": "Cihat Dalgalı",
+   "takim": "iLab BASKETBOL",
+   "vp": 0,
+   "saniye": 953,
+   "maclar": [
+    346012
+   ]
+  },
+  "446970": {
+   "ad": "Alperen Duruksu",
+   "takim": "iLab BASKETBOL",
+   "vp": 5,
+   "saniye": 490,
+   "maclar": [
+    346012
+   ]
+  },
+  "393623": {
+   "ad": "Aybars Varlı",
+   "takim": "iLab BASKETBOL",
+   "vp": 3,
+   "saniye": 391,
+   "maclar": [
+    346012
+   ]
+  },
+  "606144": {
+   "ad": "Josh Sharkey",
+   "takim": "DARÜŞŞAFAKA",
+   "vp": 34,
+   "saniye": 1914,
+   "maclar": [
+    346012
+   ]
+  },
+  "734741": {
+   "ad": "Trev Crews",
+   "takim": "DARÜŞŞAFAKA",
+   "vp": 18,
+   "saniye": 1975,
+   "maclar": [
+    346012
+   ]
+  },
+  "252757": {
+   "ad": "İsmail Karabilen",
+   "takim": "DARÜŞŞAFAKA",
+   "vp": 26,
+   "saniye": 1454,
+   "maclar": [
+    346012
+   ]
+  },
+  "205923": {
+   "ad": "Mert Ali Sert",
+   "takim": "DARÜŞŞAFAKA",
+   "vp": 9,
+   "saniye": 1269,
+   "maclar": [
+    346012
+   ]
+  },
+  "386417": {
+   "ad": "Ege Akçay",
+   "takim": "DARÜŞŞAFAKA",
+   "vp": 6,
+   "saniye": 1246,
+   "maclar": [
+    346012
+   ]
+  },
+  "447523": {
+   "ad": "Arda Çelik",
+   "takim": "DARÜŞŞAFAKA",
+   "vp": 2,
+   "saniye": 244,
+   "maclar": [
+    346012
+   ]
+  },
+  "286635": {
+   "ad": "Ege Eskinazi",
+   "takim": "DARÜŞŞAFAKA",
+   "vp": -2,
+   "saniye": 617,
+   "maclar": [
+    346012
+   ]
+  },
+  "427081": {
+   "ad": "Reşit Kemal Tanrıver",
+   "takim": "DARÜŞŞAFAKA",
+   "vp": 0,
+   "saniye": 91,
+   "maclar": [
+    346012
+   ]
+  },
+  "447497": {
+   "ad": "Ahmet Arda Ene",
+   "takim": "DARÜŞŞAFAKA",
+   "vp": 10,
+   "saniye": 1065,
+   "maclar": [
+    346012
+   ]
+  },
+  "248403": {
+   "ad": "Yiğit Elgün",
+   "takim": "DARÜŞŞAFAKA",
+   "vp": 11,
+   "saniye": 946,
+   "maclar": [
+    346012
+   ]
+  },
+  "393345": {
+   "ad": "Eren İlyem",
+   "takim": "DARÜŞŞAFAKA",
+   "vp": 13,
+   "saniye": 1088,
+   "maclar": [
+    346012
+   ]
+  },
+  "489789": {
+   "ad": "Eren Ertaş",
+   "takim": "DARÜŞŞAFAKA",
+   "vp": 0,
+   "saniye": 91,
+   "maclar": [
+    346012
+   ]
+  },
+  "786709": {
+   "ad": "DeAndre Pinckney",
+   "takim": "GÖZTEPE ISONEM",
+   "vp": 25,
+   "saniye": 2167,
    "maclar": [
     346008
    ]
@@ -350,8 +551,8 @@
   "316467": {
    "ad": "Emir Arda Sivas",
    "takim": "GÖZTEPE ISONEM",
-   "vp": 3,
-   "saniye": 566,
+   "vp": 9,
+   "saniye": 921,
    "maclar": [
     346008
    ]
@@ -359,8 +560,8 @@
   "777502": {
    "ad": "Isaiah Dandre Washington",
    "takim": "GÖZTEPE ISONEM",
-   "vp": 3,
-   "saniye": 1081,
+   "vp": 14,
+   "saniye": 2257,
    "maclar": [
     346008
    ]
@@ -368,8 +569,8 @@
   "39445": {
    "ad": "Fatih Cantitiz",
    "takim": "GÖZTEPE ISONEM",
-   "vp": 4,
-   "saniye": 1060,
+   "vp": 9,
+   "saniye": 2104,
    "maclar": [
     346008
    ]
@@ -377,8 +578,8 @@
   "196982": {
    "ad": "Ahmet Can Duran",
    "takim": "GÖZTEPE ISONEM",
-   "vp": 9,
-   "saniye": 699,
+   "vp": 8,
+   "saniye": 974,
    "maclar": [
     346008
    ]
@@ -413,8 +614,8 @@
   "132341": {
    "ad": "Kaan Sarıaslan",
    "takim": "GÖZTEPE ISONEM",
-   "vp": 9,
-   "saniye": 884,
+   "vp": 24,
+   "saniye": 1863,
    "maclar": [
     346008
    ]
@@ -422,8 +623,8 @@
   "384273": {
    "ad": "Rijad Aydın",
    "takim": "GÖZTEPE ISONEM",
-   "vp": 4,
-   "saniye": 247,
+   "vp": 5,
+   "saniye": 707,
    "maclar": [
     346008
    ]
@@ -440,8 +641,8 @@
   "287583": {
    "ad": "Eray Büyükcangaz",
    "takim": "GÖZTEPE ISONEM",
-   "vp": 6,
-   "saniye": 496,
+   "vp": 7,
+   "saniye": 1007,
    "maclar": [
     346008
    ]
@@ -449,8 +650,8 @@
   "776537": {
    "ad": "Samuel Lee Sessoms",
    "takim": "YALOVA HAREM SPOR",
-   "vp": 17,
-   "saniye": 913,
+   "vp": 31,
+   "saniye": 2113,
    "maclar": [
     346008
    ]
@@ -458,8 +659,8 @@
   "471743": {
    "ad": "Abdoulaye Gueye",
    "takim": "YALOVA HAREM SPOR",
-   "vp": 2,
-   "saniye": 595,
+   "vp": 4,
+   "saniye": 1123,
    "maclar": [
     346008
    ]
@@ -467,8 +668,8 @@
   "221455": {
    "ad": "Hakan Yapar",
    "takim": "YALOVA HAREM SPOR",
-   "vp": 3,
-   "saniye": 664,
+   "vp": 5,
+   "saniye": 1385,
    "maclar": [
     346008
    ]
@@ -476,8 +677,8 @@
   "61192": {
    "ad": "Dorukhan Engindeniz",
    "takim": "YALOVA HAREM SPOR",
-   "vp": 10,
-   "saniye": 925,
+   "vp": 18,
+   "saniye": 2006,
    "maclar": [
     346008
    ]
@@ -485,8 +686,8 @@
   "210252": {
    "ad": "Alihan Deniz Genç",
    "takim": "YALOVA HAREM SPOR",
-   "vp": 10,
-   "saniye": 939,
+   "vp": 19,
+   "saniye": 1952,
    "maclar": [
     346008
    ]
@@ -494,8 +695,8 @@
   "220370": {
    "ad": "Yiğit Özkan",
    "takim": "YALOVA HAREM SPOR",
-   "vp": -1,
-   "saniye": 408,
+   "vp": 1,
+   "saniye": 742,
    "maclar": [
     346008
    ]
@@ -512,8 +713,8 @@
   "108904": {
    "ad": "Metin Türen",
    "takim": "YALOVA HAREM SPOR",
-   "vp": 4,
-   "saniye": 536,
+   "vp": 3,
+   "saniye": 904,
    "maclar": [
     346008
    ]
@@ -521,8 +722,8 @@
   "153564": {
    "ad": "Atakan Şahinkaya",
    "takim": "YALOVA HAREM SPOR",
-   "vp": 1,
-   "saniye": 128,
+   "vp": 2,
+   "saniye": 239,
    "maclar": [
     346008
    ]
@@ -539,8 +740,8 @@
   "202372": {
    "ad": "Yiğit Baran Sarıkaya",
    "takim": "YALOVA HAREM SPOR",
-   "vp": 2,
-   "saniye": 605,
+   "vp": 3,
+   "saniye": 1249,
    "maclar": [
     346008
    ]
@@ -554,227 +755,11 @@
     346008
    ]
   },
-  "223836": {
-   "ad": "Eray Akyüz",
-   "takim": "iLab BASKETBOL",
-   "vp": 12,
-   "saniye": 819,
-   "maclar": [
-    346012
-   ]
-  },
-  "285246": {
-   "ad": "Batuhan Acar",
-   "takim": "iLab BASKETBOL",
-   "vp": 11,
-   "saniye": 770,
-   "maclar": [
-    346012
-   ]
-  },
-  "288806": {
-   "ad": "Koralp Türk",
-   "takim": "iLab BASKETBOL",
-   "vp": 5,
-   "saniye": 649,
-   "maclar": [
-    346012
-   ]
-  },
-  "776565": {
-   "ad": "Jeremiah Lamonure Tilmon Jr",
-   "takim": "iLab BASKETBOL",
-   "vp": 8,
-   "saniye": 381,
-   "maclar": [
-    346012
-   ]
-  },
-  "386617": {
-   "ad": "Stefan Tyler Moody",
-   "takim": "iLab BASKETBOL",
-   "vp": 9,
-   "saniye": 949,
-   "maclar": [
-    346012
-   ]
-  },
-  "287585": {
-   "ad": "Meriç Kuntker",
-   "takim": "iLab BASKETBOL",
-   "vp": 6,
-   "saniye": 343,
-   "maclar": [
-    346012
-   ]
-  },
-  "419692": {
-   "ad": "Yücel Çağın Başaran",
-   "takim": "iLab BASKETBOL",
-   "vp": -1,
-   "saniye": 289,
-   "maclar": [
-    346012
-   ]
-  },
-  "231062": {
-   "ad": "Can Kaan Turgut",
-   "takim": "iLab BASKETBOL",
-   "vp": -1,
-   "saniye": 316,
-   "maclar": [
-    346012
-   ]
-  },
-  "214924": {
-   "ad": "Yesukan Onar",
-   "takim": "iLab BASKETBOL",
-   "vp": 0,
-   "saniye": 451,
-   "maclar": [
-    346012
-   ]
-  },
-  "257839": {
-   "ad": "Cihat Dalgalı",
-   "takim": "iLab BASKETBOL",
-   "vp": -2,
-   "saniye": 485,
-   "maclar": [
-    346012
-   ]
-  },
-  "446970": {
-   "ad": "Alperen Duruksu",
-   "takim": "iLab BASKETBOL",
-   "vp": 6,
-   "saniye": 368,
-   "maclar": [
-    346012
-   ]
-  },
-  "393623": {
-   "ad": "Aybars Varlı",
-   "takim": "iLab BASKETBOL",
-   "vp": 0,
-   "saniye": 180,
-   "maclar": [
-    346012
-   ]
-  },
-  "606144": {
-   "ad": "Josh Sharkey",
-   "takim": "DARÜŞŞAFAKA",
-   "vp": 12,
-   "saniye": 805,
-   "maclar": [
-    346012
-   ]
-  },
-  "734741": {
-   "ad": "Trev Crews",
-   "takim": "DARÜŞŞAFAKA",
-   "vp": 5,
-   "saniye": 866,
-   "maclar": [
-    346012
-   ]
-  },
-  "252757": {
-   "ad": "İsmail Karabilen",
-   "takim": "DARÜŞŞAFAKA",
-   "vp": 8,
-   "saniye": 757,
-   "maclar": [
-    346012
-   ]
-  },
-  "205923": {
-   "ad": "Mert Ali Sert",
-   "takim": "DARÜŞŞAFAKA",
-   "vp": 4,
-   "saniye": 929,
-   "maclar": [
-    346012
-   ]
-  },
-  "386417": {
-   "ad": "Ege Akçay",
-   "takim": "DARÜŞŞAFAKA",
-   "vp": 1,
-   "saniye": 483,
-   "maclar": [
-    346012
-   ]
-  },
-  "447523": {
-   "ad": "Arda Çelik",
-   "takim": "DARÜŞŞAFAKA",
-   "vp": 2,
-   "saniye": 244,
-   "maclar": [
-    346012
-   ]
-  },
-  "286635": {
-   "ad": "Ege Eskinazi",
-   "takim": "DARÜŞŞAFAKA",
-   "vp": -2,
-   "saniye": 617,
-   "maclar": [
-    346012
-   ]
-  },
-  "427081": {
-   "ad": "Reşit Kemal Tanrıver",
-   "takim": "DARÜŞŞAFAKA",
-   "vp": 0,
-   "saniye": 0,
-   "maclar": [
-    346012
-   ]
-  },
-  "447497": {
-   "ad": "Ahmet Arda Ene",
-   "takim": "DARÜŞŞAFAKA",
-   "vp": 3,
-   "saniye": 204,
-   "maclar": [
-    346012
-   ]
-  },
-  "248403": {
-   "ad": "Yiğit Elgün",
-   "takim": "DARÜŞŞAFAKA",
-   "vp": 5,
-   "saniye": 443,
-   "maclar": [
-    346012
-   ]
-  },
-  "393345": {
-   "ad": "Eren İlyem",
-   "takim": "DARÜŞŞAFAKA",
-   "vp": 9,
-   "saniye": 651,
-   "maclar": [
-    346012
-   ]
-  },
-  "489789": {
-   "ad": "Eren Ertaş",
-   "takim": "DARÜŞŞAFAKA",
-   "vp": 0,
-   "saniye": 0,
-   "maclar": [
-    346012
-   ]
-  },
   "320264": {
    "ad": "Turan Altunbaş",
    "takim": "MERSİN SPOR",
-   "vp": 1,
-   "saniye": 372,
+   "vp": 9,
+   "saniye": 1679,
    "maclar": [
     346010
    ]
@@ -782,8 +767,8 @@
   "431495": {
    "ad": "Berat Ege Bulut",
    "takim": "MERSİN SPOR",
-   "vp": -1,
-   "saniye": 341,
+   "vp": 5,
+   "saniye": 938,
    "maclar": [
     346010
    ]
@@ -791,17 +776,17 @@
   "442471": {
    "ad": "Ferhat Seniçeli",
    "takim": "MERSİN SPOR",
-   "vp": 3,
-   "saniye": 548,
+   "vp": 10,
+   "saniye": 1431,
    "maclar": [
     346010
    ]
   },
   "606308": {
-   "ad": "Deshon Davion Taylor",
+   "ad": "DESHON DAVION TAYLOR",
    "takim": "MERSİN SPOR",
-   "vp": 2,
-   "saniye": 548,
+   "vp": 7,
+   "saniye": 1806,
    "maclar": [
     346010
    ]
@@ -809,8 +794,8 @@
   "343369": {
    "ad": "Nihat Atalan",
    "takim": "MERSİN SPOR",
-   "vp": -1,
-   "saniye": 536,
+   "vp": 4,
+   "saniye": 1794,
    "maclar": [
     346010
    ]
@@ -818,14 +803,14 @@
   "426948": {
    "ad": "Yiğithan Ergenç",
    "takim": "MERSİN SPOR",
-   "vp": 0,
-   "saniye": 0,
+   "vp": 4,
+   "saniye": 399,
    "maclar": [
     346010
    ]
   },
-  "fiba-hali-l-ibrahi-m-ates": {
-   "ad": "Hali̇l İbrahi̇m Ateş",
+  "552894": {
+   "ad": "HALİL İBRAHİM ATEŞ",
    "takim": "MERSİN SPOR",
    "vp": 0,
    "saniye": 0,
@@ -845,8 +830,8 @@
   "395705": {
    "ad": "Berkay Gönül",
    "takim": "MERSİN SPOR",
-   "vp": -4,
-   "saniye": 402,
+   "vp": 1,
+   "saniye": 1331,
    "maclar": [
     346010
    ]
@@ -855,7 +840,7 @@
    "ad": "Işık Ali Akpınar",
    "takim": "MERSİN SPOR",
    "vp": 0,
-   "saniye": 0,
+   "saniye": 96,
    "maclar": [
     346010
    ]
@@ -863,8 +848,8 @@
   "402697": {
    "ad": "Hüseyin Seviğ",
    "takim": "MERSİN SPOR",
-   "vp": 0,
-   "saniye": 402,
+   "vp": 5,
+   "saniye": 1128,
    "maclar": [
     346010
    ]
@@ -872,8 +857,8 @@
   "386652": {
    "ad": "Kutay Odabaşı",
    "takim": "MERSİN SPOR",
-   "vp": 7,
-   "saniye": 371,
+   "vp": 9,
+   "saniye": 1203,
    "maclar": [
     346010
    ]
@@ -881,8 +866,8 @@
   "510615": {
    "ad": "Mbala Mendzana",
    "takim": "CEDİ OSMAN BASKETBOL",
-   "vp": 11,
-   "saniye": 548,
+   "vp": 16,
+   "saniye": 1269,
    "maclar": [
     346010
    ]
@@ -890,8 +875,8 @@
   "224801": {
    "ad": "Ömercan Engin",
    "takim": "CEDİ OSMAN BASKETBOL",
-   "vp": 8,
-   "saniye": 743,
+   "vp": 20,
+   "saniye": 2051,
    "maclar": [
     346010
    ]
@@ -899,8 +884,8 @@
   "189840": {
    "ad": "Umut Geçen",
    "takim": "CEDİ OSMAN BASKETBOL",
-   "vp": 2,
-   "saniye": 567,
+   "vp": 23,
+   "saniye": 2067,
    "maclar": [
     346010
    ]
@@ -908,8 +893,8 @@
   "35766": {
    "ad": "Ali Işık",
    "takim": "CEDİ OSMAN BASKETBOL",
-   "vp": 5,
-   "saniye": 372,
+   "vp": 12,
+   "saniye": 1164,
    "maclar": [
     346010
    ]
@@ -917,8 +902,8 @@
   "473518": {
    "ad": "Keshun Sherrill",
    "takim": "CEDİ OSMAN BASKETBOL",
-   "vp": 6,
-   "saniye": 548,
+   "vp": 19,
+   "saniye": 1550,
    "maclar": [
     346010
    ]
@@ -927,7 +912,7 @@
    "ad": "Cüneyt Gümüş",
    "takim": "CEDİ OSMAN BASKETBOL",
    "vp": 0,
-   "saniye": 0,
+   "saniye": 139,
    "maclar": [
     346010
    ]
@@ -936,7 +921,7 @@
    "ad": "Berk Güner",
    "takim": "CEDİ OSMAN BASKETBOL",
    "vp": 0,
-   "saniye": 0,
+   "saniye": 85,
    "maclar": [
     346010
    ]
@@ -953,8 +938,8 @@
   "340042": {
    "ad": "Ata Engin",
    "takim": "CEDİ OSMAN BASKETBOL",
-   "vp": 2,
-   "saniye": 371,
+   "vp": 16,
+   "saniye": 1468,
    "maclar": [
     346010
    ]
@@ -962,19 +947,667 @@
   "467246": {
    "ad": "Ahmet Arda Aydın",
    "takim": "CEDİ OSMAN BASKETBOL",
-   "vp": 7,
-   "saniye": 195,
+   "vp": 27,
+   "saniye": 1131,
    "maclar": [
     346010
    ]
   },
   "222955": {
-   "ad": "Nusret Yildirim",
+   "ad": "NUSRET YILDIRIM",
    "takim": "CEDİ OSMAN BASKETBOL",
-   "vp": 1,
-   "saniye": 371,
+   "vp": 0,
+   "saniye": 1075,
    "maclar": [
     346010
+   ]
+  },
+  "379651": {
+   "ad": "Sarp Coşkun",
+   "takim": "GAZİANTEP BASKETBOL",
+   "vp": 7,
+   "saniye": 1301,
+   "maclar": [
+    346011
+   ]
+  },
+  "51504": {
+   "ad": "Samet Geyik",
+   "takim": "GAZİANTEP BASKETBOL",
+   "vp": 28,
+   "saniye": 1276,
+   "maclar": [
+    346011
+   ]
+  },
+  "25674": {
+   "ad": "Erdem İlter",
+   "takim": "GAZİANTEP BASKETBOL",
+   "vp": 17,
+   "saniye": 1114,
+   "maclar": [
+    346011
+   ]
+  },
+  "500064": {
+   "ad": "Jarmar Gulley",
+   "takim": "GAZİANTEP BASKETBOL",
+   "vp": -5,
+   "saniye": 1097,
+   "maclar": [
+    346011
+   ]
+  },
+  "108865": {
+   "ad": "Mert Celep",
+   "takim": "GAZİANTEP BASKETBOL",
+   "vp": 15,
+   "saniye": 1042,
+   "maclar": [
+    346011
+   ]
+  },
+  "153295": {
+   "ad": "Ömer Utku Al",
+   "takim": "GAZİANTEP BASKETBOL",
+   "vp": 4,
+   "saniye": 1065,
+   "maclar": [
+    346011
+   ]
+  },
+  "58437": {
+   "ad": "Utku Yücedağ",
+   "takim": "GAZİANTEP BASKETBOL",
+   "vp": 3,
+   "saniye": 1017,
+   "maclar": [
+    346011
+   ]
+  },
+  "222469": {
+   "ad": "Yiğitcan Turna",
+   "takim": "GAZİANTEP BASKETBOL",
+   "vp": 3,
+   "saniye": 363,
+   "maclar": [
+    346011
+   ]
+  },
+  "777508": {
+   "ad": "Kruize Pinkins",
+   "takim": "GAZİANTEP BASKETBOL",
+   "vp": 16,
+   "saniye": 939,
+   "maclar": [
+    346011
+   ]
+  },
+  "132328": {
+   "ad": "Mehmet Fırat Alemdaroğlu",
+   "takim": "GAZİANTEP BASKETBOL",
+   "vp": 6,
+   "saniye": 406,
+   "maclar": [
+    346011
+   ]
+  },
+  "210255": {
+   "ad": "Emre Tanışan",
+   "takim": "GAZİANTEP BASKETBOL",
+   "vp": 2,
+   "saniye": 1085,
+   "maclar": [
+    346011
+   ]
+  },
+  "123649": {
+   "ad": "Alp Karahan",
+   "takim": "GAZİANTEP BASKETBOL",
+   "vp": 10,
+   "saniye": 1295,
+   "maclar": [
+    346011
+   ]
+  },
+  "777243": {
+   "ad": "Erik Jamal Pratt",
+   "takim": "FENERBAHÇE GELİŞİM",
+   "vp": 10,
+   "saniye": 1854,
+   "maclar": [
+    346011
+   ]
+  },
+  "318204": {
+   "ad": "Demircan Demir",
+   "takim": "FENERBAHÇE GELİŞİM",
+   "vp": 6,
+   "saniye": 1605,
+   "maclar": [
+    346011
+   ]
+  },
+  "403578": {
+   "ad": "Bartu Encü",
+   "takim": "FENERBAHÇE GELİŞİM",
+   "vp": 1,
+   "saniye": 1481,
+   "maclar": [
+    346011
+   ]
+  },
+  "777244": {
+   "ad": "Justyn Alonzo Hamilton",
+   "takim": "FENERBAHÇE GELİŞİM",
+   "vp": 5,
+   "saniye": 1573,
+   "maclar": [
+    346011
+   ]
+  },
+  "356549": {
+   "ad": "Hakan Gökçek",
+   "takim": "FENERBAHÇE GELİŞİM",
+   "vp": 2,
+   "saniye": 451,
+   "maclar": [
+    346011
+   ]
+  },
+  "404462": {
+   "ad": "Yağız Cumalıoğlu",
+   "takim": "FENERBAHÇE GELİŞİM",
+   "vp": 0,
+   "saniye": 143,
+   "maclar": [
+    346011
+   ]
+  },
+  "393217": {
+   "ad": "Ali Yiğit Yılmaz",
+   "takim": "FENERBAHÇE GELİŞİM",
+   "vp": 0,
+   "saniye": 662,
+   "maclar": [
+    346011
+   ]
+  },
+  "383785": {
+   "ad": "Uğurcan Bulut",
+   "takim": "FENERBAHÇE GELİŞİM",
+   "vp": -2,
+   "saniye": 392,
+   "maclar": [
+    346011
+   ]
+  },
+  "386404": {
+   "ad": "Deniz Ulaş Urunlu",
+   "takim": "FENERBAHÇE GELİŞİM",
+   "vp": -1,
+   "saniye": 74,
+   "maclar": [
+    346011
+   ]
+  },
+  "375276": {
+   "ad": "Ata Özbek",
+   "takim": "FENERBAHÇE GELİŞİM",
+   "vp": 3,
+   "saniye": 1433,
+   "maclar": [
+    346011
+   ]
+  },
+  "378297": {
+   "ad": "Eren Deniz",
+   "takim": "FENERBAHÇE GELİŞİM",
+   "vp": 9,
+   "saniye": 785,
+   "maclar": [
+    346011
+   ]
+  },
+  "378292": {
+   "ad": "Yiğit Yancı",
+   "takim": "FENERBAHÇE GELİŞİM",
+   "vp": 9,
+   "saniye": 1547,
+   "maclar": [
+    346011
+   ]
+  },
+  "665900": {
+   "ad": "Jordan Barnes",
+   "takim": "BÜYÜKÇEKMECE BASKETBOL",
+   "vp": 10,
+   "saniye": 1999,
+   "maclar": [
+    346009
+   ]
+  },
+  "198380": {
+   "ad": "Tevfik Akdamar",
+   "takim": "BÜYÜKÇEKMECE BASKETBOL",
+   "vp": 19,
+   "saniye": 2072,
+   "maclar": [
+    346009
+   ]
+  },
+  "139924": {
+   "ad": "Kerem Aydan Özel",
+   "takim": "BÜYÜKÇEKMECE BASKETBOL",
+   "vp": 4,
+   "saniye": 1048,
+   "maclar": [
+    346009
+   ]
+  },
+  "116084": {
+   "ad": "Mustafa Baştürk",
+   "takim": "BÜYÜKÇEKMECE BASKETBOL",
+   "vp": 8,
+   "saniye": 1339,
+   "maclar": [
+    346009
+   ]
+  },
+  "350568": {
+   "ad": "Bora Can Işık",
+   "takim": "BÜYÜKÇEKMECE BASKETBOL",
+   "vp": 18,
+   "saniye": 1921,
+   "maclar": [
+    346009
+   ]
+  },
+  "502279": {
+   "ad": "Edin Baçevaç",
+   "takim": "BÜYÜKÇEKMECE BASKETBOL",
+   "vp": 0,
+   "saniye": 0,
+   "maclar": [
+    346009
+   ]
+  },
+  "229642": {
+   "ad": "Gökhan Akkoyun",
+   "takim": "BÜYÜKÇEKMECE BASKETBOL",
+   "vp": 8,
+   "saniye": 807,
+   "maclar": [
+    346009
+   ]
+  },
+  "111242": {
+   "ad": "Oğulcan Baykan",
+   "takim": "BÜYÜKÇEKMECE BASKETBOL",
+   "vp": 10,
+   "saniye": 1003,
+   "maclar": [
+    346009
+   ]
+  },
+  "509422": {
+   "ad": "Erdinç Alex Koyun",
+   "takim": "BÜYÜKÇEKMECE BASKETBOL",
+   "vp": 0,
+   "saniye": 0,
+   "maclar": [
+    346009
+   ]
+  },
+  "332044": {
+   "ad": "Enes Tunç",
+   "takim": "BÜYÜKÇEKMECE BASKETBOL",
+   "vp": 0,
+   "saniye": 0,
+   "maclar": [
+    346009
+   ]
+  },
+  "134523": {
+   "ad": "Kemal Can Aktuna",
+   "takim": "BÜYÜKÇEKMECE BASKETBOL",
+   "vp": -1,
+   "saniye": 112,
+   "maclar": [
+    346009
+   ]
+  },
+  "55533": {
+   "ad": "Can Uğur Öğüt",
+   "takim": "BÜYÜKÇEKMECE BASKETBOL",
+   "vp": 11,
+   "saniye": 1699,
+   "maclar": [
+    346009
+   ]
+  },
+  "117624": {
+   "ad": "İlker Tunalı",
+   "takim": "FİNALSPOR",
+   "vp": 13,
+   "saniye": 1758,
+   "maclar": [
+    346009
+   ]
+  },
+  "224189": {
+   "ad": "Arda Berk Kaya",
+   "takim": "FİNALSPOR",
+   "vp": 7,
+   "saniye": 1460,
+   "maclar": [
+    346009
+   ]
+  },
+  "271660": {
+   "ad": "Eric Buckner",
+   "takim": "FİNALSPOR",
+   "vp": 20,
+   "saniye": 1897,
+   "maclar": [
+    346009
+   ]
+  },
+  "98663": {
+   "ad": "Tayfun Erülkü",
+   "takim": "FİNALSPOR",
+   "vp": 10,
+   "saniye": 1407,
+   "maclar": [
+    346009
+   ]
+  },
+  "267856": {
+   "ad": "Mithat Can Özalp",
+   "takim": "FİNALSPOR",
+   "vp": -3,
+   "saniye": 365,
+   "maclar": [
+    346009
+   ]
+  },
+  "222762": {
+   "ad": "Can Özcan",
+   "takim": "FİNALSPOR",
+   "vp": 0,
+   "saniye": 464,
+   "maclar": [
+    346009
+   ]
+  },
+  "753710": {
+   "ad": "Fredrick Earl Cleveland",
+   "takim": "FİNALSPOR",
+   "vp": 17,
+   "saniye": 2073,
+   "maclar": [
+    346009
+   ]
+  },
+  "229599": {
+   "ad": "Ali Efe Barış",
+   "takim": "FİNALSPOR",
+   "vp": 15,
+   "saniye": 1896,
+   "maclar": [
+    346009
+   ]
+  },
+  "395623": {
+   "ad": "Ege Erzine",
+   "takim": "FİNALSPOR",
+   "vp": 0,
+   "saniye": 0,
+   "maclar": [
+    346009
+   ]
+  },
+  "318194": {
+   "ad": "Başar Şener",
+   "takim": "FİNALSPOR",
+   "vp": 0,
+   "saniye": 0,
+   "maclar": [
+    346009
+   ]
+  },
+  "275328": {
+   "ad": "Gökay Hacıoğlu",
+   "takim": "FİNALSPOR",
+   "vp": 6,
+   "saniye": 681,
+   "maclar": [
+    346009
+   ]
+  },
+  "363941": {
+   "ad": "Ali Taşkın",
+   "takim": "FİNALSPOR",
+   "vp": 0,
+   "saniye": 0,
+   "maclar": [
+    346009
+   ]
+  },
+  "430940": {
+   "ad": "Jacob Pullen",
+   "takim": "MKE ANKARAGÜCÜ",
+   "vp": 28,
+   "saniye": 2343,
+   "maclar": [
+    346014
+   ]
+  },
+  "779510": {
+   "ad": "Tyler Harris",
+   "takim": "MKE ANKARAGÜCÜ",
+   "vp": 18,
+   "saniye": 2073,
+   "maclar": [
+    346014
+   ]
+  },
+  "72610": {
+   "ad": "Ramazan Tekin",
+   "takim": "MKE ANKARAGÜCÜ",
+   "vp": 10,
+   "saniye": 1679,
+   "maclar": [
+    346014
+   ]
+  },
+  "110163": {
+   "ad": "Atakan Akçam",
+   "takim": "MKE ANKARAGÜCÜ",
+   "vp": 3,
+   "saniye": 204,
+   "maclar": [
+    346014
+   ]
+  },
+  "284498": {
+   "ad": "İnanç Mert Hotamış",
+   "takim": "MKE ANKARAGÜCÜ",
+   "vp": 7,
+   "saniye": 1671,
+   "maclar": [
+    346014
+   ]
+  },
+  "309057": {
+   "ad": "Tolga Kay",
+   "takim": "MKE ANKARAGÜCÜ",
+   "vp": 0,
+   "saniye": 111,
+   "maclar": [
+    346014
+   ]
+  },
+  "260898": {
+   "ad": "Bora Satır",
+   "takim": "MKE ANKARAGÜCÜ",
+   "vp": 14,
+   "saniye": 1453,
+   "maclar": [
+    346014
+   ]
+  },
+  "343659": {
+   "ad": "Erbey Kemal Paltacı",
+   "takim": "MKE ANKARAGÜCÜ",
+   "vp": 9,
+   "saniye": 589,
+   "maclar": [
+    346014
+   ]
+  },
+  "201358": {
+   "ad": "İbrahim Pınarer",
+   "takim": "MKE ANKARAGÜCÜ",
+   "vp": 5,
+   "saniye": 463,
+   "maclar": [
+    346014
+   ]
+  },
+  "570021": {
+   "ad": "Sam Yaman",
+   "takim": "MKE ANKARAGÜCÜ",
+   "vp": 0,
+   "saniye": 0,
+   "maclar": [
+    346014
+   ]
+  },
+  "473077": {
+   "ad": "Berat Çevik",
+   "takim": "MKE ANKARAGÜCÜ",
+   "vp": 0,
+   "saniye": 0,
+   "maclar": [
+    346014
+   ]
+  },
+  "335737": {
+   "ad": "Emirali Göktürk",
+   "takim": "MKE ANKARAGÜCÜ",
+   "vp": 0,
+   "saniye": 1414,
+   "maclar": [
+    346014
+   ]
+  },
+  "776821": {
+   "ad": "Vitalis Chikoko",
+   "takim": "TED ANKARA KOLEJLİLER",
+   "vp": 26,
+   "saniye": 1850,
+   "maclar": [
+    346014
+   ]
+  },
+  "46863": {
+   "ad": "Caner Ercan",
+   "takim": "TED ANKARA KOLEJLİLER",
+   "vp": 10,
+   "saniye": 1637,
+   "maclar": [
+    346014
+   ]
+  },
+  "380030": {
+   "ad": "Tan Ayyıldız",
+   "takim": "TED ANKARA KOLEJLİLER",
+   "vp": -1,
+   "saniye": 455,
+   "maclar": [
+    346014
+   ]
+  },
+  "442487": {
+   "ad": "Ricky Tarrant",
+   "takim": "TED ANKARA KOLEJLİLER",
+   "vp": 11,
+   "saniye": 2025,
+   "maclar": [
+    346014
+   ]
+  },
+  "222696": {
+   "ad": "Burak Erol",
+   "takim": "TED ANKARA KOLEJLİLER",
+   "vp": 6,
+   "saniye": 1581,
+   "maclar": [
+    346014
+   ]
+  },
+  "372344": {
+   "ad": "Ege Ersun",
+   "takim": "TED ANKARA KOLEJLİLER",
+   "vp": 0,
+   "saniye": 0,
+   "maclar": [
+    346014
+   ]
+  },
+  "295250": {
+   "ad": "Emir Adıgüzel",
+   "takim": "TED ANKARA KOLEJLİLER",
+   "vp": 20,
+   "saniye": 1818,
+   "maclar": [
+    346014
+   ]
+  },
+  "316543": {
+   "ad": "Can Sayın",
+   "takim": "TED ANKARA KOLEJLİLER",
+   "vp": 0,
+   "saniye": 0,
+   "maclar": [
+    346014
+   ]
+  },
+  "271655": {
+   "ad": "Ekrem Sancaklı",
+   "takim": "TED ANKARA KOLEJLİLER",
+   "vp": 3,
+   "saniye": 1437,
+   "maclar": [
+    346014
+   ]
+  },
+  "408965": {
+   "ad": "Eren Karakaya",
+   "takim": "TED ANKARA KOLEJLİLER",
+   "vp": 1,
+   "saniye": 339,
+   "maclar": [
+    346014
+   ]
+  },
+  "248386": {
+   "ad": "Berkay Genç",
+   "takim": "TED ANKARA KOLEJLİLER",
+   "vp": 10,
+   "saniye": 859,
+   "maclar": [
+    346014
+   ]
+  },
+  "363336": {
+   "ad": "Doğukan Seyhan",
+   "takim": "TED ANKARA KOLEJLİLER",
+   "vp": 0,
+   "saniye": 0,
+   "maclar": [
+    346014
    ]
   }
  }
