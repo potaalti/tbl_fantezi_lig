@@ -99,6 +99,9 @@ dongu_calisiyor_mu() {
 guncelle() {
   echo "=== $(date '+%Y-%m-%d %H:%M') ==="
   cd "$DEPO" || return 1
+  # Yarıda kalan git işleminin kilidi (2026-11-28: 22 Kasım'dan beri .git/index.lock kalmıştı, her git reset/add reddedildi,
+  # telefon 6 gün TBL verisi gönderemedi): 1 dakikadan eski kilitler silinir (bu betiğin git işlemleri saniyeler sürer)
+  find "$DEPO/.git" -maxdepth 3 -name '*.lock' -mmin +1 -print -delete 2>/dev/null | sed 's/^/Eski git kilidi silindi: /'
   # Android'de dosya izinleri farklı görünebilir; Git bunları değişiklik saymasın
   git config core.fileMode false
   # Depo taşınırsa/adı değişirse telefon kendini yeni adrese çevirsin
