@@ -110,7 +110,7 @@ guncelle() {
     # yerel farklar güvenle atılabilir; böylece çakışmada takılıp kalmaz.
     # Her adımın süre sınırı var (timeout): takılan bir istek döngüyü kilitlemesin
     nabiz
-    timeout 120 git fetch -q origin || return 1
+    timeout 120 git fetch -q origin || { echo "HATA: GitHub'dan alınamadı (git fetch)"; return 1; }
     git reset -q --hard origin/main
     nabiz
     # Bilgisayar açıkken asıl kaynak o (pota-alti-app/veri/pc_dongu.py, maç saatinde 30 sn'de bir, günde 4 kez de kadrolarla
@@ -127,9 +127,9 @@ guncelle() {
       fi
     fi
     if [ "$1" = "tam" ] || [ "$1" = "gunluk" ]; then
-      timeout 900 python fetch_tbf.py || return 1
+      timeout 900 python fetch_tbf.py || { echo "HATA: TBF verisi alınamadı (fetch_tbf.py)"; return 1; }
     else
-      timeout 300 python fetch_tbf.py --akilli || return 1
+      timeout 300 python fetch_tbf.py --akilli || { echo "HATA: TBF canlı verisi alınamadı (fetch_tbf.py)"; return 1; }
     fi
     nabiz
     git add -A
@@ -141,6 +141,7 @@ guncelle() {
     fi
     echo "Gönderilemedi; GitHub'daki son hali alıp tekrar deneniyor ($deneme/3)."
   done
+  echo "HATA: 3 denemede de GitHub'a gönderilemedi"
   return 1
 }
 
