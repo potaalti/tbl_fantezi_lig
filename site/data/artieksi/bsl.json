@@ -13556,6 +13556,33 @@
     "ulke": "ABD"
    },
    {
+    "id": "736260",
+    "ad": "Micheal Moore",
+    "takim": "BURSASPOR BASKETBOL",
+    "pm": 4,
+    "fark": 2,
+    "mac": 1,
+    "ulke": "ABD"
+   },
+   {
+    "id": "778459",
+    "ad": "Warren Washington",
+    "takim": "BURSASPOR BASKETBOL",
+    "pm": 4,
+    "fark": 2,
+    "mac": 1,
+    "ulke": "ABD"
+   },
+   {
+    "id": "227653",
+    "ad": "Ömer Can İlyasoğlu",
+    "takim": "BURSASPOR BASKETBOL",
+    "pm": 4,
+    "fark": 2,
+    "mac": 1,
+    "ulke": "TÜRKİYE"
+   },
+   {
     "id": "786430",
     "ad": "Cyril Langevine",
     "takim": "KARŞIYAKA",
@@ -13614,9 +13641,27 @@
     "ad": "Mahir Ağva",
     "takim": "YUKATEL DENİZLİ BASKET",
     "pm": 2,
-    "fark": 1,
+    "fark": -2,
     "mac": 1,
     "ulke": "TÜRKİYE"
+   },
+   {
+    "id": "778460",
+    "ad": "Brandon Taylor",
+    "takim": "BURSASPOR BASKETBOL",
+    "pm": 2,
+    "fark": 2,
+    "mac": 1,
+    "ulke": "ABD"
+   },
+   {
+    "id": "502519",
+    "ad": "Bryce Brown",
+    "takim": "BURSASPOR BASKETBOL",
+    "pm": 2,
+    "fark": 2,
+    "mac": 1,
+    "ulke": "ABD"
    },
    {
     "id": "500079",
@@ -13664,42 +13709,6 @@
     "ulke": "HOLLANDA"
    },
    {
-    "id": "778996",
-    "ad": "Brae Ivey",
-    "takim": "YUKATEL DENİZLİ BASKET",
-    "pm": 1,
-    "fark": 1,
-    "mac": 1,
-    "ulke": "ABD"
-   },
-   {
-    "id": "411597",
-    "ad": "Isaiah Miles",
-    "takim": "YUKATEL DENİZLİ BASKET",
-    "pm": 1,
-    "fark": 1,
-    "mac": 1,
-    "ulke": "ABD"
-   },
-   {
-    "id": "736366",
-    "ad": "John Meeks",
-    "takim": "YUKATEL DENİZLİ BASKET",
-    "pm": 1,
-    "fark": 1,
-    "mac": 1,
-    "ulke": "ABD"
-   },
-   {
-    "id": "779010",
-    "ad": "Victor Bailey Jr.",
-    "takim": "YUKATEL DENİZLİ BASKET",
-    "pm": 1,
-    "fark": 1,
-    "mac": 1,
-    "ulke": "ABD"
-   },
-   {
     "id": "218536",
     "ad": "Hakan Sayılı",
     "takim": "KARŞIYAKA",
@@ -13707,6 +13716,15 @@
     "fark": 3,
     "mac": 1,
     "ulke": "TÜRKİYE"
+   },
+   {
+    "id": "411169",
+    "ad": "Will Cummings",
+    "takim": "BURSASPOR BASKETBOL",
+    "pm": 0,
+    "fark": 2,
+    "mac": 1,
+    "ulke": "ABD"
    },
    {
     "id": "283725",
@@ -13723,24 +13741,6 @@
     "takim": "ESENLER EROKSPOR",
     "pm": -1,
     "fark": -3,
-    "mac": 1,
-    "ulke": "ABD"
-   },
-   {
-    "id": "778460",
-    "ad": "Brandon Taylor",
-    "takim": "BURSASPOR BASKETBOL",
-    "pm": -1,
-    "fark": -1,
-    "mac": 1,
-    "ulke": "ABD"
-   },
-   {
-    "id": "411169",
-    "ad": "Will Cummings",
-    "takim": "BURSASPOR BASKETBOL",
-    "pm": -1,
-    "fark": -1,
     "mac": 1,
     "ulke": "ABD"
    },
@@ -13772,11 +13772,47 @@
     "ulke": "TÜRKİYE"
    },
    {
+    "id": "778996",
+    "ad": "Brae Ivey",
+    "takim": "YUKATEL DENİZLİ BASKET",
+    "pm": -2,
+    "fark": -2,
+    "mac": 1,
+    "ulke": "ABD"
+   },
+   {
+    "id": "411597",
+    "ad": "Isaiah Miles",
+    "takim": "YUKATEL DENİZLİ BASKET",
+    "pm": -2,
+    "fark": -2,
+    "mac": 1,
+    "ulke": "ABD"
+   },
+   {
+    "id": "736366",
+    "ad": "John Meeks",
+    "takim": "YUKATEL DENİZLİ BASKET",
+    "pm": -2,
+    "fark": -2,
+    "mac": 1,
+    "ulke": "ABD"
+   },
+   {
+    "id": "779010",
+    "ad": "Victor Bailey Jr.",
+    "takim": "YUKATEL DENİZLİ BASKET",
+    "pm": -2,
+    "fark": -2,
+    "mac": 1,
+    "ulke": "ABD"
+   },
+   {
     "id": "303549",
     "ad": "Buğra Çal",
     "takim": "BURSASPOR BASKETBOL",
     "pm": -2,
-    "fark": -1,
+    "fark": 2,
     "mac": 1,
     "ulke": "TÜRKİYE"
    },
@@ -13785,7 +13821,7 @@
     "ad": "Leyton Hammonds",
     "takim": "BURSASPOR BASKETBOL",
     "pm": -2,
-    "fark": -1,
+    "fark": 2,
     "mac": 1,
     "ulke": "ABD"
    },
@@ -13794,7 +13830,7 @@
     "ad": "Martynas Sajus",
     "takim": "BURSASPOR BASKETBOL",
     "pm": -2,
-    "fark": -1,
+    "fark": 2,
     "mac": 1,
     "ulke": "LİTVANYA"
    },
@@ -13842,6 +13878,15 @@
     "fark": -5,
     "mac": 1,
     "ulke": "ABD"
+   },
+   {
+    "id": "124128",
+    "ad": "Egemen Güven",
+    "takim": "YUKATEL DENİZLİ BASKET",
+    "pm": -4,
+    "fark": -2,
+    "mac": 1,
+    "ulke": "TÜRKİYE"
    },
    {
     "id": "384595",
@@ -14432,15 +14477,6 @@
    "ulke": "TÜRKİYE"
   },
   {
-   "id": "411597",
-   "ad": "Isaiah Miles",
-   "takim": "YUKATEL DENİZLİ BASKET",
-   "pm": 14,
-   "fark": 1,
-   "mac": 3,
-   "ulke": "ABD"
-  },
-  {
    "id": "442131",
    "ad": "Shane Larkin",
    "takim": "FENERBAHÇE TARFİN",
@@ -14493,6 +14529,15 @@
    "fark": -28,
    "mac": 7,
    "ulke": "TÜRKİYE"
+  },
+  {
+   "id": "411597",
+   "ad": "Isaiah Miles",
+   "takim": "YUKATEL DENİZLİ BASKET",
+   "pm": 11,
+   "fark": -2,
+   "mac": 3,
+   "ulke": "ABD"
   },
   {
    "id": "777676",
@@ -14571,7 +14616,7 @@
    "ad": "Mahir Ağva",
    "takim": "YUKATEL DENİZLİ BASKET",
    "pm": 7,
-   "fark": -48,
+   "fark": -51,
    "mac": 10,
    "ulke": "TÜRKİYE"
   },
@@ -14846,15 +14891,6 @@
    "ulke": "ALMANYA"
   },
   {
-   "id": "778996",
-   "ad": "Brae Ivey",
-   "takim": "YUKATEL DENİZLİ BASKET",
-   "pm": -1,
-   "fark": -48,
-   "mac": 10,
-   "ulke": "ABD"
-  },
-  {
    "id": "777635",
    "ad": "Wenyen Gabriel",
    "takim": "BEŞİKTAŞ FUZUL",
@@ -14990,6 +15026,15 @@
    "ulke": "TÜRKİYE"
   },
   {
+   "id": "411169",
+   "ad": "Will Cummings",
+   "takim": "BURSASPOR BASKETBOL",
+   "pm": -3,
+   "fark": -2,
+   "mac": 2,
+   "ulke": "ABD"
+  },
+  {
    "id": "221447",
    "ad": "Can Korkmaz",
    "takim": "GALATASARAY MCT TECHNIC",
@@ -15017,12 +15062,12 @@
    "ulke": "LİTVANYA"
   },
   {
-   "id": "411169",
-   "ad": "Will Cummings",
-   "takim": "BURSASPOR BASKETBOL",
+   "id": "778996",
+   "ad": "Brae Ivey",
+   "takim": "YUKATEL DENİZLİ BASKET",
    "pm": -4,
-   "fark": -5,
-   "mac": 2,
+   "fark": -51,
+   "mac": 10,
    "ulke": "ABD"
   },
   {
@@ -15060,6 +15105,15 @@
    "fark": 67,
    "mac": 4,
    "ulke": "TÜRKİYE"
+  },
+  {
+   "id": "778459",
+   "ad": "Warren Washington",
+   "takim": "BURSASPOR BASKETBOL",
+   "pm": -5,
+   "fark": -68,
+   "mac": 10,
+   "ulke": "ABD"
   },
   {
    "id": "217226",
@@ -15170,15 +15224,6 @@
    "ulke": "TÜRKİYE"
   },
   {
-   "id": "778459",
-   "ad": "Warren Washington",
-   "takim": "BURSASPOR BASKETBOL",
-   "pm": -9,
-   "fark": -70,
-   "mac": 9,
-   "ulke": "ABD"
-  },
-  {
    "id": "85925",
    "ad": "Özgür Şahin",
    "takim": "PİZZABULLS BORDO BANDIRMA",
@@ -15188,15 +15233,6 @@
    "ulke": "TÜRKİYE"
   },
   {
-   "id": "358242",
-   "ad": "Martynas Sajus",
-   "takim": "BURSASPOR BASKETBOL",
-   "pm": -9,
-   "fark": -5,
-   "mac": 2,
-   "ulke": "LİTVANYA"
-  },
-  {
    "id": "776655",
    "ad": "David DiLeo",
    "takim": "BAHÇEŞEHİR KOLEJİ",
@@ -15204,6 +15240,15 @@
    "fark": -4,
    "mac": 2,
    "ulke": "ABD"
+  },
+  {
+   "id": "358242",
+   "ad": "Martynas Sajus",
+   "takim": "BURSASPOR BASKETBOL",
+   "pm": -9,
+   "fark": -2,
+   "mac": 2,
+   "ulke": "LİTVANYA"
   },
   {
    "id": "689440",
@@ -15341,15 +15386,6 @@
    "ulke": "TÜRKİYE"
   },
   {
-   "id": "736366",
-   "ad": "John Meeks",
-   "takim": "YUKATEL DENİZLİ BASKET",
-   "pm": -16,
-   "fark": -48,
-   "mac": 10,
-   "ulke": "ABD"
-  },
-  {
    "id": "735812",
    "ad": "Brandon Boston Jr.",
    "takim": "TRABZONSPOR",
@@ -15467,6 +15503,15 @@
    "ulke": "TÜRKİYE"
   },
   {
+   "id": "736366",
+   "ad": "John Meeks",
+   "takim": "YUKATEL DENİZLİ BASKET",
+   "pm": -19,
+   "fark": -51,
+   "mac": 10,
+   "ulke": "ABD"
+  },
+  {
    "id": "109611",
    "ad": "Berk Demir",
    "takim": "PİZZABULLS BORDO BANDIRMA",
@@ -15539,6 +15584,15 @@
    "ulke": "TÜRKİYE"
   },
   {
+   "id": "227653",
+   "ad": "Ömer Can İlyasoğlu",
+   "takim": "BURSASPOR BASKETBOL",
+   "pm": -24,
+   "fark": -64,
+   "mac": 9,
+   "ulke": "TÜRKİYE"
+  },
+  {
    "id": "160245",
    "ad": "Enes Berkay Taşkıran",
    "takim": "GLİNT ÇAYIROVA BELEDİYESİ",
@@ -15582,15 +15636,6 @@
    "fark": -60,
    "mac": 6,
    "ulke": "ABD"
-  },
-  {
-   "id": "227653",
-   "ad": "Ömer Can İlyasoğlu",
-   "takim": "BURSASPOR BASKETBOL",
-   "pm": -28,
-   "fark": -66,
-   "mac": 8,
-   "ulke": "TÜRKİYE"
   },
   {
    "id": "667498",
@@ -15647,15 +15692,6 @@
    "ulke": "FİNLANDİYA"
   },
   {
-   "id": "779010",
-   "ad": "Victor Bailey Jr.",
-   "takim": "YUKATEL DENİZLİ BASKET",
-   "pm": -30,
-   "fark": -48,
-   "mac": 10,
-   "ulke": "ABD"
-  },
-  {
    "id": "778244",
    "ad": "Jarrod Uthoff",
    "takim": "ALİAĞA PETKİM SPOR",
@@ -15681,6 +15717,24 @@
    "fark": -21,
    "mac": 9,
    "ulke": "SENEGAL"
+  },
+  {
+   "id": "778460",
+   "ad": "Brandon Taylor",
+   "takim": "BURSASPOR BASKETBOL",
+   "pm": -33,
+   "fark": -68,
+   "mac": 10,
+   "ulke": "ABD"
+  },
+  {
+   "id": "779010",
+   "ad": "Victor Bailey Jr.",
+   "takim": "YUKATEL DENİZLİ BASKET",
+   "pm": -33,
+   "fark": -51,
+   "mac": 10,
+   "ulke": "ABD"
   },
   {
    "id": "779012",
@@ -15737,11 +15791,11 @@
    "ulke": "LETONYA"
   },
   {
-   "id": "778460",
-   "ad": "Brandon Taylor",
+   "id": "736260",
+   "ad": "Micheal Moore",
    "takim": "BURSASPOR BASKETBOL",
    "pm": -36,
-   "fark": -71,
+   "fark": -68,
    "mac": 10,
    "ulke": "ABD"
   },
@@ -15771,15 +15825,6 @@
    "fark": -82,
    "mac": 6,
    "ulke": "TÜRKİYE"
-  },
-  {
-   "id": "736260",
-   "ad": "Micheal Moore",
-   "takim": "BURSASPOR BASKETBOL",
-   "pm": -40,
-   "fark": -70,
-   "mac": 9,
-   "ulke": "ABD"
   },
   {
    "id": "778161",
@@ -15831,7 +15876,7 @@
    "ad": "Buğra Çal",
    "takim": "BURSASPOR BASKETBOL",
    "pm": -41,
-   "fark": -52,
+   "fark": -49,
    "mac": 9,
    "ulke": "TÜRKİYE"
   },
@@ -15876,8 +15921,17 @@
    "ad": "Leyton Hammonds",
    "takim": "BURSASPOR BASKETBOL",
    "pm": -50,
-   "fark": -71,
+   "fark": -68,
    "mac": 10,
+   "ulke": "ABD"
+  },
+  {
+   "id": "502519",
+   "ad": "Bryce Brown",
+   "takim": "BURSASPOR BASKETBOL",
+   "pm": -50,
+   "fark": -53,
+   "mac": 8,
    "ulke": "ABD"
   },
   {
@@ -15908,21 +15962,12 @@
    "ulke": "ABD"
   },
   {
-   "id": "502519",
-   "ad": "Bryce Brown",
-   "takim": "BURSASPOR BASKETBOL",
-   "pm": -52,
-   "fark": -55,
-   "mac": 7,
-   "ulke": "ABD"
-  },
-  {
    "id": "124128",
    "ad": "Egemen Güven",
    "takim": "YUKATEL DENİZLİ BASKET",
-   "pm": -52,
-   "fark": -49,
-   "mac": 9,
+   "pm": -56,
+   "fark": -51,
+   "mac": 10,
    "ulke": "TÜRKİYE"
   },
   {
