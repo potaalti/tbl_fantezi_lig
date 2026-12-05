@@ -13,7 +13,7 @@
     "ad": "Khyri Thomas",
     "no": "0",
     "ilk5": true,
-    "sure": "24:56",
+    "sure": "25:09",
     "sayi": 8,
     "iki": [
      4,
@@ -69,15 +69,14 @@
     "faul": 2,
     "af": 1,
     "pm": "-8",
-    "vp": 4,
-    "sahada": true
+    "vp": 4
    },
    {
     "id": "778279",
     "ad": "Chris Horton",
     "no": "2",
     "ilk5": true,
-    "sure": "19:43",
+    "sure": "19:56",
     "sayi": 12,
     "iki": [
      5,
@@ -133,15 +132,14 @@
     "faul": 1,
     "af": 2,
     "pm": "-12",
-    "vp": 4,
-    "sahada": true
+    "vp": 4
    },
    {
     "id": "310250",
     "ad": "Yiğit Onan",
     "no": "7",
     "ilk5": true,
-    "sure": "24:56",
+    "sure": "25:09",
     "sayi": 11,
     "iki": [
      3,
@@ -235,7 +233,7 @@
     "ad": "Vrenz Bleijenbergh",
     "no": "10",
     "ilk5": false,
-    "sure": "16:08",
+    "sure": "16:21",
     "sayi": 0,
     "iki": [
      0,
@@ -259,7 +257,8 @@
     "faul": 1,
     "af": 0,
     "pm": "2",
-    "vp": 7
+    "vp": 7,
+    "sahada": true
    },
    {
     "id": "470691",
@@ -328,7 +327,7 @@
     "ad": "Olivier Hanlan",
     "no": "21",
     "ilk5": false,
-    "sure": "16:28",
+    "sure": "16:41",
     "sayi": 11,
     "iki": [
      1,
@@ -352,7 +351,8 @@
     "faul": 3,
     "af": 4,
     "pm": "0",
-    "vp": 10
+    "vp": 10,
+    "sahada": true
    },
    {
     "id": "450046",
@@ -453,7 +453,7 @@
     "ad": "Isiaha Mike",
     "no": "24",
     "ilk5": true,
-    "sure": "13:13",
+    "sure": "13:26",
     "sayi": 2,
     "iki": [
      1,
@@ -578,7 +578,7 @@
     "ad": "Marcquise Reed",
     "no": "0",
     "ilk5": false,
-    "sure": "14:16",
+    "sure": "14:29",
     "sayi": 12,
     "iki": [
      3,
@@ -610,7 +610,7 @@
     "ad": "Aleksa Avramovic",
     "no": "4",
     "ilk5": false,
-    "sure": "11:19",
+    "sure": "11:32",
     "sayi": 5,
     "iki": [
      1,
@@ -673,7 +673,7 @@
     "ad": "Damien Inglis",
     "no": "7",
     "ilk5": false,
-    "sure": "15:13",
+    "sure": "15:26",
     "sayi": 6,
     "iki": [
      3,
@@ -705,7 +705,7 @@
     "ad": "Furkan Haltalı",
     "no": "14",
     "ilk5": false,
-    "sure": "11:07",
+    "sure": "11:20",
     "sayi": 2,
     "iki": [
      1,
@@ -816,7 +816,7 @@
    "benc": 30,
    "fark": 12,
    "seri": 6,
-   "lider": 1825,
+   "lider": 1838,
    "degisim": 1,
    "esitlik": 1
   },
@@ -828,7 +828,7 @@
  "yayin": "beINSports",
  "canliDurum": {
   "periyot": 4,
-  "saat": "08:12",
+  "saat": "07:59",
   "uzatma": false,
   "hucum": "ev"
  },
@@ -2855,6 +2855,60 @@
       "faul": 1,
       "af": 0,
       "pm": -4,
+      "vp": 0
+     },
+     "10": {
+      "sn": 0,
+      "sayi": 0,
+      "iki": [
+       0,
+       0
+      ],
+      "uc": [
+       0,
+       0
+      ],
+      "sa": [
+       0,
+       0
+      ],
+      "hr": 0,
+      "sr": 0,
+      "rib": 0,
+      "ast": 0,
+      "tc": 0,
+      "blk": 0,
+      "tk": 0,
+      "faul": 0,
+      "af": 0,
+      "pm": 0,
+      "vp": 0
+     },
+     "21": {
+      "sn": 0,
+      "sayi": 0,
+      "iki": [
+       0,
+       0
+      ],
+      "uc": [
+       0,
+       0
+      ],
+      "sa": [
+       0,
+       0
+      ],
+      "hr": 0,
+      "sr": 0,
+      "rib": 0,
+      "ast": 0,
+      "tc": 0,
+      "blk": 0,
+      "tk": 0,
+      "faul": 0,
+      "af": 0,
+      "pm": 0,
       "vp": 0
      }
     },

@@ -22,15 +22,15 @@
    "durum": "canli",
    "ev": "CEDİ OSMAN BASKETBOL",
    "dep": "BÜYÜKÇEKMECE BASKETBOL",
-   "evSkor": "20",
-   "depSkor": "31",
+   "evSkor": "22",
+   "depSkor": "32",
    "salon": "Gazanfer Bilge Spor Salonu",
    "yayin": "HT SPOR",
    "canliDurum": {
     "periyot": 2,
-    "saat": "04:29",
+    "saat": "03:49",
     "uzatma": false,
-    "hucum": "ev"
+    "hucum": "dep"
    }
   },
   {
@@ -41,13 +41,13 @@
    "durum": "canli",
    "ev": "KİPAŞ K.B.B.",
    "dep": "iLab BASKETBOL",
-   "evSkor": "0",
-   "depSkor": "0",
+   "evSkor": "2",
+   "depSkor": "4",
    "salon": "Kahramanmaraş Merkez Spor Salonu",
    "yayin": "Youtube / TBF TV",
    "canliDurum": {
     "periyot": 1,
-    "saat": "09:41",
+    "saat": "08:47",
     "uzatma": false,
     "hucum": "ev"
    }
@@ -330,7 +330,7 @@
    "ad": "Mbala Mendzana",
    "takim": "CEDİ OSMAN BASKETBOL",
    "vp": 5,
-   "saniye": 531,
+   "saniye": 571,
    "maclar": [
     346020
    ]
@@ -339,7 +339,7 @@
    "ad": "Ömercan Engin",
    "takim": "CEDİ OSMAN BASKETBOL",
    "vp": 3,
-   "saniye": 667,
+   "saniye": 707,
    "maclar": [
     346020
    ]
@@ -348,7 +348,7 @@
    "ad": "Umut Geçen",
    "takim": "CEDİ OSMAN BASKETBOL",
    "vp": 8,
-   "saniye": 813,
+   "saniye": 853,
    "maclar": [
     346020
    ]
@@ -365,8 +365,8 @@
   "473518": {
    "ad": "Keshun Sherrill",
    "takim": "CEDİ OSMAN BASKETBOL",
-   "vp": -3,
-   "saniye": 931,
+   "vp": -1,
+   "saniye": 971,
    "maclar": [
     346020
    ]
@@ -401,8 +401,8 @@
   "471334": {
    "ad": "Demir Öztürk",
    "takim": "CEDİ OSMAN BASKETBOL",
-   "vp": 0,
-   "saniye": 0,
+   "vp": 1,
+   "saniye": 40,
    "maclar": [
     346020
    ]
@@ -437,8 +437,8 @@
   "665900": {
    "ad": "Jordan Barnes",
    "takim": "BÜYÜKÇEKMECE BASKETBOL",
-   "vp": 8,
-   "saniye": 747,
+   "vp": 9,
+   "saniye": 787,
    "maclar": [
     346020
    ]
@@ -447,7 +447,7 @@
    "ad": "Tevfik Akdamar",
    "takim": "BÜYÜKÇEKMECE BASKETBOL",
    "vp": 4,
-   "saniye": 667,
+   "saniye": 707,
    "maclar": [
     346020
    ]
@@ -456,7 +456,7 @@
    "ad": "Mustafa Baştürk",
    "takim": "BÜYÜKÇEKMECE BASKETBOL",
    "vp": 7,
-   "saniye": 628,
+   "saniye": 668,
    "maclar": [
     346020
    ]
@@ -465,7 +465,7 @@
    "ad": "Bora Can Işık",
    "takim": "BÜYÜKÇEKMECE BASKETBOL",
    "vp": 3,
-   "saniye": 535,
+   "saniye": 575,
    "maclar": [
     346020
    ]
@@ -474,7 +474,7 @@
    "ad": "Can Uğur Öğüt",
    "takim": "BÜYÜKÇEKMECE BASKETBOL",
    "vp": 8,
-   "saniye": 628,
+   "saniye": 668,
    "maclar": [
     346020
    ]
@@ -545,8 +545,8 @@
   "777125": {
    "ad": "Brandon Jefferson",
    "takim": "KİPAŞ K.B.B.",
-   "vp": 0,
-   "saniye": 31,
+   "vp": -1,
+   "saniye": 72,
    "maclar": [
     346016
    ]
@@ -554,8 +554,8 @@
   "214552": {
    "ad": "Burak Gözeneli",
    "takim": "KİPAŞ K.B.B.",
-   "vp": 0,
-   "saniye": 31,
+   "vp": 1,
+   "saniye": 72,
    "maclar": [
     346016
    ]
@@ -564,7 +564,7 @@
    "ad": "Batın Tuna",
    "takim": "KİPAŞ K.B.B.",
    "vp": 0,
-   "saniye": 31,
+   "saniye": 72,
    "maclar": [
     346016
    ]
@@ -573,7 +573,7 @@
    "ad": "Deniz Çelen",
    "takim": "KİPAŞ K.B.B.",
    "vp": 0,
-   "saniye": 31,
+   "saniye": 72,
    "maclar": [
     346016
    ]
@@ -582,7 +582,7 @@
    "ad": "Ike Nweke",
    "takim": "KİPAŞ K.B.B.",
    "vp": 2,
-   "saniye": 31,
+   "saniye": 72,
    "maclar": [
     346016
    ]
@@ -654,7 +654,7 @@
    "ad": "Eray Akyüz",
    "takim": "iLab BASKETBOL",
    "vp": 0,
-   "saniye": 31,
+   "saniye": 72,
    "maclar": [
     346016
    ]
@@ -663,7 +663,7 @@
    "ad": "Can Kaan Turgut",
    "takim": "iLab BASKETBOL",
    "vp": 0,
-   "saniye": 31,
+   "saniye": 72,
    "maclar": [
     346016
    ]
@@ -671,8 +671,8 @@
   "257839": {
    "ad": "Cihat Dalgalı",
    "takim": "iLab BASKETBOL",
-   "vp": 0,
-   "saniye": 31,
+   "vp": 2,
+   "saniye": 72,
    "maclar": [
     346016
    ]
@@ -680,8 +680,8 @@
   "776565": {
    "ad": "Jeremiah Lamonure Tilmon Jr",
    "takim": "iLab BASKETBOL",
-   "vp": -1,
-   "saniye": 31,
+   "vp": 3,
+   "saniye": 72,
    "maclar": [
     346016
    ]
@@ -689,8 +689,8 @@
   "386617": {
    "ad": "Stefan Tyler Moody",
    "takim": "iLab BASKETBOL",
-   "vp": 0,
-   "saniye": 31,
+   "vp": -1,
+   "saniye": 72,
    "maclar": [
     346016
    ]
