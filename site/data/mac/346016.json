@@ -37,8 +37,7 @@
     "faul": 2,
     "af": 6,
     "pm": "2",
-    "vp": 24,
-    "sahada": true
+    "vp": 24
    },
    {
     "id": "214552",
@@ -69,15 +68,14 @@
     "faul": 2,
     "af": 3,
     "pm": "1",
-    "vp": 25,
-    "sahada": true
+    "vp": 25
    },
    {
     "id": "305920",
     "ad": "Batın Tuna",
     "no": "7",
     "ilk5": true,
-    "sure": "24:01",
+    "sure": "24:09",
     "sayi": 11,
     "iki": [
      1,
@@ -133,15 +131,14 @@
     "faul": 3,
     "af": 0,
     "pm": "1",
-    "vp": 11,
-    "sahada": true
+    "vp": 11
    },
    {
     "id": "777124",
     "ad": "Ike Nweke",
     "no": "15",
     "ilk5": true,
-    "sure": "29:25",
+    "sure": "29:33",
     "sayi": 8,
     "iki": [
      4,
@@ -204,7 +201,7 @@
     "ad": "Boran Güler",
     "no": "2",
     "ilk5": false,
-    "sure": "11:11",
+    "sure": "11:19",
     "sayi": 1,
     "iki": [
      0,
@@ -228,7 +225,8 @@
     "faul": 4,
     "af": 1,
     "pm": "-2",
-    "vp": 2
+    "vp": 2,
+    "sahada": true
    },
    {
     "id": "782948",
@@ -266,7 +264,7 @@
     "ad": "Koray Çekici",
     "no": "6",
     "ilk5": false,
-    "sure": "16:25",
+    "sure": "16:33",
     "sayi": 6,
     "iki": [
      2,
@@ -290,14 +288,15 @@
     "faul": 1,
     "af": 2,
     "pm": "-2",
-    "vp": 4
+    "vp": 4,
+    "sahada": true
    },
    {
     "id": "229233",
     "ad": "Baran Avşar",
     "no": "8",
     "ilk5": false,
-    "sure": "9:12",
+    "sure": "9:20",
     "sayi": 3,
     "iki": [
      1,
@@ -321,7 +320,8 @@
     "faul": 2,
     "af": 0,
     "pm": "-4",
-    "vp": -4
+    "vp": -4,
+    "sahada": true
    },
    {
     "id": "354964",
@@ -422,7 +422,7 @@
     "ad": "Eray Akyüz",
     "no": "1",
     "ilk5": true,
-    "sure": "36:19",
+    "sure": "36:27",
     "sayi": 11,
     "iki": [
      1,
@@ -485,7 +485,7 @@
     "ad": "Cihat Dalgalı",
     "no": "16",
     "ilk5": true,
-    "sure": "30:51",
+    "sure": "30:59",
     "sayi": 13,
     "iki": [
      6,
@@ -517,7 +517,7 @@
     "ad": "Jeremiah Lamonure Tilmon Jr",
     "no": "23",
     "ilk5": true,
-    "sure": "32:33",
+    "sure": "32:41",
     "sayi": 21,
     "iki": [
      9,
@@ -580,7 +580,7 @@
     "ad": "Meriç Kuntker",
     "no": "0",
     "ilk5": false,
-    "sure": "10:41",
+    "sure": "10:49",
     "sayi": 6,
     "iki": [
      2,
@@ -643,7 +643,7 @@
     "ad": "Batuhan Acar",
     "no": "7",
     "ilk5": false,
-    "sure": "25:46",
+    "sure": "25:54",
     "sayi": 12,
     "iki": [
      3,
@@ -3045,6 +3045,33 @@
       "blk": 0,
       "tk": 0,
       "faul": 1,
+      "af": 0,
+      "pm": 0,
+      "vp": 0
+     },
+     "8": {
+      "sn": 0,
+      "sayi": 0,
+      "iki": [
+       0,
+       0
+      ],
+      "uc": [
+       0,
+       0
+      ],
+      "sa": [
+       0,
+       0
+      ],
+      "hr": 0,
+      "sr": 0,
+      "rib": 0,
+      "ast": 0,
+      "tc": 0,
+      "blk": 0,
+      "tk": 0,
+      "faul": 0,
       "af": 0,
       "pm": 0,
       "vp": 0
