@@ -10,8 +10,8 @@
    "durum": "bitti",
    "ev": "TED ANKARA KOLEJLİLER",
    "dep": "KONYA BÜYÜKŞEHİR BELEDİYESİ SPOR",
-   "evSkor": "78",
-   "depSkor": "81",
+   "evSkor": 78,
+   "depSkor": 81,
    "salon": "Gölbaşı Spor Salonu",
    "yayin": "Youtube / TBF TV"
   },
@@ -23,8 +23,8 @@
    "durum": "bitti",
    "ev": "CEDİ OSMAN BASKETBOL",
    "dep": "BÜYÜKÇEKMECE BASKETBOL",
-   "evSkor": "66",
-   "depSkor": "82",
+   "evSkor": 66,
+   "depSkor": 82,
    "salon": "Gazanfer Bilge Spor Salonu",
    "yayin": "HT SPOR"
   },
@@ -36,15 +36,15 @@
    "durum": "canli",
    "ev": "KİPAŞ K.B.B.",
    "dep": "iLab BASKETBOL",
-   "evSkor": "86",
-   "depSkor": "87",
+   "evSkor": "106",
+   "depSkor": "104",
    "salon": "Kahramanmaraş Merkez Spor Salonu",
    "yayin": "Youtube / TBF TV",
    "canliDurum": {
-    "periyot": 1,
-    "saat": "03:31",
+    "periyot": 2,
+    "saat": "00:00",
     "uzatma": true,
-    "hucum": "ev"
+    "hucum": null
    }
   },
   {
@@ -55,15 +55,15 @@
    "durum": "canli",
    "ev": "FENERBAHÇE GELİŞİM",
    "dep": "GÖZTEPE ISONEM",
-   "evSkor": "49",
-   "depSkor": "41",
+   "evSkor": "74",
+   "depSkor": "69",
    "salon": "Fenerbahçe Metro Enerji Spor Salonu",
    "yayin": "Youtube / TBF TV",
    "canliDurum": {
-    "periyot": 2,
-    "saat": "00:00",
+    "periyot": 4,
+    "saat": "03:23",
     "uzatma": false,
-    "hucum": null
+    "hucum": "ev"
    }
   },
   {

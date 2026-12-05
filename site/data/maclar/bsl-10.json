@@ -10,8 +10,8 @@
    "durum": "bitti",
    "ev": "ESENLER EROKSPOR",
    "dep": "KARŞIYAKA",
-   "evSkor": "89",
-   "depSkor": "92",
+   "evSkor": 89,
+   "depSkor": 92,
    "salon": "Beşiktaş Akatlar Spor Kompleksi",
    "yayin": "beINSports"
   },
@@ -23,8 +23,8 @@
    "durum": "bitti",
    "ev": "ALİAĞA PETKİM SPOR",
    "dep": "BAHÇEŞEHİR KOLEJİ",
-   "evSkor": "86",
-   "depSkor": "91",
+   "evSkor": 86,
+   "depSkor": 91,
    "salon": "Enka Spor Salonu",
    "yayin": "beINSports"
   },
@@ -36,15 +36,15 @@
    "durum": "canli",
    "ev": "YUKATEL DENİZLİ BASKET",
    "dep": "BURSASPOR BASKETBOL",
-   "evSkor": "50",
-   "depSkor": "54",
+   "evSkor": "81",
+   "depSkor": "78",
    "salon": "Pamukkale Üniversitesi Spor Salonu",
    "yayin": "beINSports",
    "canliDurum": {
-    "periyot": 2,
-    "saat": "00:00",
+    "periyot": 4,
+    "saat": "07:10",
     "uzatma": false,
-    "hucum": null
+    "hucum": "dep"
    }
   },
   {
