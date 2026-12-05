@@ -569,6 +569,32 @@ def sonraki_hafta_basladi(haftalar, guncel, lig_id=LIG_ID):
                for m in maclar if not m["matchDate"].endswith("T00:00:00"))  # 00:00 = saati belli değil
 
 
+def fiba_hucum(d):
+    """Canlı maçta top kimde: sayı sayı akışın son belirleyici olayından 'ev' / 'dep' (kullanıcı 2026-12-05: skorda 45*-35).
+    İsabetli atış ve son serbest atış topu rakibe, ribaund / top çalma / hava atışı kazanmak topu o takıma geçirir, top kaybı
+    ve hücum faulü rakibe verir. Çeyrek ya da maç başı/sonu, kaçan atış (ribaund bekleniyor) ya da belirsizlikte None."""
+    olaylar = sorted(d.get("pbp") or [], key=lambda e: int(e.get("actionNumber") or 0), reverse=True)
+    for e in olaylar:
+        tur, alt, tno = e.get("actionType"), str(e.get("subType") or ""), e.get("tno")
+        if tur in ("period", "game"):
+            return None
+        if tno not in (1, 2):
+            continue
+        taraf, rakip = ("ev", "dep") if tno == 1 else ("dep", "ev")
+        if tur in ("2pt", "3pt"):
+            return rakip if e.get("success") else None
+        if tur == "freethrow":
+            kac, toplam = (alt.split("of") + [""])[:2]
+            if kac != toplam:
+                return taraf
+            return rakip if e.get("success") else None
+        if tur in ("rebound", "steal") or (tur == "jumpball" and alt == "won"):
+            return taraf
+        if tur == "turnover" or (tur == "foul" and alt == "offensive"):
+            return rakip
+    return None
+
+
 def canli_mac(mac, m, rehber):
     """TBF'de henüz "oynanmadı" görünen ama başlamış maçın canlı verisi FIBA'dan: mac sözlüğünü
     günceller, (stat, ozet) döndürür; canlı veri yoksa None."""
@@ -581,7 +607,7 @@ def canli_mac(mac, m, rehber):
     mac.update(durum="canli", evSkor=skorlar["ev"], depSkor=skorlar["dep"])
     # Son güncellemedeki çeyrek ve maç saati ("3. Çeyrek · 04:12")
     mac["canliDurum"] = {"periyot": d.get("period"), "saat": d.get("clock"),
-                         "uzatma": d.get("periodType") == "OVERTIME"}
+                         "uzatma": d.get("periodType") == "OVERTIME", "hucum": fiba_hucum(d)}
     return stat, ozet
 
 
