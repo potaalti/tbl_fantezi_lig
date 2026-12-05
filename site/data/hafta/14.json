@@ -22,15 +22,15 @@
    "durum": "canli",
    "ev": "CEDİ OSMAN BASKETBOL",
    "dep": "BÜYÜKÇEKMECE BASKETBOL",
-   "evSkor": "58",
+   "evSkor": "59",
    "depSkor": "72",
    "salon": "Gazanfer Bilge Spor Salonu",
    "yayin": "HT SPOR",
    "canliDurum": {
     "periyot": 4,
-    "saat": "05:56",
+    "saat": "05:32",
     "uzatma": false,
-    "hucum": "dep"
+    "hucum": "ev"
    }
   },
   {
@@ -57,13 +57,19 @@
    "lig": "tbl",
    "hafta": 14,
    "tarih": "2026-12-05T18:00:00",
-   "durum": "oynanmadi",
+   "durum": "canli",
    "ev": "FENERBAHÇE GELİŞİM",
    "dep": "GÖZTEPE ISONEM",
-   "evSkor": null,
-   "depSkor": null,
+   "evSkor": "0",
+   "depSkor": "2",
    "salon": "Fenerbahçe Metro Enerji Spor Salonu",
-   "yayin": "Youtube / TBF TV"
+   "yayin": "Youtube / TBF TV",
+   "canliDurum": {
+    "periyot": 1,
+    "saat": "09:17",
+    "uzatma": false,
+    "hucum": "dep"
+   }
   },
   {
    "id": 346021,
@@ -330,7 +336,7 @@
    "ad": "Mbala Mendzana",
    "takim": "CEDİ OSMAN BASKETBOL",
    "vp": 15,
-   "saniye": 1466,
+   "saniye": 1490,
    "maclar": [
     346020
    ]
@@ -347,8 +353,8 @@
   "189840": {
    "ad": "Umut Geçen",
    "takim": "CEDİ OSMAN BASKETBOL",
-   "vp": 18,
-   "saniye": 1923,
+   "vp": 20,
+   "saniye": 1947,
    "maclar": [
     346020
    ]
@@ -357,7 +363,7 @@
    "ad": "Nusret Yıldırım",
    "takim": "CEDİ OSMAN BASKETBOL",
    "vp": 4,
-   "saniye": 1179,
+   "saniye": 1203,
    "maclar": [
     346020
    ]
@@ -393,7 +399,7 @@
    "ad": "Yağız Aksu",
    "takim": "CEDİ OSMAN BASKETBOL",
    "vp": -2,
-   "saniye": 365,
+   "saniye": 389,
    "maclar": [
     346020
    ]
@@ -402,7 +408,7 @@
    "ad": "Demir Öztürk",
    "takim": "CEDİ OSMAN BASKETBOL",
    "vp": 5,
-   "saniye": 513,
+   "saniye": 537,
    "maclar": [
     346020
    ]
@@ -438,7 +444,7 @@
    "ad": "Jordan Barnes",
    "takim": "BÜYÜKÇEKMECE BASKETBOL",
    "vp": 21,
-   "saniye": 1566,
+   "saniye": 1590,
    "maclar": [
     346020
    ]
@@ -447,7 +453,7 @@
    "ad": "Tevfik Akdamar",
    "takim": "BÜYÜKÇEKMECE BASKETBOL",
    "vp": 9,
-   "saniye": 1780,
+   "saniye": 1804,
    "maclar": [
     346020
    ]
@@ -455,8 +461,8 @@
   "116084": {
    "ad": "Mustafa Baştürk",
    "takim": "BÜYÜKÇEKMECE BASKETBOL",
-   "vp": 11,
-   "saniye": 1207,
+   "vp": 10,
+   "saniye": 1231,
    "maclar": [
     346020
    ]
@@ -474,7 +480,7 @@
    "ad": "Can Uğur Öğüt",
    "takim": "BÜYÜKÇEKMECE BASKETBOL",
    "vp": 19,
-   "saniye": 1714,
+   "saniye": 1738,
    "maclar": [
     346020
    ]
@@ -519,7 +525,7 @@
    "ad": "Erdinç Alex Koyun",
    "takim": "BÜYÜKÇEKMECE BASKETBOL",
    "vp": 7,
-   "saniye": 869,
+   "saniye": 893,
    "maclar": [
     346020
    ]
@@ -756,6 +762,222 @@
    "saniye": 0,
    "maclar": [
     346016
+   ]
+  },
+  "777243": {
+   "ad": "Erik Jamal Pratt",
+   "takim": "FENERBAHÇE GELİŞİM",
+   "vp": -1,
+   "saniye": 55,
+   "maclar": [
+    346018
+   ]
+  },
+  "318204": {
+   "ad": "Demircan Demir",
+   "takim": "FENERBAHÇE GELİŞİM",
+   "vp": 0,
+   "saniye": 55,
+   "maclar": [
+    346018
+   ]
+  },
+  "487707": {
+   "ad": "Ömer Yusuf Şık",
+   "takim": "FENERBAHÇE GELİŞİM",
+   "vp": 0,
+   "saniye": 55,
+   "maclar": [
+    346018
+   ]
+  },
+  "777244": {
+   "ad": "Justyn Alonzo Hamilton",
+   "takim": "FENERBAHÇE GELİŞİM",
+   "vp": 0,
+   "saniye": 55,
+   "maclar": [
+    346018
+   ]
+  },
+  "378292": {
+   "ad": "Yiğit Yancı",
+   "takim": "FENERBAHÇE GELİŞİM",
+   "vp": 0,
+   "saniye": 55,
+   "maclar": [
+    346018
+   ]
+  },
+  "404462": {
+   "ad": "Yağız Cumalıoğlu",
+   "takim": "FENERBAHÇE GELİŞİM",
+   "vp": 0,
+   "saniye": 0,
+   "maclar": [
+    346018
+   ]
+  },
+  "393217": {
+   "ad": "Ali Yiğit Yılmaz",
+   "takim": "FENERBAHÇE GELİŞİM",
+   "vp": 0,
+   "saniye": 0,
+   "maclar": [
+    346018
+   ]
+  },
+  "403578": {
+   "ad": "Bartu Encü",
+   "takim": "FENERBAHÇE GELİŞİM",
+   "vp": 0,
+   "saniye": 0,
+   "maclar": [
+    346018
+   ]
+  },
+  "375276": {
+   "ad": "Ata Özbek",
+   "takim": "FENERBAHÇE GELİŞİM",
+   "vp": 0,
+   "saniye": 0,
+   "maclar": [
+    346018
+   ]
+  },
+  "378297": {
+   "ad": "Eren Deniz",
+   "takim": "FENERBAHÇE GELİŞİM",
+   "vp": 0,
+   "saniye": 0,
+   "maclar": [
+    346018
+   ]
+  },
+  "356549": {
+   "ad": "Hakan Gökçek",
+   "takim": "FENERBAHÇE GELİŞİM",
+   "vp": 0,
+   "saniye": 0,
+   "maclar": [
+    346018
+   ]
+  },
+  "403489": {
+   "ad": "Efe Doran Turhanoğlu",
+   "takim": "FENERBAHÇE GELİŞİM",
+   "vp": 0,
+   "saniye": 0,
+   "maclar": [
+    346018
+   ]
+  },
+  "786709": {
+   "ad": "Deandre Pinckney",
+   "takim": "GÖZTEPE ISONEM",
+   "vp": 1,
+   "saniye": 55,
+   "maclar": [
+    346018
+   ]
+  },
+  "316467": {
+   "ad": "Emir Arda Sivas",
+   "takim": "GÖZTEPE ISONEM",
+   "vp": 0,
+   "saniye": 55,
+   "maclar": [
+    346018
+   ]
+  },
+  "39445": {
+   "ad": "Fatih Cantitiz",
+   "takim": "GÖZTEPE ISONEM",
+   "vp": 0,
+   "saniye": 55,
+   "maclar": [
+    346018
+   ]
+  },
+  "196982": {
+   "ad": "Ahmet Can Duran",
+   "takim": "GÖZTEPE ISONEM",
+   "vp": 2,
+   "saniye": 55,
+   "maclar": [
+    346018
+   ]
+  },
+  "287583": {
+   "ad": "Eray Büyükcangaz",
+   "takim": "GÖZTEPE ISONEM",
+   "vp": 0,
+   "saniye": 55,
+   "maclar": [
+    346018
+   ]
+  },
+  "163820": {
+   "ad": "Berke Atar",
+   "takim": "GÖZTEPE ISONEM",
+   "vp": 0,
+   "saniye": 0,
+   "maclar": [
+    346018
+   ]
+  },
+  "375553": {
+   "ad": "Kerem Soyuçaylı",
+   "takim": "GÖZTEPE ISONEM",
+   "vp": 0,
+   "saniye": 0,
+   "maclar": [
+    346018
+   ]
+  },
+  "223176": {
+   "ad": "Murat Can Esen",
+   "takim": "GÖZTEPE ISONEM",
+   "vp": 0,
+   "saniye": 0,
+   "maclar": [
+    346018
+   ]
+  },
+  "790497": {
+   "ad": "Tyrese Dy'shawn Hunter",
+   "takim": "GÖZTEPE ISONEM",
+   "vp": 0,
+   "saniye": 0,
+   "maclar": [
+    346018
+   ]
+  },
+  "132341": {
+   "ad": "Kaan Sarıaslan",
+   "takim": "GÖZTEPE ISONEM",
+   "vp": 0,
+   "saniye": 0,
+   "maclar": [
+    346018
+   ]
+  },
+  "384273": {
+   "ad": "Rijad Aydın",
+   "takim": "GÖZTEPE ISONEM",
+   "vp": 0,
+   "saniye": 0,
+   "maclar": [
+    346018
+   ]
+  },
+  "399293": {
+   "ad": "Deniz Savut",
+   "takim": "GÖZTEPE ISONEM",
+   "vp": 0,
+   "saniye": 0,
+   "maclar": [
+    346018
    ]
   }
  }
