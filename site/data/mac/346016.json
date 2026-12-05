@@ -13,7 +13,7 @@
     "ad": "Brandon Jefferson",
     "no": "3",
     "ilk5": true,
-    "sure": "27:39",
+    "sure": "28:03",
     "sayi": 18,
     "iki": [
      1,
@@ -45,7 +45,7 @@
     "ad": "Burak Gözeneli",
     "no": "4",
     "ilk5": true,
-    "sure": "29:17",
+    "sure": "29:41",
     "sayi": 16,
     "iki": [
      4,
@@ -77,7 +77,7 @@
     "ad": "Batın Tuna",
     "no": "7",
     "ilk5": true,
-    "sure": "18:26",
+    "sure": "18:50",
     "sayi": 11,
     "iki": [
      1,
@@ -109,7 +109,7 @@
     "ad": "Deniz Çelen",
     "no": "13",
     "ilk5": true,
-    "sure": "18:01",
+    "sure": "18:25",
     "sayi": 6,
     "iki": [
      0,
@@ -265,7 +265,7 @@
     "ad": "Koray Çekici",
     "no": "6",
     "ilk5": false,
-    "sure": "13:49",
+    "sure": "14:13",
     "sayi": 6,
     "iki": [
      2,
@@ -407,7 +407,7 @@
    "benc": 15,
    "fark": 11,
    "seri": 7,
-   "lider": 960,
+   "lider": 984,
    "degisim": 8,
    "esitlik": 7
   },
@@ -422,7 +422,7 @@
     "ad": "Eray Akyüz",
     "no": "1",
     "ilk5": true,
-    "sure": "30:44",
+    "sure": "31:08",
     "sayi": 8,
     "iki": [
      1,
@@ -485,7 +485,7 @@
     "ad": "Cihat Dalgalı",
     "no": "16",
     "ilk5": true,
-    "sure": "25:15",
+    "sure": "25:40",
     "sayi": 9,
     "iki": [
      4,
@@ -509,14 +509,15 @@
     "faul": 3,
     "af": 2,
     "pm": "-5",
-    "vp": 11
+    "vp": 11,
+    "sahada": true
    },
    {
     "id": "776565",
     "ad": "Jeremiah Lamonure Tilmon Jr",
     "no": "23",
     "ilk5": true,
-    "sure": "26:58",
+    "sure": "27:22",
     "sayi": 15,
     "iki": [
      7,
@@ -548,7 +549,7 @@
     "ad": "Stefan Tyler Moody",
     "no": "42",
     "ilk5": true,
-    "sure": "28:02",
+    "sure": "28:26",
     "sayi": 18,
     "iki": [
      2,
@@ -642,7 +643,7 @@
     "ad": "Batuhan Acar",
     "no": "7",
     "ilk5": false,
-    "sure": "20:11",
+    "sure": "20:35",
     "sayi": 9,
     "iki": [
      3,
@@ -698,8 +699,7 @@
     "faul": 3,
     "af": 0,
     "pm": "-8",
-    "vp": 2,
-    "sahada": true
+    "vp": 2
    },
    {
     "id": "446970",
@@ -828,13 +828,13 @@
  "yayin": "Youtube / TBF TV",
  "canliDurum": {
   "periyot": 4,
-  "saat": "05:44",
+  "saat": "05:19",
   "uzatma": false,
   "hucum": "dep"
  },
  "fark": {
   "sure": 2400,
-  "simdi": 2056,
+  "simdi": 2081,
   "d": [
    [
     0,
@@ -2793,7 +2793,7 @@
    "ev": {
     "oyuncular": {
      "3": {
-      "sn": 256,
+      "sn": 281,
       "sayi": 4,
       "iki": [
        0,
@@ -2874,7 +2874,7 @@
       "vp": 1
      },
      "4": {
-      "sn": 256,
+      "sn": 281,
       "sayi": 0,
       "iki": [
        0,
@@ -2901,7 +2901,7 @@
       "vp": 2
      },
      "6": {
-      "sn": 256,
+      "sn": 281,
       "sayi": 6,
       "iki": [
        2,
@@ -2928,7 +2928,7 @@
       "vp": 5
      },
      "13": {
-      "sn": 79,
+      "sn": 104,
       "sayi": 0,
       "iki": [
        0,
@@ -2955,7 +2955,7 @@
       "vp": 2
      },
      "7": {
-      "sn": 29,
+      "sn": 54,
       "sayi": 0,
       "iki": [
        0,
@@ -2987,13 +2987,13 @@
      "sr": 0,
      "rib": 0,
      "tk": 0,
-     "faul": 0
+     "faul": 1
     }
    },
    "dep": {
     "oyuncular": {
      "1": {
-      "sn": 256,
+      "sn": 281,
       "sayi": 0,
       "iki": [
        0,
@@ -3020,7 +3020,7 @@
       "vp": -1
      },
      "7": {
-      "sn": 256,
+      "sn": 281,
       "sayi": 0,
       "iki": [
        0,
@@ -3047,7 +3047,7 @@
       "vp": 0
      },
      "16": {
-      "sn": 85,
+      "sn": 110,
       "sayi": 0,
       "iki": [
        0,
@@ -3128,7 +3128,7 @@
       "vp": 0
      },
      "42": {
-      "sn": 238,
+      "sn": 263,
       "sayi": 2,
       "iki": [
        1,
@@ -3155,7 +3155,7 @@
       "vp": 2
      },
      "23": {
-      "sn": 171,
+      "sn": 196,
       "sayi": 2,
       "iki": [
        1,
@@ -3280,7 +3280,7 @@
     "benc": 6,
     "fark": 4,
     "seri": 6,
-    "lider": 79,
+    "lider": 104,
     "degisim": 3,
     "esitlik": 3
    },
@@ -3332,7 +3332,7 @@
     "benc": 6,
     "fark": 4,
     "seri": 6,
-    "lider": 79,
+    "lider": 104,
     "degisim": 3,
     "esitlik": 4
    },
