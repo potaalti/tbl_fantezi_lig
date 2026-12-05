@@ -13466,20 +13466,11 @@
     "ulke": "ALMANYA"
    },
    {
-    "id": "131296",
-    "ad": "Kenan Sipahi",
-    "takim": "BAHÇEŞEHİR KOLEJİ",
-    "pm": 6,
-    "fark": 6,
-    "mac": 1,
-    "ulke": "TÜRKİYE"
-   },
-   {
     "id": "734506",
     "ad": "Malachi Flynn",
     "takim": "BAHÇEŞEHİR KOLEJİ",
-    "pm": 6,
-    "fark": 6,
+    "pm": 8,
+    "fark": 8,
     "mac": 1,
     "ulke": "TÜRKİYE"
    },
@@ -13487,8 +13478,8 @@
     "id": "734505",
     "ad": "Trevion Williams",
     "takim": "BAHÇEŞEHİR KOLEJİ",
-    "pm": 6,
-    "fark": 6,
+    "pm": 8,
+    "fark": 8,
     "mac": 1,
     "ulke": "ABD"
    },
@@ -13496,10 +13487,19 @@
     "id": "608898",
     "ad": "Tyler Cavanaugh",
     "takim": "BAHÇEŞEHİR KOLEJİ",
-    "pm": 6,
-    "fark": 6,
+    "pm": 8,
+    "fark": 8,
     "mac": 1,
     "ulke": "ABD"
+   },
+   {
+    "id": "131296",
+    "ad": "Kenan Sipahi",
+    "takim": "BAHÇEŞEHİR KOLEJİ",
+    "pm": 6,
+    "fark": 8,
+    "mac": 1,
+    "ulke": "TÜRKİYE"
    },
    {
     "id": "667498",
@@ -13524,7 +13524,7 @@
     "ad": "Isiaha Mike",
     "takim": "BAHÇEŞEHİR KOLEJİ",
     "pm": 5,
-    "fark": 6,
+    "fark": 8,
     "mac": 1,
     "ulke": "KANADA"
    },
@@ -13565,6 +13565,15 @@
     "ulke": "ABD"
    },
    {
+    "id": "384595",
+    "ad": "Mateusz Ponitka",
+    "takim": "BAHÇEŞEHİR KOLEJİ",
+    "pm": 3,
+    "fark": 8,
+    "mac": 1,
+    "ulke": "POLONYA"
+   },
+   {
     "id": "500079",
     "ad": "Rashard Kelly",
     "takim": "KARŞIYAKA",
@@ -13581,6 +13590,15 @@
     "fark": 3,
     "mac": 1,
     "ulke": "FRANSA"
+   },
+   {
+    "id": "609095",
+    "ad": "Marcquise Reed",
+    "takim": "BAHÇEŞEHİR KOLEJİ",
+    "pm": 2,
+    "fark": 8,
+    "mac": 1,
+    "ulke": "ABD"
    },
    {
     "id": "120437",
@@ -13608,24 +13626,6 @@
     "fark": 3,
     "mac": 1,
     "ulke": "TÜRKİYE"
-   },
-   {
-    "id": "384595",
-    "ad": "Mateusz Ponitka",
-    "takim": "BAHÇEŞEHİR KOLEJİ",
-    "pm": 1,
-    "fark": 6,
-    "mac": 1,
-    "ulke": "POLONYA"
-   },
-   {
-    "id": "572386",
-    "ad": "Olivier Hanlan",
-    "takim": "ALİAĞA PETKİM SPOR",
-    "pm": -1,
-    "fark": -6,
-    "mac": 1,
-    "ulke": "KANADA"
    },
    {
     "id": "606624",
@@ -13664,6 +13664,15 @@
     "ulke": "ABD"
    },
    {
+    "id": "572386",
+    "ad": "Olivier Hanlan",
+    "takim": "ALİAĞA PETKİM SPOR",
+    "pm": -3,
+    "fark": -8,
+    "mac": 1,
+    "ulke": "KANADA"
+   },
+   {
     "id": "778079",
     "ad": "Amadou Sow",
     "takim": "ESENLER EROKSPOR",
@@ -13686,45 +13695,9 @@
     "ad": "Max Abmas",
     "takim": "ALİAĞA PETKİM SPOR",
     "pm": -5,
-    "fark": -6,
+    "fark": -8,
     "mac": 1,
     "ulke": "ABD"
-   },
-   {
-    "id": "778279",
-    "ad": "Chris Horton",
-    "takim": "ALİAĞA PETKİM SPOR",
-    "pm": -6,
-    "fark": -6,
-    "mac": 1,
-    "ulke": "ABD"
-   },
-   {
-    "id": "778249",
-    "ad": "Keandre Cook",
-    "takim": "ALİAĞA PETKİM SPOR",
-    "pm": -6,
-    "fark": -6,
-    "mac": 1,
-    "ulke": "ABD"
-   },
-   {
-    "id": "516236",
-    "ad": "Khyri Thomas",
-    "takim": "ALİAĞA PETKİM SPOR",
-    "pm": -6,
-    "fark": -6,
-    "mac": 1,
-    "ulke": "ABD"
-   },
-   {
-    "id": "310250",
-    "ad": "Yiğit Onan",
-    "takim": "ALİAĞA PETKİM SPOR",
-    "pm": -6,
-    "fark": -6,
-    "mac": 1,
-    "ulke": "TÜRKİYE"
    },
    {
     "id": "351474",
@@ -13732,6 +13705,42 @@
     "takim": "ESENLER EROKSPOR",
     "pm": -6,
     "fark": -3,
+    "mac": 1,
+    "ulke": "TÜRKİYE"
+   },
+   {
+    "id": "778279",
+    "ad": "Chris Horton",
+    "takim": "ALİAĞA PETKİM SPOR",
+    "pm": -8,
+    "fark": -8,
+    "mac": 1,
+    "ulke": "ABD"
+   },
+   {
+    "id": "778249",
+    "ad": "Keandre Cook",
+    "takim": "ALİAĞA PETKİM SPOR",
+    "pm": -8,
+    "fark": -8,
+    "mac": 1,
+    "ulke": "ABD"
+   },
+   {
+    "id": "516236",
+    "ad": "Khyri Thomas",
+    "takim": "ALİAĞA PETKİM SPOR",
+    "pm": -8,
+    "fark": -8,
+    "mac": 1,
+    "ulke": "ABD"
+   },
+   {
+    "id": "310250",
+    "ad": "Yiğit Onan",
+    "takim": "ALİAĞA PETKİM SPOR",
+    "pm": -8,
+    "fark": -8,
     "mac": 1,
     "ulke": "TÜRKİYE"
    },
@@ -13760,8 +13769,8 @@
    "id": "734505",
    "ad": "Trevion Williams",
    "takim": "BAHÇEŞEHİR KOLEJİ",
-   "pm": 103,
-   "fark": 121,
+   "pm": 105,
+   "fark": 123,
    "mac": 10,
    "ulke": "ABD"
   },
@@ -13769,8 +13778,8 @@
    "id": "734506",
    "ad": "Malachi Flynn",
    "takim": "BAHÇEŞEHİR KOLEJİ",
-   "pm": 98,
-   "fark": 136,
+   "pm": 100,
+   "fark": 138,
    "mac": 9,
    "ulke": "TÜRKİYE"
   },
@@ -13788,7 +13797,7 @@
    "ad": "Kenan Sipahi",
    "takim": "BAHÇEŞEHİR KOLEJİ",
    "pm": 86,
-   "fark": 121,
+   "fark": 123,
    "mac": 10,
    "ulke": "TÜRKİYE"
   },
@@ -13814,8 +13823,8 @@
    "id": "608898",
    "ad": "Tyler Cavanaugh",
    "takim": "BAHÇEŞEHİR KOLEJİ",
-   "pm": 70,
-   "fark": 121,
+   "pm": 72,
+   "fark": 123,
    "mac": 10,
    "ulke": "ABD"
   },
@@ -13838,6 +13847,15 @@
    "ulke": "TÜRKİYE"
   },
   {
+   "id": "384595",
+   "ad": "Mateusz Ponitka",
+   "takim": "BAHÇEŞEHİR KOLEJİ",
+   "pm": 60,
+   "fark": 123,
+   "mac": 10,
+   "ulke": "POLONYA"
+  },
+  {
    "id": "781548",
    "ad": "KJ Simpson",
    "takim": "GALATASARAY MCT TECHNIC",
@@ -13845,15 +13863,6 @@
    "fark": 69,
    "mac": 6,
    "ulke": "ABD"
-  },
-  {
-   "id": "384595",
-   "ad": "Mateusz Ponitka",
-   "takim": "BAHÇEŞEHİR KOLEJİ",
-   "pm": 58,
-   "fark": 121,
-   "mac": 10,
-   "ulke": "POLONYA"
   },
   {
    "id": "473261",
@@ -14067,7 +14076,7 @@
    "ad": "Isiaha Mike",
    "takim": "BAHÇEŞEHİR KOLEJİ",
    "pm": 31,
-   "fark": 75,
+   "fark": 77,
    "mac": 5,
    "ulke": "KANADA"
   },
@@ -14117,6 +14126,15 @@
    "ulke": "ABD"
   },
   {
+   "id": "609095",
+   "ad": "Marcquise Reed",
+   "takim": "BAHÇEŞEHİR KOLEJİ",
+   "pm": 25,
+   "fark": 123,
+   "mac": 10,
+   "ulke": "ABD"
+  },
+  {
    "id": "609083",
    "ad": "Steven Enoch",
    "takim": "KARŞIYAKA",
@@ -14135,15 +14153,6 @@
    "ulke": "TÜRKİYE"
   },
   {
-   "id": "609095",
-   "ad": "Marcquise Reed",
-   "takim": "BAHÇEŞEHİR KOLEJİ",
-   "pm": 23,
-   "fark": 115,
-   "mac": 9,
-   "ulke": "ABD"
-  },
-  {
    "id": "778403",
    "ad": "Santi Yusta",
    "takim": "ANADOLU EFES",
@@ -14151,24 +14160,6 @@
    "fark": 28,
    "mac": 5,
    "ulke": "İSPANYA"
-  },
-  {
-   "id": "778279",
-   "ad": "Chris Horton",
-   "takim": "ALİAĞA PETKİM SPOR",
-   "pm": 21,
-   "fark": -18,
-   "mac": 10,
-   "ulke": "ABD"
-  },
-  {
-   "id": "778249",
-   "ad": "Keandre Cook",
-   "takim": "ALİAĞA PETKİM SPOR",
-   "pm": 21,
-   "fark": -18,
-   "mac": 10,
-   "ulke": "ABD"
   },
   {
    "id": "157002",
@@ -14187,6 +14178,24 @@
    "fark": 100,
    "mac": 8,
    "ulke": "TÜRKİYE"
+  },
+  {
+   "id": "778279",
+   "ad": "Chris Horton",
+   "takim": "ALİAĞA PETKİM SPOR",
+   "pm": 19,
+   "fark": -20,
+   "mac": 10,
+   "ulke": "ABD"
+  },
+  {
+   "id": "778249",
+   "ad": "Keandre Cook",
+   "takim": "ALİAĞA PETKİM SPOR",
+   "pm": 19,
+   "fark": -20,
+   "mac": 10,
+   "ulke": "ABD"
   },
   {
    "id": "410568",
@@ -14214,15 +14223,6 @@
    "fark": 86,
    "mac": 9,
    "ulke": "BELÇİKA"
-  },
-  {
-   "id": "310250",
-   "ad": "Yiğit Onan",
-   "takim": "ALİAĞA PETKİM SPOR",
-   "pm": 17,
-   "fark": -18,
-   "mac": 10,
-   "ulke": "TÜRKİYE"
   },
   {
    "id": "697020",
@@ -14270,6 +14270,15 @@
    "ulke": "TÜRKİYE"
   },
   {
+   "id": "310250",
+   "ad": "Yiğit Onan",
+   "takim": "ALİAĞA PETKİM SPOR",
+   "pm": 15,
+   "fark": -20,
+   "mac": 10,
+   "ulke": "TÜRKİYE"
+  },
+  {
    "id": "197570",
    "ad": "Leon Apaydın",
    "takim": "TOFAŞ",
@@ -14277,15 +14286,6 @@
    "fark": -31,
    "mac": 8,
    "ulke": "TÜRKİYE"
-  },
-  {
-   "id": "516236",
-   "ad": "Khyri Thomas",
-   "takim": "ALİAĞA PETKİM SPOR",
-   "pm": 14,
-   "fark": -18,
-   "mac": 10,
-   "ulke": "ABD"
   },
   {
    "id": "442131",
@@ -14303,6 +14303,15 @@
    "pm": 13,
    "fark": 0,
    "mac": 2,
+   "ulke": "ABD"
+  },
+  {
+   "id": "516236",
+   "ad": "Khyri Thomas",
+   "takim": "ALİAĞA PETKİM SPOR",
+   "pm": 12,
+   "fark": -20,
+   "mac": 10,
    "ulke": "ABD"
   },
   {
@@ -15237,7 +15246,7 @@
    "ad": "Max Abmas",
    "takim": "ALİAĞA PETKİM SPOR",
    "pm": -17,
-   "fark": -18,
+   "fark": -20,
    "mac": 10,
    "ulke": "ABD"
   },
@@ -15323,15 +15332,6 @@
    "ulke": "ABD"
   },
   {
-   "id": "572386",
-   "ad": "Olivier Hanlan",
-   "takim": "ALİAĞA PETKİM SPOR",
-   "pm": -20,
-   "fark": -18,
-   "mac": 10,
-   "ulke": "KANADA"
-  },
-  {
    "id": "667814",
    "ad": "Wade Baldwin IV",
    "takim": "FENERBAHÇE TARFİN",
@@ -15384,6 +15384,15 @@
    "fark": -22,
    "mac": 3,
    "ulke": "TÜRKİYE"
+  },
+  {
+   "id": "572386",
+   "ad": "Olivier Hanlan",
+   "takim": "ALİAĞA PETKİM SPOR",
+   "pm": -22,
+   "fark": -20,
+   "mac": 10,
+   "ulke": "KANADA"
   },
   {
    "id": "160245",
