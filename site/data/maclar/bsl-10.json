@@ -46,13 +46,19 @@
    "lig": "bsl",
    "hafta": 10,
    "tarih": "2026-12-05T20:30:00",
-   "durum": "oynanmadi",
+   "durum": "canli",
    "ev": "TOFAŞ",
    "dep": "GALATASARAY MCT TECHNIC",
-   "evSkor": null,
-   "depSkor": null,
+   "evSkor": "0",
+   "depSkor": "0",
    "salon": "Tofaş Spor Salonu",
-   "yayin": "beINSports"
+   "yayin": "beINSports",
+   "canliDurum": {
+    "periyot": 1,
+    "saat": "09:43",
+    "uzatma": false,
+    "hucum": "ev"
+   }
   },
   {
    "id": 346349,
