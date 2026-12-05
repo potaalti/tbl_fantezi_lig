@@ -10,15 +10,15 @@
    "durum": "canli",
    "ev": "TED ANKARA KOLEJLİLER",
    "dep": "KONYA BÜYÜKŞEHİR BELEDİYESİ SPOR",
-   "evSkor": "66",
-   "depSkor": "73",
+   "evSkor": "69",
+   "depSkor": "75",
    "salon": "Gölbaşı Spor Salonu",
    "yayin": "Youtube / TBF TV",
    "canliDurum": {
     "periyot": 4,
-    "saat": "07:10",
+    "saat": "06:21",
     "uzatma": false,
-    "hucum": "ev"
+    "hucum": "dep"
    }
   },
   {
@@ -26,13 +26,19 @@
    "lig": "tbl",
    "hafta": 14,
    "tarih": "2026-12-05T16:30:00",
-   "durum": "oynanmadi",
+   "durum": "canli",
    "ev": "CEDİ OSMAN BASKETBOL",
    "dep": "BÜYÜKÇEKMECE BASKETBOL",
-   "evSkor": null,
-   "depSkor": null,
+   "evSkor": "0",
+   "depSkor": "0",
    "salon": "Gazanfer Bilge Spor Salonu",
-   "yayin": "HT SPOR"
+   "yayin": "HT SPOR",
+   "canliDurum": {
+    "periyot": 1,
+    "saat": "09:26",
+    "uzatma": false,
+    "hucum": "dep"
+   }
   },
   {
    "id": 346016,
