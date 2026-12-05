@@ -99,7 +99,8 @@
     "faul": 0,
     "af": 1,
     "pm": "-13",
-    "vp": -1
+    "vp": -1,
+    "sahada": true
    },
    {
     "id": "222955",
@@ -255,8 +256,7 @@
     "faul": 1,
     "af": 0,
     "pm": "-2",
-    "vp": -3,
-    "sahada": true
+    "vp": -3
    },
    {
     "id": "471334",
@@ -821,8 +821,8 @@
  "salon": "Gazanfer Bilge Spor Salonu",
  "yayin": "HT SPOR",
  "canliDurum": {
-  "periyot": 1,
-  "saat": "00:00",
+  "periyot": 2,
+  "saat": "10:00",
   "uzatma": false,
   "hucum": null
  },
