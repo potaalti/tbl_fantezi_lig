@@ -22,13 +22,13 @@
    "durum": "canli",
    "ev": "CEDİ OSMAN BASKETBOL",
    "dep": "BÜYÜKÇEKMECE BASKETBOL",
-   "evSkor": "61",
-   "depSkor": "72",
+   "evSkor": "63",
+   "depSkor": "77",
    "salon": "Gazanfer Bilge Spor Salonu",
    "yayin": "HT SPOR",
    "canliDurum": {
     "periyot": 4,
-    "saat": "03:27",
+    "saat": "02:13",
     "uzatma": false,
     "hucum": "dep"
    }
@@ -47,9 +47,9 @@
    "yayin": "Youtube / TBF TV",
    "canliDurum": {
     "periyot": 3,
-    "saat": "09:39",
+    "saat": "09:02",
     "uzatma": false,
-    "hucum": null
+    "hucum": "dep"
    }
   },
   {
@@ -61,12 +61,12 @@
    "ev": "FENERBAHÇE GELİŞİM",
    "dep": "GÖZTEPE ISONEM",
    "evSkor": "8",
-   "depSkor": "2",
+   "depSkor": "6",
    "salon": "Fenerbahçe Metro Enerji Spor Salonu",
    "yayin": "Youtube / TBF TV",
    "canliDurum": {
     "periyot": 1,
-    "saat": "06:35",
+    "saat": "05:43",
     "uzatma": false,
     "hucum": "dep"
    }
@@ -353,8 +353,8 @@
   "189840": {
    "ad": "Umut Geçen",
    "takim": "CEDİ OSMAN BASKETBOL",
-   "vp": 23,
-   "saniye": 2072,
+   "vp": 25,
+   "saniye": 2146,
    "maclar": [
     346020
    ]
@@ -371,8 +371,8 @@
   "473518": {
    "ad": "Keshun Sherrill",
    "takim": "CEDİ OSMAN BASKETBOL",
-   "vp": 7,
-   "saniye": 1882,
+   "vp": 6,
+   "saniye": 1956,
    "maclar": [
     346020
    ]
@@ -399,7 +399,7 @@
    "ad": "Yağız Aksu",
    "takim": "CEDİ OSMAN BASKETBOL",
    "vp": -2,
-   "saniye": 514,
+   "saniye": 588,
    "maclar": [
     346020
    ]
@@ -408,7 +408,7 @@
    "ad": "Demir Öztürk",
    "takim": "CEDİ OSMAN BASKETBOL",
    "vp": 5,
-   "saniye": 662,
+   "saniye": 736,
    "maclar": [
     346020
    ]
@@ -435,7 +435,7 @@
    "ad": "Ali Işık",
    "takim": "CEDİ OSMAN BASKETBOL",
    "vp": 0,
-   "saniye": 435,
+   "saniye": 509,
    "maclar": [
     346020
    ]
@@ -443,8 +443,8 @@
   "665900": {
    "ad": "Jordan Barnes",
    "takim": "BÜYÜKÇEKMECE BASKETBOL",
-   "vp": 20,
-   "saniye": 1715,
+   "vp": 21,
+   "saniye": 1789,
    "maclar": [
     346020
    ]
@@ -452,8 +452,8 @@
   "198380": {
    "ad": "Tevfik Akdamar",
    "takim": "BÜYÜKÇEKMECE BASKETBOL",
-   "vp": 9,
-   "saniye": 1929,
+   "vp": 12,
+   "saniye": 2003,
    "maclar": [
     346020
    ]
@@ -461,8 +461,8 @@
   "116084": {
    "ad": "Mustafa Baştürk",
    "takim": "BÜYÜKÇEKMECE BASKETBOL",
-   "vp": 8,
-   "saniye": 1356,
+   "vp": 10,
+   "saniye": 1430,
    "maclar": [
     346020
    ]
@@ -479,8 +479,8 @@
   "55533": {
    "ad": "Can Uğur Öğüt",
    "takim": "BÜYÜKÇEKMECE BASKETBOL",
-   "vp": 19,
-   "saniye": 1863,
+   "vp": 20,
+   "saniye": 1937,
    "maclar": [
     346020
    ]
@@ -515,8 +515,8 @@
   "111242": {
    "ad": "Oğulcan Baykan",
    "takim": "BÜYÜKÇEKMECE BASKETBOL",
-   "vp": 1,
-   "saniye": 890,
+   "vp": 2,
+   "saniye": 964,
    "maclar": [
     346020
    ]
@@ -552,7 +552,7 @@
    "ad": "Brandon Jefferson",
    "takim": "KİPAŞ K.B.B.",
    "vp": 7,
-   "saniye": 919,
+   "saniye": 957,
    "maclar": [
     346016
    ]
@@ -560,8 +560,8 @@
   "214552": {
    "ad": "Burak Gözeneli",
    "takim": "KİPAŞ K.B.B.",
-   "vp": 8,
-   "saniye": 919,
+   "vp": 7,
+   "saniye": 957,
    "maclar": [
     346016
    ]
@@ -570,7 +570,7 @@
    "ad": "Batın Tuna",
    "takim": "KİPAŞ K.B.B.",
    "vp": 9,
-   "saniye": 709,
+   "saniye": 747,
    "maclar": [
     346016
    ]
@@ -579,7 +579,7 @@
    "ad": "Deniz Çelen",
    "takim": "KİPAŞ K.B.B.",
    "vp": 8,
-   "saniye": 589,
+   "saniye": 627,
    "maclar": [
     346016
    ]
@@ -588,7 +588,7 @@
    "ad": "Ike Nweke",
    "takim": "KİPAŞ K.B.B.",
    "vp": 7,
-   "saniye": 919,
+   "saniye": 957,
    "maclar": [
     346016
    ]
@@ -660,7 +660,7 @@
    "ad": "Eray Akyüz",
    "takim": "iLab BASKETBOL",
    "vp": 9,
-   "saniye": 1122,
+   "saniye": 1160,
    "maclar": [
     346016
    ]
@@ -669,7 +669,7 @@
    "ad": "Can Kaan Turgut",
    "takim": "iLab BASKETBOL",
    "vp": 6,
-   "saniye": 513,
+   "saniye": 551,
    "maclar": [
     346016
    ]
@@ -678,7 +678,7 @@
    "ad": "Cihat Dalgalı",
    "takim": "iLab BASKETBOL",
    "vp": 7,
-   "saniye": 849,
+   "saniye": 887,
    "maclar": [
     346016
    ]
@@ -687,7 +687,7 @@
    "ad": "Jeremiah Lamonure Tilmon Jr",
    "takim": "iLab BASKETBOL",
    "vp": 9,
-   "saniye": 1113,
+   "saniye": 1151,
    "maclar": [
     346016
    ]
@@ -696,7 +696,7 @@
    "ad": "Stefan Tyler Moody",
    "takim": "iLab BASKETBOL",
    "vp": 14,
-   "saniye": 960,
+   "saniye": 998,
    "maclar": [
     346016
    ]
@@ -768,7 +768,7 @@
    "ad": "Erik Jamal Pratt",
    "takim": "FENERBAHÇE GELİŞİM",
    "vp": 2,
-   "saniye": 205,
+   "saniye": 257,
    "maclar": [
     346018
    ]
@@ -777,7 +777,7 @@
    "ad": "Demircan Demir",
    "takim": "FENERBAHÇE GELİŞİM",
    "vp": 2,
-   "saniye": 205,
+   "saniye": 257,
    "maclar": [
     346018
    ]
@@ -785,8 +785,8 @@
   "487707": {
    "ad": "Ömer Yusuf Şık",
    "takim": "FENERBAHÇE GELİŞİM",
-   "vp": 2,
-   "saniye": 205,
+   "vp": 1,
+   "saniye": 257,
    "maclar": [
     346018
    ]
@@ -795,7 +795,7 @@
    "ad": "Justyn Alonzo Hamilton",
    "takim": "FENERBAHÇE GELİŞİM",
    "vp": 2,
-   "saniye": 205,
+   "saniye": 257,
    "maclar": [
     346018
    ]
@@ -804,7 +804,7 @@
    "ad": "Yiğit Yancı",
    "takim": "FENERBAHÇE GELİŞİM",
    "vp": 3,
-   "saniye": 205,
+   "saniye": 257,
    "maclar": [
     346018
    ]
@@ -875,8 +875,8 @@
   "786709": {
    "ad": "Deandre Pinckney",
    "takim": "GÖZTEPE ISONEM",
-   "vp": -2,
-   "saniye": 205,
+   "vp": 0,
+   "saniye": 257,
    "maclar": [
     346018
    ]
@@ -884,8 +884,8 @@
   "316467": {
    "ad": "Emir Arda Sivas",
    "takim": "GÖZTEPE ISONEM",
-   "vp": 2,
-   "saniye": 205,
+   "vp": 3,
+   "saniye": 257,
    "maclar": [
     346018
    ]
@@ -893,8 +893,8 @@
   "39445": {
    "ad": "Fatih Cantitiz",
    "takim": "GÖZTEPE ISONEM",
-   "vp": -1,
-   "saniye": 205,
+   "vp": 3,
+   "saniye": 257,
    "maclar": [
     346018
    ]
@@ -903,7 +903,7 @@
    "ad": "Ahmet Can Duran",
    "takim": "GÖZTEPE ISONEM",
    "vp": 3,
-   "saniye": 205,
+   "saniye": 257,
    "maclar": [
     346018
    ]
@@ -912,7 +912,7 @@
    "ad": "Eray Büyükcangaz",
    "takim": "GÖZTEPE ISONEM",
    "vp": -3,
-   "saniye": 205,
+   "saniye": 257,
    "maclar": [
     346018
    ]
