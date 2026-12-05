@@ -9,8 +9,8 @@
    "durum": "bitti",
    "ev": "TED ANKARA KOLEJLİLER",
    "dep": "KONYA BÜYÜKŞEHİR BELEDİYESİ SPOR",
-   "evSkor": 78,
-   "depSkor": 81,
+   "evSkor": "78",
+   "depSkor": "81",
    "salon": "Gölbaşı Spor Salonu",
    "yayin": "Youtube / TBF TV"
   },
@@ -22,8 +22,8 @@
    "durum": "bitti",
    "ev": "CEDİ OSMAN BASKETBOL",
    "dep": "BÜYÜKÇEKMECE BASKETBOL",
-   "evSkor": 66,
-   "depSkor": 82,
+   "evSkor": "66",
+   "depSkor": "82",
    "salon": "Gazanfer Bilge Spor Salonu",
    "yayin": "HT SPOR"
   },
@@ -54,15 +54,15 @@
    "durum": "canli",
    "ev": "FENERBAHÇE GELİŞİM",
    "dep": "GÖZTEPE ISONEM",
-   "evSkor": "80",
+   "evSkor": "81",
    "depSkor": "77",
    "salon": "Fenerbahçe Metro Enerji Spor Salonu",
    "yayin": "Youtube / TBF TV",
    "canliDurum": {
     "periyot": 4,
-    "saat": "00:04",
+    "saat": "00:00",
     "uzatma": false,
-    "hucum": "ev"
+    "hucum": null
    }
   },
   {
@@ -761,8 +761,8 @@
   "777243": {
    "ad": "Erik Jamal Pratt",
    "takim": "FENERBAHÇE GELİŞİM",
-   "vp": 26,
-   "saniye": 2002,
+   "vp": 27,
+   "saniye": 2007,
    "maclar": [
     346018
    ]
@@ -770,8 +770,8 @@
   "318204": {
    "ad": "Demircan Demir",
    "takim": "FENERBAHÇE GELİŞİM",
-   "vp": 2,
-   "saniye": 1932,
+   "vp": 3,
+   "saniye": 1936,
    "maclar": [
     346018
    ]
@@ -789,7 +789,7 @@
    "ad": "Justyn Alonzo Hamilton",
    "takim": "FENERBAHÇE GELİŞİM",
    "vp": 26,
-   "saniye": 2158,
+   "saniye": 2163,
    "maclar": [
     346018
    ]
@@ -798,7 +798,7 @@
    "ad": "Yiğit Yancı",
    "takim": "FENERBAHÇE GELİŞİM",
    "vp": 15,
-   "saniye": 1466,
+   "saniye": 1470,
    "maclar": [
     346018
    ]
@@ -834,7 +834,7 @@
    "ad": "Ata Özbek",
    "takim": "FENERBAHÇE GELİŞİM",
    "vp": 12,
-   "saniye": 1589,
+   "saniye": 1594,
    "maclar": [
     346018
    ]
@@ -870,7 +870,7 @@
    "ad": "Deandre Pinckney",
    "takim": "GÖZTEPE ISONEM",
    "vp": 23,
-   "saniye": 2123,
+   "saniye": 2128,
    "maclar": [
     346018
    ]
@@ -888,7 +888,7 @@
    "ad": "Fatih Cantitiz",
    "takim": "GÖZTEPE ISONEM",
    "vp": 12,
-   "saniye": 1942,
+   "saniye": 1947,
    "maclar": [
     346018
    ]
@@ -906,7 +906,7 @@
    "ad": "Eray Büyükcangaz",
    "takim": "GÖZTEPE ISONEM",
    "vp": 0,
-   "saniye": 901,
+   "saniye": 906,
    "maclar": [
     346018
    ]
@@ -951,7 +951,7 @@
    "ad": "Kaan Sarıaslan",
    "takim": "GÖZTEPE ISONEM",
    "vp": 10,
-   "saniye": 2063,
+   "saniye": 2068,
    "maclar": [
     346018
    ]
@@ -959,8 +959,8 @@
   "384273": {
    "ad": "Rijad Aydın",
    "takim": "GÖZTEPE ISONEM",
-   "vp": 7,
-   "saniye": 1058,
+   "vp": 6,
+   "saniye": 1063,
    "maclar": [
     346018
    ]

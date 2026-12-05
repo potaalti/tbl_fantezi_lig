@@ -1,130 +1,306 @@
 [
  {
   "matchId": 346028,
+  "activityName": "TBL 2026-2027",
+  "activityId": 22215,
+  "activityDisplayName": "Türkiye Sigorta Türkiye Basketbol Ligi",
+  "activityCode": "tbl",
+  "seasonId": 174,
+  "season": "2026-2027",
   "matchDate": "2026-12-12T15:30:00",
-  "matchStatusId": 4,
+  "matchDateOnly": "2026-12-12",
+  "matchTime": "15:30",
+  "week": "15. Hafta",
+  "halfValue": "1",
   "homeTeam": {
+   "id": 266057,
    "name": "iLab BASKETBOL",
-   "score": 0
+   "logoUrl": "https://tbf.org.tr/res/85fe0f54-cfed-4fae-bc3e-35a5d3073476_iLabBasketbolLogo.png",
+   "score": "",
+   "isHome": true
   },
   "awayTeam": {
+   "id": 266065,
    "name": "TED ANKARA KOLEJLİLER",
-   "score": 0
+   "logoUrl": "https://tbf.org.tr/res/eed2862d-4fc3-495f-bf34-47407045fe2b_TEDAnkaraKolejliler.png",
+   "score": "",
+   "isHome": false
   },
-  "salonAdi": "Beşiktaş Akatlar Spor Kompleksi",
+  "youtubeLink": "",
   "broadcastChannel": "Youtube / TBF TV",
-  "genuisId": null
+  "isFavorite": false,
+  "cinsiyet": "Erkek",
+  "matchStatusId": 4,
+  "salonAdi": "Beşiktaş Akatlar Spor Kompleksi",
+  "matchCode": "2EA5841",
+  "genuisId": "2963922",
+  "hasUzatma": false,
+  "il": "İSTANBUL"
  },
  {
   "matchId": 346024,
+  "activityName": "TBL 2026-2027",
+  "activityId": 22215,
+  "activityDisplayName": "Türkiye Sigorta Türkiye Basketbol Ligi",
+  "activityCode": "tbl",
+  "seasonId": 174,
+  "season": "2026-2027",
   "matchDate": "2026-12-12T16:30:00",
-  "matchStatusId": 4,
+  "matchDateOnly": "2026-12-12",
+  "matchTime": "16:30",
+  "week": "15. Hafta",
+  "halfValue": "1",
   "homeTeam": {
+   "id": 266055,
    "name": "GÖZTEPE ISONEM",
-   "score": 0
+   "logoUrl": "https://tbf.org.tr/res/efcb736b-97a4-4b74-a449-7c657d7cad87_2163bcbb27804e5f810396745fc39bb7.png",
+   "score": "",
+   "isHome": true
   },
   "awayTeam": {
+   "id": 266061,
    "name": "MERSİN SPOR",
-   "score": 0
+   "logoUrl": "https://tbf.org.tr/res/5a2c432e-292b-4da5-9386-80d98b12233a_MersinSpor.png",
+   "score": "",
+   "isHome": false
   },
-  "salonAdi": "Altındağ Atatürk Spor Kompleksi",
+  "youtubeLink": "",
   "broadcastChannel": "Youtube / TBF TV",
-  "genuisId": null
+  "isFavorite": false,
+  "cinsiyet": "Erkek",
+  "matchStatusId": 4,
+  "salonAdi": "Altındağ Atatürk Spor Kompleksi",
+  "matchCode": "2EA5837",
+  "genuisId": "2963923",
+  "hasUzatma": false,
+  "il": "İZMİR"
  },
  {
   "matchId": 346027,
+  "activityName": "TBL 2026-2027",
+  "activityId": 22215,
+  "activityDisplayName": "Türkiye Sigorta Türkiye Basketbol Ligi",
+  "activityCode": "tbl",
+  "seasonId": 174,
+  "season": "2026-2027",
   "matchDate": "2026-12-12T17:00:00",
-  "matchStatusId": 4,
+  "matchDateOnly": "2026-12-12",
+  "matchTime": "17:00",
+  "week": "15. Hafta",
+  "halfValue": "1",
   "homeTeam": {
+   "id": 266054,
    "name": "GAZİANTEP BASKETBOL",
-   "score": 0
+   "logoUrl": "https://tbf.org.tr/res/25dc4980-d0f2-47b0-a0e5-80a3afc89cb2_GaziantepBasketbolAkademi.png",
+   "score": "",
+   "isHome": true
   },
   "awayTeam": {
+   "id": 266058,
    "name": "KİPAŞ K.B.B.",
-   "score": 0
+   "logoUrl": "https://tbf.org.tr/res/bdedef69-bd49-4198-a1e1-2d328509f239_KipaKahramanmarasBuyuksehirBelediyesporLogo.pdf2.png",
+   "score": "",
+   "isHome": false
   },
-  "salonAdi": "Kamil Ocak Spor Salonu",
+  "youtubeLink": "",
   "broadcastChannel": "HT SPOR",
-  "genuisId": null
+  "isFavorite": false,
+  "cinsiyet": "Erkek",
+  "matchStatusId": 4,
+  "salonAdi": "Kamil Ocak Spor Salonu",
+  "matchCode": "2EA5840",
+  "genuisId": "2963924",
+  "hasUzatma": false,
+  "il": "GAZİANTEP"
  },
  {
   "matchId": 346030,
+  "activityName": "TBL 2026-2027",
+  "activityId": 22215,
+  "activityDisplayName": "Türkiye Sigorta Türkiye Basketbol Ligi",
+  "activityCode": "tbl",
+  "seasonId": 174,
+  "season": "2026-2027",
   "matchDate": "2026-12-12T18:00:00",
-  "matchStatusId": 4,
+  "matchDateOnly": "2026-12-12",
+  "matchTime": "18:00",
+  "week": "15. Hafta",
+  "halfValue": "1",
   "homeTeam": {
+   "id": 266062,
    "name": "MKE ANKARAGÜCÜ",
-   "score": 0
+   "logoUrl": "https://tbf.org.tr/res/f1cce039-0dc6-4353-b0cf-7c113506e743_MKE ANKARAGUCU.png",
+   "score": "",
+   "isHome": true
   },
   "awayTeam": {
+   "id": 266059,
    "name": "KEÇİÖREN BELEDİYESİ BAĞLUM",
-   "score": 0
+   "logoUrl": "https://tbf.org.tr/res/04fa74bd-70db-4b35-9a80-1f6c29c03d07_KeirenBBBAGLUMcopy.png",
+   "score": "",
+   "isHome": false
   },
-  "salonAdi": "Mamak Belediyesi Hidayet Türkoğlu Spor Salonu",
+  "youtubeLink": "",
   "broadcastChannel": "Youtube / TBF TV",
-  "genuisId": null
+  "isFavorite": false,
+  "cinsiyet": "Erkek",
+  "matchStatusId": 4,
+  "salonAdi": "Mamak Belediyesi Hidayet Türkoğlu Spor Salonu",
+  "matchCode": "2EA5843",
+  "genuisId": "2963926",
+  "hasUzatma": false,
+  "il": "ANKARA"
  },
  {
   "matchId": 346031,
+  "activityName": "TBL 2026-2027",
+  "activityId": 22215,
+  "activityDisplayName": "Türkiye Sigorta Türkiye Basketbol Ligi",
+  "activityCode": "tbl",
+  "seasonId": 174,
+  "season": "2026-2027",
   "matchDate": "2026-12-12T18:00:00",
-  "matchStatusId": 4,
+  "matchDateOnly": "2026-12-12",
+  "matchTime": "18:00",
+  "week": "15. Hafta",
+  "halfValue": "1",
   "homeTeam": {
+   "id": 266063,
    "name": "OGM ORMANSPOR",
-   "score": 0
+   "logoUrl": "https://tbf.org.tr/res/333682-188_120-7947d81f-b5fc-4d18-9a46-742217698f49.png",
+   "score": "",
+   "isHome": true
   },
   "awayTeam": {
+   "id": 266064,
    "name": "CEDİ OSMAN BASKETBOL",
-   "score": 0
+   "logoUrl": "https://tbf.org.tr/res/f5c9d80a-64ab-4eca-a08b-b433227215f9_IMG_4722copy.png",
+   "score": "",
+   "isHome": false
   },
-  "salonAdi": "M. Sait Zarifoğlu Spor Salonu",
+  "youtubeLink": "",
   "broadcastChannel": "Youtube / TBF TV",
-  "genuisId": null
+  "isFavorite": false,
+  "cinsiyet": "Erkek",
+  "matchStatusId": 4,
+  "salonAdi": "M. Sait Zarifoğlu Spor Salonu",
+  "matchCode": "2EA5844",
+  "genuisId": "2963927",
+  "hasUzatma": false,
+  "il": "ANKARA"
  },
  {
   "matchId": 346025,
+  "activityName": "TBL 2026-2027",
+  "activityId": 22215,
+  "activityDisplayName": "Türkiye Sigorta Türkiye Basketbol Ligi",
+  "activityCode": "tbl",
+  "seasonId": 174,
+  "season": "2026-2027",
   "matchDate": "2026-12-12T18:00:00",
-  "matchStatusId": 4,
+  "matchDateOnly": "2026-12-12",
+  "matchTime": "18:00",
+  "week": "15. Hafta",
+  "halfValue": "1",
   "homeTeam": {
+   "id": 266051,
    "name": "BÜYÜKÇEKMECE BASKETBOL",
-   "score": 0
+   "logoUrl": "https://tbf.org.tr/res/99a897e3-57ad-4fdb-a6df-ba06340df862_BuyukcekmeceBasketbol.png",
+   "score": "",
+   "isHome": true
   },
   "awayTeam": {
+   "id": 266056,
    "name": "YALOVA HAREM SPOR",
-   "score": 0
+   "logoUrl": "https://tbf.org.tr/res/afa2d47a-2f5d-4b81-a521-4f386c581c97_dd4ef3d2ba0549259790d5b6b25bdd51.png",
+   "score": "",
+   "isHome": false
   },
-  "salonAdi": "Gazanfer Bilge Spor Salonu",
+  "youtubeLink": "",
   "broadcastChannel": "Youtube / TBF TV",
-  "genuisId": null
+  "isFavorite": false,
+  "cinsiyet": "Erkek",
+  "matchStatusId": 4,
+  "salonAdi": "Gazanfer Bilge Spor Salonu",
+  "matchCode": "2EA5838",
+  "genuisId": "2963925",
+  "hasUzatma": false,
+  "il": "İSTANBUL"
  },
  {
   "matchId": 346029,
+  "activityName": "TBL 2026-2027",
+  "activityId": 22215,
+  "activityDisplayName": "Türkiye Sigorta Türkiye Basketbol Ligi",
+  "activityCode": "tbl",
+  "seasonId": 174,
+  "season": "2026-2027",
   "matchDate": "2026-12-13T15:00:00",
-  "matchStatusId": 4,
+  "matchDateOnly": "2026-12-13",
+  "matchTime": "15:00",
+  "week": "15. Hafta",
+  "halfValue": "1",
   "homeTeam": {
+   "id": 266060,
    "name": "KONYA BÜYÜKŞEHİR BELEDİYESİ SPOR",
-   "score": 0
+   "logoUrl": "https://tbf.org.tr/res/a87379e3-a7a3-4913-9cda-bfe4ddd5a396_KonyaBBSKLOGO.png",
+   "score": "",
+   "isHome": true
   },
   "awayTeam": {
+   "id": 266049,
    "name": "BALIKESİR BÜYÜKŞEHİR BELEDİYE SPOR",
-   "score": 0
+   "logoUrl": "https://tbf.org.tr/res/077296f5-dada-42bd-ab68-578cc91683c9_BALIKESRBBSPOR.png",
+   "score": "",
+   "isHome": false
   },
-  "salonAdi": "Selçuklu Belediyesi Spor Salonu",
+  "youtubeLink": "",
   "broadcastChannel": "Youtube / TBF TV",
-  "genuisId": null
+  "isFavorite": false,
+  "cinsiyet": "Erkek",
+  "matchStatusId": 4,
+  "salonAdi": "Selçuklu Belediyesi Spor Salonu",
+  "matchCode": "2EA5842",
+  "genuisId": "2963928",
+  "hasUzatma": false,
+  "il": "KONYA"
  },
  {
   "matchId": 346026,
+  "activityName": "TBL 2026-2027",
+  "activityId": 22215,
+  "activityDisplayName": "Türkiye Sigorta Türkiye Basketbol Ligi",
+  "activityCode": "tbl",
+  "seasonId": 174,
+  "season": "2026-2027",
   "matchDate": "2026-12-13T16:30:00",
-  "matchStatusId": 4,
+  "matchDateOnly": "2026-12-13",
+  "matchTime": "16:30",
+  "week": "15. Hafta",
+  "halfValue": "1",
   "homeTeam": {
+   "id": 266053,
    "name": "FENERBAHÇE GELİŞİM",
-   "score": 0
+   "logoUrl": "https://tbf.org.tr/res/f0513d78-16cd-4557-a1fc-d02d213b1766_120.YlLogo.png",
+   "score": "",
+   "isHome": true
   },
   "awayTeam": {
+   "id": 266052,
    "name": "DARÜŞŞAFAKA",
-   "score": 0
+   "logoUrl": "https://tbf.org.tr/res/a3ab6cbf-9141-45a0-9024-7a812c0410ff_DarussafakaSporKulubu600x600.png",
+   "score": "",
+   "isHome": false
   },
-  "salonAdi": "Fenerbahçe Metro Enerji Spor Salonu",
+  "youtubeLink": "",
   "broadcastChannel": "HT SPOR",
-  "genuisId": null
+  "isFavorite": false,
+  "cinsiyet": "Erkek",
+  "matchStatusId": 4,
+  "salonAdi": "Fenerbahçe Metro Enerji Spor Salonu",
+  "matchCode": "2EA5839",
+  "genuisId": "2963929",
+  "hasUzatma": false,
+  "il": "İSTANBUL"
  }
 ]

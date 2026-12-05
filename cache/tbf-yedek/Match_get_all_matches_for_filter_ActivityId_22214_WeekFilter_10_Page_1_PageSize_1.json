@@ -1,130 +1,306 @@
 [
  {
   "matchId": 346351,
+  "activityName": "BSL 2026-2027",
+  "activityId": 22214,
+  "activityDisplayName": "Türkiye Sigorta Basketbol Süper Ligi",
+  "activityCode": "bsl",
+  "seasonId": 174,
+  "season": "2026-2027",
   "matchDate": "2026-12-05T13:00:00",
-  "matchStatusId": 1,
+  "matchDateOnly": "2026-12-05",
+  "matchTime": "13:00",
+  "week": "10. Hafta",
+  "halfValue": "1",
   "homeTeam": {
+   "id": 266024,
    "name": "ESENLER EROKSPOR",
-   "score": 89
+   "logoUrl": "https://tbf.org.tr/res/830be5fe-f014-4b0f-944a-ca81304b75c3_EsenlerEroksporcopy.png",
+   "score": "89",
+   "isHome": true
   },
   "awayTeam": {
+   "id": 266027,
    "name": "KARŞIYAKA",
-   "score": 92
+   "logoUrl": "https://tbf.org.tr/res/48672bae-89cb-49f7-8278-5964017d9157_KARIYAKA.png",
+   "score": "92",
+   "isHome": false
   },
-  "salonAdi": "Beşiktaş Akatlar Spor Kompleksi",
+  "youtubeLink": "",
   "broadcastChannel": "beINSports",
-  "genuisId": 2963386
+  "isFavorite": false,
+  "cinsiyet": "Erkek",
+  "matchStatusId": 1,
+  "salonAdi": "Beşiktaş Akatlar Spor Kompleksi",
+  "matchCode": "1EA4989",
+  "genuisId": "2963386",
+  "hasUzatma": false,
+  "il": "İSTANBUL"
  },
  {
   "matchId": 346346,
+  "activityName": "BSL 2026-2027",
+  "activityId": 22214,
+  "activityDisplayName": "Türkiye Sigorta Basketbol Süper Ligi",
+  "activityCode": "bsl",
+  "seasonId": 174,
+  "season": "2026-2027",
   "matchDate": "2026-12-05T15:30:00",
-  "matchStatusId": 1,
+  "matchDateOnly": "2026-12-05",
+  "matchTime": "15:30",
+  "week": "10. Hafta",
+  "halfValue": "1",
   "homeTeam": {
+   "id": 266048,
    "name": "ALİAĞA PETKİM SPOR",
-   "score": 86
+   "logoUrl": "https://tbf.org.tr/res/487b2677-e8f8-483d-acc1-368616d47b1a_petkim600x600.png",
+   "score": "86",
+   "isHome": true
   },
   "awayTeam": {
+   "id": 265991,
    "name": "BAHÇEŞEHİR KOLEJİ",
-   "score": 91
+   "logoUrl": "https://tbf.org.tr/res/53344392-b4e7-4ad5-a6f3-84a49b083a7c_BaheehirKoleji.png",
+   "score": "91",
+   "isHome": false
   },
-  "salonAdi": "Enka Spor Salonu",
+  "youtubeLink": "",
   "broadcastChannel": "beINSports",
-  "genuisId": 2963387
+  "isFavorite": false,
+  "cinsiyet": "Erkek",
+  "matchStatusId": 1,
+  "salonAdi": "Enka Spor Salonu",
+  "matchCode": "1EA4984",
+  "genuisId": "2963387",
+  "hasUzatma": false,
+  "il": "İZMİR"
  },
  {
   "matchId": 346352,
+  "activityName": "BSL 2026-2027",
+  "activityId": 22214,
+  "activityDisplayName": "Türkiye Sigorta Basketbol Süper Ligi",
+  "activityCode": "bsl",
+  "seasonId": 174,
+  "season": "2026-2027",
   "matchDate": "2026-12-05T18:00:00",
-  "matchStatusId": 4,
+  "matchDateOnly": "2026-12-05",
+  "matchTime": "18:00",
+  "week": "10. Hafta",
+  "halfValue": "1",
   "homeTeam": {
+   "id": 266028,
    "name": "YUKATEL DENİZLİ BASKET",
-   "score": 0
+   "logoUrl": "https://tbf.org.tr/res/be447bdd-b2e6-496c-892b-be016c5c24c0_yukateldenizlibasket.png",
+   "score": "",
+   "isHome": true
   },
   "awayTeam": {
+   "id": 266176,
    "name": "BURSASPOR BASKETBOL",
-   "score": 0
+   "logoUrl": "https://tbf.org.tr/res/848c7f08-8653-4f31-8508-e20b9d969edc_Bursaspor.png",
+   "score": "",
+   "isHome": false
   },
-  "salonAdi": "Pamukkale Üniversitesi Spor Salonu",
+  "youtubeLink": "",
   "broadcastChannel": "beINSports",
-  "genuisId": 2963388
+  "isFavorite": false,
+  "cinsiyet": "Erkek",
+  "matchStatusId": 4,
+  "salonAdi": "Pamukkale Üniversitesi Spor Salonu",
+  "matchCode": "1EA4990",
+  "genuisId": "2963388",
+  "hasUzatma": false,
+  "il": "DENİZLİ"
  },
  {
   "matchId": 346347,
+  "activityName": "BSL 2026-2027",
+  "activityId": 22214,
+  "activityDisplayName": "Türkiye Sigorta Basketbol Süper Ligi",
+  "activityCode": "bsl",
+  "seasonId": 174,
+  "season": "2026-2027",
   "matchDate": "2026-12-05T20:30:00",
-  "matchStatusId": 4,
+  "matchDateOnly": "2026-12-05",
+  "matchTime": "20:30",
+  "week": "10. Hafta",
+  "halfValue": "1",
   "homeTeam": {
+   "id": 265995,
    "name": "TOFAŞ",
-   "score": 0
+   "logoUrl": "https://tbf.org.tr/res/333679-13_120-91B27244-2D6D-4AFF-9910-BEDE52361FF8.gif",
+   "score": "",
+   "isHome": true
   },
   "awayTeam": {
+   "id": 266026,
    "name": "GALATASARAY MCT TECHNIC",
-   "score": 0
+   "logoUrl": "https://tbf.org.tr/res/27c5991a-e2b8-4699-977f-94ff7a3db973_GalatasarayMCTTechnic.png",
+   "score": "",
+   "isHome": false
   },
-  "salonAdi": "Tofaş Spor Salonu",
+  "youtubeLink": "",
   "broadcastChannel": "beINSports",
-  "genuisId": 2963389
+  "isFavorite": false,
+  "cinsiyet": "Erkek",
+  "matchStatusId": 4,
+  "salonAdi": "Tofaş Spor Salonu",
+  "matchCode": "1EA4985",
+  "genuisId": "2963389",
+  "hasUzatma": false,
+  "il": "BURSA"
  },
  {
   "matchId": 346349,
+  "activityName": "BSL 2026-2027",
+  "activityId": 22214,
+  "activityDisplayName": "Türkiye Sigorta Basketbol Süper Ligi",
+  "activityCode": "bsl",
+  "seasonId": 174,
+  "season": "2026-2027",
   "matchDate": "2026-12-06T13:00:00",
-  "matchStatusId": 4,
+  "matchDateOnly": "2026-12-06",
+  "matchTime": "13:00",
+  "week": "10. Hafta",
+  "halfValue": "1",
   "homeTeam": {
+   "id": 266025,
    "name": "FENERBAHÇE TARFİN",
-   "score": 0
+   "logoUrl": "https://tbf.org.tr/res/01204daa-24ab-4246-aac3-715750729b41_FenerbaheTarfinLogo1.png",
+   "score": "",
+   "isHome": true
   },
   "awayTeam": {
+   "id": 266029,
    "name": "TRABZONSPOR",
-   "score": 0
+   "logoUrl": "https://tbf.org.tr/res/eaf110a2-ee82-4b8a-9b70-e6aede619b70_TRABZONSPORanalogo.png",
+   "score": "",
+   "isHome": false
   },
-  "salonAdi": "Ülker Spor ve Etkinlik Salonu",
+  "youtubeLink": "",
   "broadcastChannel": "beINSports",
-  "genuisId": 2963390
+  "isFavorite": false,
+  "cinsiyet": "Erkek",
+  "matchStatusId": 4,
+  "salonAdi": "Ülker Spor ve Etkinlik Salonu",
+  "matchCode": "1EA4987",
+  "genuisId": "2963390",
+  "hasUzatma": false,
+  "il": "İSTANBUL"
  },
  {
   "matchId": 346348,
+  "activityName": "BSL 2026-2027",
+  "activityId": 22214,
+  "activityDisplayName": "Türkiye Sigorta Basketbol Süper Ligi",
+  "activityCode": "bsl",
+  "seasonId": 174,
+  "season": "2026-2027",
   "matchDate": "2026-12-06T15:30:00",
-  "matchStatusId": 4,
+  "matchDateOnly": "2026-12-06",
+  "matchTime": "15:30",
+  "week": "10. Hafta",
+  "halfValue": "1",
   "homeTeam": {
+   "id": 265990,
    "name": "ANADOLU EFES",
-   "score": 0
+   "logoUrl": "https://tbf.org.tr/res/613182-anadoluefes-6032D6C7-0F79-4EDF-B6DD-F893B3445426.png",
+   "score": "",
+   "isHome": true
   },
   "awayTeam": {
+   "id": 266030,
    "name": "TÜRK TELEKOM",
-   "score": 0
+   "logoUrl": "https://tbf.org.tr/res/26caef75-20c1-4382-9d68-ef3f27da676d_TTBasketbolLogo120923CMYK1.png",
+   "score": "",
+   "isHome": false
   },
-  "salonAdi": "Sinan Erdem Spor Salonu",
+  "youtubeLink": "",
   "broadcastChannel": "beINSports",
-  "genuisId": 2963391
+  "isFavorite": false,
+  "cinsiyet": "Erkek",
+  "matchStatusId": 4,
+  "salonAdi": "Sinan Erdem Spor Salonu",
+  "matchCode": "1EA4986",
+  "genuisId": "2963391",
+  "hasUzatma": false,
+  "il": "İSTANBUL"
  },
  {
   "matchId": 346350,
+  "activityName": "BSL 2026-2027",
+  "activityId": 22214,
+  "activityDisplayName": "Türkiye Sigorta Basketbol Süper Ligi",
+  "activityCode": "bsl",
+  "seasonId": 174,
+  "season": "2026-2027",
   "matchDate": "2026-12-06T18:00:00",
-  "matchStatusId": 4,
+  "matchDateOnly": "2026-12-06",
+  "matchTime": "18:00",
+  "week": "10. Hafta",
+  "halfValue": "1",
   "homeTeam": {
+   "id": 268222,
    "name": "BİOTEKNO KÖRFEZ BASKET",
-   "score": 0
+   "logoUrl": "https://tbf.org.tr/res/80a252e3-e69f-45b1-b71e-9f52bb3a5b0a_biotekno_korfez_basket_logo.png",
+   "score": "",
+   "isHome": true
   },
   "awayTeam": {
+   "id": 265994,
    "name": "GLİNT ÇAYIROVA BELEDİYESİ",
-   "score": 0
+   "logoUrl": "https://tbf.org.tr/res/7779fb61-2a75-4071-8904-c6f40a7896c9_Glint_ayrovaBasketLogo1.png",
+   "score": "",
+   "isHome": false
   },
-  "salonAdi": "Şehit Polis Recep Topaloğlu Spor Salonu",
+  "youtubeLink": "",
   "broadcastChannel": "beINSports",
-  "genuisId": 2963392
+  "isFavorite": false,
+  "cinsiyet": "Erkek",
+  "matchStatusId": 4,
+  "salonAdi": "Şehit Polis Recep Topaloğlu Spor Salonu",
+  "matchCode": "1EA4988",
+  "genuisId": "2963392",
+  "hasUzatma": false,
+  "il": "KOCAELİ"
  },
  {
   "matchId": 346353,
+  "activityName": "BSL 2026-2027",
+  "activityId": 22214,
+  "activityDisplayName": "Türkiye Sigorta Basketbol Süper Ligi",
+  "activityCode": "bsl",
+  "seasonId": 174,
+  "season": "2026-2027",
   "matchDate": "2026-12-07T19:00:00",
-  "matchStatusId": 4,
+  "matchDateOnly": "2026-12-07",
+  "matchTime": "19:00",
+  "week": "10. Hafta",
+  "halfValue": "1",
   "homeTeam": {
+   "id": 265993,
    "name": "PİZZABULLS BORDO BANDIRMA",
-   "score": 0
+   "logoUrl": "https://tbf.org.tr/res/ac7222b2-80ae-4e4b-bf72-cc226b01f3c8_bordo_pizzabullslogo_version.png",
+   "score": "",
+   "isHome": true
   },
   "awayTeam": {
+   "id": 265992,
    "name": "BEŞİKTAŞ FUZUL",
-   "score": 0
+   "logoUrl": "https://tbf.org.tr/res/0478e499-d078-4287-a365-f09310df2cf2_BJK_Basketball_Logoon_LightRGB.png",
+   "score": "",
+   "isHome": false
   },
-  "salonAdi": "Bandırma 17 Eylül Üniversitesi Spor Salonu",
+  "youtubeLink": "",
   "broadcastChannel": "beINSports",
-  "genuisId": 2963393
+  "isFavorite": false,
+  "cinsiyet": "Erkek",
+  "matchStatusId": 4,
+  "salonAdi": "Bandırma 17 Eylül Üniversitesi Spor Salonu",
+  "matchCode": "1EA4991",
+  "genuisId": "2963393",
+  "hasUzatma": false,
+  "il": "BALIKESİR"
  }
 ]
