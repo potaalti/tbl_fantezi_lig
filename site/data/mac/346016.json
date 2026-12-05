@@ -6,14 +6,14 @@
  "durum": "canli",
  "ev": {
   "ad": "KİPAŞ K.B.B.",
-  "skor": "15",
+  "skor": "17",
   "oyuncular": [
    {
     "id": "777125",
     "ad": "Brandon Jefferson",
     "no": "3",
     "ilk5": true,
-    "sure": "5:26",
+    "sure": "5:55",
     "sayi": 3,
     "iki": [
      0,
@@ -45,11 +45,11 @@
     "ad": "Burak Gözeneli",
     "no": "4",
     "ilk5": true,
-    "sure": "5:26",
-    "sayi": 2,
+    "sure": "5:55",
+    "sayi": 4,
     "iki": [
-     1,
-     1
+     2,
+     2
     ],
     "uc": [
      0,
@@ -69,7 +69,7 @@
     "faul": 1,
     "af": 0,
     "pm": "4",
-    "vp": 4,
+    "vp": 6,
     "sahada": true
    },
    {
@@ -77,7 +77,7 @@
     "ad": "Batın Tuna",
     "no": "7",
     "ilk5": true,
-    "sure": "5:26",
+    "sure": "5:55",
     "sayi": 3,
     "iki": [
      0,
@@ -109,7 +109,7 @@
     "ad": "Deniz Çelen",
     "no": "13",
     "ilk5": true,
-    "sure": "5:26",
+    "sure": "5:55",
     "sayi": 3,
     "iki": [
      0,
@@ -141,7 +141,7 @@
     "ad": "Ike Nweke",
     "no": "15",
     "ilk5": true,
-    "sure": "5:26",
+    "sure": "5:55",
     "sayi": 4,
     "iki": [
      2,
@@ -387,7 +387,7 @@
    }
   ],
   "ceyrekler": [
-   15
+   17
   ],
   "takim": {
    "hr": 0,
@@ -397,14 +397,14 @@
    "faul": 0
   },
   "ileri": {
-   "tks": 4,
+   "tks": 6,
    "hh": 5,
    "is": 0,
-   "ba": 6,
+   "ba": 8,
    "benc": 0,
-   "fark": 5,
+   "fark": 6,
    "seri": 5,
-   "lider": 162,
+   "lider": 191,
    "degisim": 2,
    "esitlik": 2
   },
@@ -412,14 +412,14 @@
  },
  "dep": {
   "ad": "iLab BASKETBOL",
-  "skor": "11",
+  "skor": "13",
   "oyuncular": [
    {
     "id": "223836",
     "ad": "Eray Akyüz",
     "no": "1",
     "ilk5": true,
-    "sure": "5:26",
+    "sure": "5:55",
     "sayi": 0,
     "iki": [
      0,
@@ -451,7 +451,7 @@
     "ad": "Can Kaan Turgut",
     "no": "13",
     "ilk5": true,
-    "sure": "5:26",
+    "sure": "5:55",
     "sayi": 3,
     "iki": [
      1,
@@ -468,14 +468,14 @@
     "hr": 1,
     "sr": 1,
     "rib": 2,
-    "ast": 0,
+    "ast": 1,
     "tc": 0,
     "blk": 0,
     "tk": 0,
     "faul": 0,
     "af": 2,
     "pm": "-4",
-    "vp": 3,
+    "vp": 4,
     "sahada": true
    },
    {
@@ -483,11 +483,11 @@
     "ad": "Cihat Dalgalı",
     "no": "16",
     "ilk5": true,
-    "sure": "5:26",
-    "sayi": 4,
+    "sure": "5:55",
+    "sayi": 6,
     "iki": [
-     2,
-     5
+     3,
+     6
     ],
     "uc": [
      0,
@@ -507,7 +507,7 @@
     "faul": 1,
     "af": 0,
     "pm": "-4",
-    "vp": 2,
+    "vp": 4,
     "sahada": true
    },
    {
@@ -515,7 +515,7 @@
     "ad": "Jeremiah Lamonure Tilmon Jr",
     "no": "23",
     "ilk5": true,
-    "sure": "5:26",
+    "sure": "5:55",
     "sayi": 2,
     "iki": [
      1,
@@ -547,7 +547,7 @@
     "ad": "Stefan Tyler Moody",
     "no": "42",
     "ilk5": true,
-    "sure": "5:26",
+    "sure": "5:55",
     "sayi": 2,
     "iki": [
      0,
@@ -793,7 +793,7 @@
    }
   ],
   "ceyrekler": [
-   11
+   13
   ],
   "takim": {
    "hr": 1,
@@ -806,7 +806,7 @@
    "tks": 2,
    "hh": 2,
    "is": 2,
-   "ba": 6,
+   "ba": 8,
    "benc": 0,
    "fark": 2,
    "seri": 4,
@@ -816,19 +816,19 @@
   },
   "koc": "Murat Hüseyin Yılmaz"
  },
- "evSkor": "15",
- "depSkor": "11",
+ "evSkor": "17",
+ "depSkor": "13",
  "salon": "Kahramanmaraş Merkez Spor Salonu",
  "yayin": "Youtube / TBF TV",
  "canliDurum": {
   "periyot": 1,
-  "saat": "04:34",
+  "saat": "04:05",
   "uzatma": false,
   "hucum": "ev"
  },
  "fark": {
   "sure": 2400,
-  "simdi": 326,
+  "simdi": 355,
   "d": [
    [
     0,
@@ -885,6 +885,14 @@
    [
     309,
     4
+   ],
+   [
+    341,
+    6
+   ],
+   [
+    355,
+    4
    ]
   ]
  },
@@ -894,11 +902,11 @@
    "ev": {
     "oyuncular": {
      "4": {
-      "sn": 326,
-      "sayi": 2,
+      "sn": 355,
+      "sayi": 4,
       "iki": [
-       1,
-       1
+       2,
+       2
       ],
       "uc": [
        0,
@@ -918,10 +926,10 @@
       "faul": 1,
       "af": 0,
       "pm": 4,
-      "vp": 4
+      "vp": 6
      },
      "7": {
-      "sn": 326,
+      "sn": 355,
       "sayi": 3,
       "iki": [
        0,
@@ -948,7 +956,7 @@
       "vp": 3
      },
      "3": {
-      "sn": 326,
+      "sn": 355,
       "sayi": 3,
       "iki": [
        0,
@@ -975,7 +983,7 @@
       "vp": 5
      },
      "15": {
-      "sn": 326,
+      "sn": 355,
       "sayi": 4,
       "iki": [
        2,
@@ -1002,7 +1010,7 @@
       "vp": 5
      },
      "13": {
-      "sn": 326,
+      "sn": 355,
       "sayi": 3,
       "iki": [
        0,
@@ -1034,13 +1042,13 @@
      "sr": 0,
      "rib": 0,
      "tk": 0,
-     "faul": 0
+     "faul": 1
     }
    },
    "dep": {
     "oyuncular": {
      "1": {
-      "sn": 326,
+      "sn": 355,
       "sayi": 0,
       "iki": [
        0,
@@ -1067,11 +1075,11 @@
       "vp": 1
      },
      "16": {
-      "sn": 326,
-      "sayi": 4,
+      "sn": 355,
+      "sayi": 6,
       "iki": [
-       2,
-       5
+       3,
+       6
       ],
       "uc": [
        0,
@@ -1091,10 +1099,10 @@
       "faul": 1,
       "af": 0,
       "pm": -4,
-      "vp": 2
+      "vp": 4
      },
      "13": {
-      "sn": 326,
+      "sn": 355,
       "sayi": 3,
       "iki": [
        1,
@@ -1111,17 +1119,17 @@
       "hr": 1,
       "sr": 1,
       "rib": 2,
-      "ast": 0,
+      "ast": 1,
       "tc": 0,
       "blk": 0,
       "tk": 0,
       "faul": 0,
       "af": 2,
       "pm": -4,
-      "vp": 3
+      "vp": 4
      },
      "42": {
-      "sn": 326,
+      "sn": 355,
       "sayi": 2,
       "iki": [
        0,
@@ -1148,7 +1156,7 @@
       "vp": 1
      },
      "23": {
-      "sn": 326,
+      "sn": 355,
       "sayi": 2,
       "iki": [
        1,
@@ -1188,14 +1196,14 @@
  "donemIleri": {
   "1": {
    "ev": {
-    "tks": 4,
+    "tks": 6,
     "hh": 5,
     "is": 0,
-    "ba": 6,
+    "ba": 8,
     "benc": 0,
-    "fark": 5,
+    "fark": 6,
     "seri": 5,
-    "lider": 162,
+    "lider": 191,
     "degisim": 2,
     "esitlik": 2
    },
@@ -1203,7 +1211,7 @@
     "tks": 2,
     "hh": 2,
     "is": 2,
-    "ba": 6,
+    "ba": 8,
     "benc": 0,
     "fark": 2,
     "seri": 4,
