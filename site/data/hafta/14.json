@@ -23,14 +23,14 @@
    "ev": "CEDİ OSMAN BASKETBOL",
    "dep": "BÜYÜKÇEKMECE BASKETBOL",
    "evSkor": "20",
-   "depSkor": "30",
+   "depSkor": "31",
    "salon": "Gazanfer Bilge Spor Salonu",
    "yayin": "HT SPOR",
    "canliDurum": {
     "periyot": 2,
-    "saat": "04:47",
+    "saat": "04:29",
     "uzatma": false,
-    "hucum": "dep"
+    "hucum": "ev"
    }
   },
   {
@@ -38,13 +38,19 @@
    "lig": "tbl",
    "hafta": 14,
    "tarih": "2026-12-05T17:00:00",
-   "durum": "oynanmadi",
+   "durum": "canli",
    "ev": "KİPAŞ K.B.B.",
    "dep": "iLab BASKETBOL",
-   "evSkor": null,
-   "depSkor": null,
+   "evSkor": "0",
+   "depSkor": "0",
    "salon": "Kahramanmaraş Merkez Spor Salonu",
-   "yayin": "Youtube / TBF TV"
+   "yayin": "Youtube / TBF TV",
+   "canliDurum": {
+    "periyot": 1,
+    "saat": "09:41",
+    "uzatma": false,
+    "hucum": "ev"
+   }
   },
   {
    "id": 346018,
@@ -323,8 +329,8 @@
   "510615": {
    "ad": "Mbala Mendzana",
    "takim": "CEDİ OSMAN BASKETBOL",
-   "vp": 4,
-   "saniye": 512,
+   "vp": 5,
+   "saniye": 531,
    "maclar": [
     346020
    ]
@@ -333,7 +339,7 @@
    "ad": "Ömercan Engin",
    "takim": "CEDİ OSMAN BASKETBOL",
    "vp": 3,
-   "saniye": 648,
+   "saniye": 667,
    "maclar": [
     346020
    ]
@@ -342,7 +348,7 @@
    "ad": "Umut Geçen",
    "takim": "CEDİ OSMAN BASKETBOL",
    "vp": 8,
-   "saniye": 794,
+   "saniye": 813,
    "maclar": [
     346020
    ]
@@ -359,8 +365,8 @@
   "473518": {
    "ad": "Keshun Sherrill",
    "takim": "CEDİ OSMAN BASKETBOL",
-   "vp": -2,
-   "saniye": 912,
+   "vp": -3,
+   "saniye": 931,
    "maclar": [
     346020
    ]
@@ -405,7 +411,7 @@
    "ad": "Ata Engin",
    "takim": "CEDİ OSMAN BASKETBOL",
    "vp": 1,
-   "saniye": 365,
+   "saniye": 384,
    "maclar": [
     346020
    ]
@@ -432,7 +438,7 @@
    "ad": "Jordan Barnes",
    "takim": "BÜYÜKÇEKMECE BASKETBOL",
    "vp": 8,
-   "saniye": 728,
+   "saniye": 747,
    "maclar": [
     346020
    ]
@@ -441,7 +447,7 @@
    "ad": "Tevfik Akdamar",
    "takim": "BÜYÜKÇEKMECE BASKETBOL",
    "vp": 4,
-   "saniye": 648,
+   "saniye": 667,
    "maclar": [
     346020
    ]
@@ -450,7 +456,7 @@
    "ad": "Mustafa Baştürk",
    "takim": "BÜYÜKÇEKMECE BASKETBOL",
    "vp": 7,
-   "saniye": 609,
+   "saniye": 628,
    "maclar": [
     346020
    ]
@@ -459,7 +465,7 @@
    "ad": "Bora Can Işık",
    "takim": "BÜYÜKÇEKMECE BASKETBOL",
    "vp": 3,
-   "saniye": 516,
+   "saniye": 535,
    "maclar": [
     346020
    ]
@@ -468,7 +474,7 @@
    "ad": "Can Uğur Öğüt",
    "takim": "BÜYÜKÇEKMECE BASKETBOL",
    "vp": 8,
-   "saniye": 609,
+   "saniye": 628,
    "maclar": [
     346020
    ]
@@ -534,6 +540,222 @@
    "saniye": 275,
    "maclar": [
     346020
+   ]
+  },
+  "777125": {
+   "ad": "Brandon Jefferson",
+   "takim": "KİPAŞ K.B.B.",
+   "vp": 0,
+   "saniye": 31,
+   "maclar": [
+    346016
+   ]
+  },
+  "214552": {
+   "ad": "Burak Gözeneli",
+   "takim": "KİPAŞ K.B.B.",
+   "vp": 0,
+   "saniye": 31,
+   "maclar": [
+    346016
+   ]
+  },
+  "305920": {
+   "ad": "Batın Tuna",
+   "takim": "KİPAŞ K.B.B.",
+   "vp": 0,
+   "saniye": 31,
+   "maclar": [
+    346016
+   ]
+  },
+  "202113": {
+   "ad": "Deniz Çelen",
+   "takim": "KİPAŞ K.B.B.",
+   "vp": 0,
+   "saniye": 31,
+   "maclar": [
+    346016
+   ]
+  },
+  "777124": {
+   "ad": "Ike Nweke",
+   "takim": "KİPAŞ K.B.B.",
+   "vp": 2,
+   "saniye": 31,
+   "maclar": [
+    346016
+   ]
+  },
+  "381976": {
+   "ad": "Karahan Efeoğlu",
+   "takim": "KİPAŞ K.B.B.",
+   "vp": 0,
+   "saniye": 0,
+   "maclar": [
+    346016
+   ]
+  },
+  "230443": {
+   "ad": "Boran Güler",
+   "takim": "KİPAŞ K.B.B.",
+   "vp": 0,
+   "saniye": 0,
+   "maclar": [
+    346016
+   ]
+  },
+  "782948": {
+   "ad": "Kaya Bayram",
+   "takim": "KİPAŞ K.B.B.",
+   "vp": 0,
+   "saniye": 0,
+   "maclar": [
+    346016
+   ]
+  },
+  "277425": {
+   "ad": "Koray Çekici",
+   "takim": "KİPAŞ K.B.B.",
+   "vp": 0,
+   "saniye": 0,
+   "maclar": [
+    346016
+   ]
+  },
+  "229233": {
+   "ad": "Baran Avşar",
+   "takim": "KİPAŞ K.B.B.",
+   "vp": 0,
+   "saniye": 0,
+   "maclar": [
+    346016
+   ]
+  },
+  "354964": {
+   "ad": "Arda Özdoğan",
+   "takim": "KİPAŞ K.B.B.",
+   "vp": 0,
+   "saniye": 0,
+   "maclar": [
+    346016
+   ]
+  },
+  "262737": {
+   "ad": "Çağatay Özkan",
+   "takim": "KİPAŞ K.B.B.",
+   "vp": 0,
+   "saniye": 0,
+   "maclar": [
+    346016
+   ]
+  },
+  "223836": {
+   "ad": "Eray Akyüz",
+   "takim": "iLab BASKETBOL",
+   "vp": 0,
+   "saniye": 31,
+   "maclar": [
+    346016
+   ]
+  },
+  "231062": {
+   "ad": "Can Kaan Turgut",
+   "takim": "iLab BASKETBOL",
+   "vp": 0,
+   "saniye": 31,
+   "maclar": [
+    346016
+   ]
+  },
+  "257839": {
+   "ad": "Cihat Dalgalı",
+   "takim": "iLab BASKETBOL",
+   "vp": 0,
+   "saniye": 31,
+   "maclar": [
+    346016
+   ]
+  },
+  "776565": {
+   "ad": "Jeremiah Lamonure Tilmon Jr",
+   "takim": "iLab BASKETBOL",
+   "vp": -1,
+   "saniye": 31,
+   "maclar": [
+    346016
+   ]
+  },
+  "386617": {
+   "ad": "Stefan Tyler Moody",
+   "takim": "iLab BASKETBOL",
+   "vp": 0,
+   "saniye": 31,
+   "maclar": [
+    346016
+   ]
+  },
+  "287585": {
+   "ad": "Meriç Kuntker",
+   "takim": "iLab BASKETBOL",
+   "vp": 0,
+   "saniye": 0,
+   "maclar": [
+    346016
+   ]
+  },
+  "419692": {
+   "ad": "Yücel Çağın Başaran",
+   "takim": "iLab BASKETBOL",
+   "vp": 0,
+   "saniye": 0,
+   "maclar": [
+    346016
+   ]
+  },
+  "285246": {
+   "ad": "Batuhan Acar",
+   "takim": "iLab BASKETBOL",
+   "vp": 0,
+   "saniye": 0,
+   "maclar": [
+    346016
+   ]
+  },
+  "214924": {
+   "ad": "Yesukan Onar",
+   "takim": "iLab BASKETBOL",
+   "vp": 0,
+   "saniye": 0,
+   "maclar": [
+    346016
+   ]
+  },
+  "446970": {
+   "ad": "Alperen Duruksu",
+   "takim": "iLab BASKETBOL",
+   "vp": 0,
+   "saniye": 0,
+   "maclar": [
+    346016
+   ]
+  },
+  "288806": {
+   "ad": "Koralp Türk",
+   "takim": "iLab BASKETBOL",
+   "vp": 0,
+   "saniye": 0,
+   "maclar": [
+    346016
+   ]
+  },
+  "393623": {
+   "ad": "Aybars Varlı",
+   "takim": "iLab BASKETBOL",
+   "vp": 0,
+   "saniye": 0,
+   "maclar": [
+    346016
    ]
   }
  }
