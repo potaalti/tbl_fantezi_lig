@@ -16,6 +16,7 @@ Kullanım:  python fetch_tbf.py              -> her şeyi günceller
            python fetch_tbf.py --kadrolar   -> TBL takım kadrolarını da hemen yeniler
 """
 import json
+import re
 import sys
 import time
 import urllib.request
@@ -55,18 +56,40 @@ STAT_LISTELERI = (("homeTopFive", "ev"), ("homeBenchPlayers", "ev"),
                   ("awayTopFive", "dep"), ("awayBenchPlayers", "dep"))
 
 
+# TBF yedeği (2026-12-05: TBF'nin sitesi saatlerce HTTP 522 verdi, canlı skor durdu). Hafta ve maç listeleri her başarılı
+# çağrıda cache/tbf-yedek'e yazılır (depoda: telefon ve bilgisayar paylaşır). TBF'ye ulaşılamazsa bu çalışmanın geri kalanında
+# TBF'ye hiç gidilmez (her istek ~1 dk bekletiyordu); listeler yedekten okunur, canlı maçlar FIBA'dan gelir (canli_mac).
+TBF_YEDEK = CACHE / "tbf-yedek"
+YEDEKLENEN = ("/League/get-league-weeks", "/Match/get-all-matches-for-filter")
+TBF_KAPALI = False
+
+
+def yedek_yolu(yol):
+    return TBF_YEDEK / (re.sub(r"[^A-Za-z0-9]+", "_", yol).strip("_") + ".json")
+
+
 def api(yol, deneme=3):
-    for i in range(deneme):
-        try:
-            req = urllib.request.Request(API + yol, headers=HEADERS)
-            with urllib.request.urlopen(req, timeout=30) as r:
-                veri = json.load(r)
-            time.sleep(0.3)
-            return veri["data"]
-        except Exception as e:  # noqa: BLE001 - ağ hatalarında yeniden dene
-            if i == deneme - 1:
-                raise RuntimeError(f"TBF isteği başarısız: {yol} ({e})") from e
-            time.sleep(2 * (i + 1))
+    global TBF_KAPALI
+    hata = None
+    if not TBF_KAPALI:
+        for i in range(deneme):
+            try:
+                req = urllib.request.Request(API + yol, headers=HEADERS)
+                with urllib.request.urlopen(req, timeout=30) as r:
+                    veri = json.load(r)
+                time.sleep(0.3)
+                if yol.startswith(YEDEKLENEN):
+                    json_yaz(yedek_yolu(yol), veri["data"])
+                return veri["data"]
+            except Exception as e:  # noqa: BLE001 - ağ hatalarında yeniden dene
+                hata = e
+                if i < deneme - 1:
+                    time.sleep(2 * (i + 1))
+        TBF_KAPALI = True
+        print(f"TBF'ye ulaşılamıyor ({hata}): bu çalışmada listeler yedekten, canlı maçlar FIBA'dan")
+    if yol.startswith(YEDEKLENEN) and yedek_yolu(yol).exists():
+        return json.loads(yedek_yolu(yol).read_text(encoding="utf-8"))
+    raise RuntimeError(f"TBF isteği başarısız: {yol} ({hata or 'TBF kapalı'})")
 
 
 def json_yaz(yol, veri):
@@ -98,6 +121,8 @@ def mac_verisi(uc, onek, mac_id, bitti):
     cache_yol = CACHE / f"{onek}-{mac_id}.json"
     if bitti and cache_yol.exists():
         return json.loads(cache_yol.read_text(encoding="utf-8"))
+    if TBF_KAPALI:
+        return {}
     veri = api(f"/Match/{uc}?matchId={mac_id}")
     # TBF maçı "bitti" yapıp istatistikleri birkaç dakika geç yayınlayabiliyor: boş veriyi saklama
     dolu = (veri or {}).get("homeTopFive") or (veri or {}).get("homeTeamScore")
@@ -595,13 +620,27 @@ def fiba_hucum(d):
     return None
 
 
+def fiba_takimlari_tutuyor(d, mac):
+    """FIBA'daki ev ve deplasman adı maçın takımlarıyla en az bir ortak ayırt edici kelime (4+ harf, spor/basketbol gibi genel
+    kelimeler sayılmaz) paylaşıyor mu."""
+    genel = {"spor", "basket", "basketbol", "belediye", "belediyesi", "belediyespor", "buyuksehir", "kulubu", "gelisim", "genclik"}
+    kelime = lambda ad: {k for k in ad_anahtari(ad).split() if len(k) >= 4 and k not in genel}  # noqa: E731
+    tm = d.get("tm") or {}
+    return all(kelime((tm.get(n) or {}).get("name", "")) & kelime(mac[t]) for n, t in (("1", "ev"), ("2", "dep")))
+
+
 def canli_mac(mac, m, rehber):
     """TBF'de henüz "oynanmadı" görünen ama başlamış maçın canlı verisi FIBA'dan: mac sözlüğünü
     günceller, (stat, ozet) döndürür; canlı veri yoksa None."""
-    if mac["durum"] == "bitti" or not m.get("genuisId") or not mac_saatinde(m):
+    basladi = datetime.fromisoformat(m["matchDate"]) <= datetime.now(TURKIYE).replace(tzinfo=None)
+    if mac["durum"] == "bitti" or not m.get("genuisId") or not (mac_saatinde(m) or (TBF_KAPALI and basladi)):
         return None
     d = fiba_canli(m["genuisId"])
     if not d or not fiba_basladi(d):
+        return None
+    # TBF yedeğinde FIBA numarası tahminle verilmiş olabilir: takım adları tutmuyorsa bu veri kullanılmaz
+    if TBF_KAPALI and not fiba_takimlari_tutuyor(d, mac):
+        print(f"  FIBA {m['genuisId']} bu maç değil ({mac['ev']} - {mac['dep']}), atlandı")
         return None
     stat, ozet, skorlar = fiba_istatistik(d, {"ev": mac["ev"], "dep": mac["dep"]}, rehber)
     mac.update(durum="canli", evSkor=skorlar["ev"], depSkor=skorlar["dep"])
@@ -673,7 +712,7 @@ def gelecek_haftalar(lig, lig_id, tbf_haftalar, son, yenile):
     günde iki kez (yenile) ya da dosyası yoksa çekilir. Fikstürü yazılmış bütün haftaları döndürür."""
     hepsi = sorted(int(h["sezon_Hafta"]) for h in tbf_haftalar)
     for hafta in (h for h in hepsi if h > son):
-        if yenile or not (SITE_DATA / "maclar" / f"{lig}-{hafta}.json").exists():
+        if (yenile and not TBF_KAPALI) or not (SITE_DATA / "maclar" / f"{lig}-{hafta}.json").exists():
             maclar = api(f"/Match/get-all-matches-for-filter?ActivityId={lig_id}&WeekFilter={hafta}&Page=1&PageSize=-1")
             lig_haftasi_yaz(lig, hafta, [mac_kaydi(m, hafta, lig) for m in sorted(maclar or [], key=lambda x: x["matchDate"])])
     return [h for h in hepsi if h <= son or (SITE_DATA / "maclar" / f"{lig}-{h}.json").exists()]
@@ -879,7 +918,7 @@ def main():
             siradaki = {"hafta": tbl_son, "gosterim": persembe(sonraki_maclar)}
 
     # Maçlar sekmesi: TBL'nin ve BSL'nin sezon boyu bütün haftaları. BSL alınamazsa önceki BSL verisi kalır.
-    fikstur_yenile = rehber_eski or "--kadrolar" in sys.argv
+    fikstur_yenile = (rehber_eski or "--kadrolar" in sys.argv) and not TBF_KAPALI
     maclar_index = {"tbl": lig_ozeti(gelecek_haftalar("tbl", LIG_ID, haftalar, tbl_son, fikstur_yenile),
                                      guncel, guncel_maclar, sonraki_maclar)}
     try:
@@ -895,7 +934,7 @@ def main():
     # Takım kadroları (günde iki kez): henüz maç kadrosuna girmemiş oyuncuları ekler, transferde
     # güncel takımı ve boştaki oyuncular listesi için sezon ortalamalarını verir.
     # Hiçbir TBL kadrosunda olmayan oyuncu (ligden ayrılan) aktif=False olur.
-    if rehber_eski or "--kadrolar" in sys.argv:
+    if (rehber_eski or "--kadrolar" in sys.argv) and not TBF_KAPALI:
         rehber_zamani = datetime.now(timezone.utc).isoformat(timespec="seconds")
         for v in rehber.values():
             v["aktif"] = False
