@@ -20,13 +20,19 @@
    "lig": "bsl",
    "hafta": 10,
    "tarih": "2026-12-05T15:30:00",
-   "durum": "oynanmadi",
+   "durum": "canli",
    "ev": "ALİAĞA PETKİM SPOR",
    "dep": "BAHÇEŞEHİR KOLEJİ",
-   "evSkor": null,
-   "depSkor": null,
+   "evSkor": "2",
+   "depSkor": "0",
    "salon": "Enka Spor Salonu",
-   "yayin": "beINSports"
+   "yayin": "beINSports",
+   "canliDurum": {
+    "periyot": 1,
+    "saat": "09:40",
+    "uzatma": false,
+    "hucum": "dep"
+   }
   },
   {
    "id": 346352,
