@@ -37,15 +37,14 @@
     "faul": 1,
     "af": 2,
     "pm": "-1",
-    "vp": 21,
-    "sahada": true
+    "vp": 21
    },
    {
     "id": "606624",
     "ad": "Mike Davis Jr.",
     "no": "4",
     "ilk5": true,
-    "sure": "17:41",
+    "sure": "18:00",
     "sayi": 11,
     "iki": [
      4,
@@ -69,7 +68,8 @@
     "faul": 3,
     "af": 2,
     "pm": "-6",
-    "vp": 9
+    "vp": 9,
+    "sahada": true
    },
    {
     "id": "667498",
@@ -138,7 +138,7 @@
     "ad": "Egehan Arna",
     "no": "18",
     "ilk5": true,
-    "sure": "21:55",
+    "sure": "22:14",
     "sayi": 16,
     "iki": [
      3,
@@ -156,13 +156,13 @@
     "sr": 3,
     "rib": 3,
     "ast": 0,
-    "tc": 2,
+    "tc": 3,
     "blk": 0,
     "tk": 1,
     "faul": 1,
     "af": 4,
     "pm": "2",
-    "vp": 18,
+    "vp": 19,
     "sahada": true
    },
    {
@@ -170,7 +170,7 @@
     "ad": "Errick Mccollum",
     "no": "3",
     "ilk5": false,
-    "sure": "10:00",
+    "sure": "10:19",
     "sayi": 5,
     "iki": [
      1,
@@ -190,11 +190,11 @@
     "ast": 2,
     "tc": 0,
     "blk": 0,
-    "tk": 1,
+    "tk": 2,
     "faul": 0,
     "af": 1,
     "pm": "2",
-    "vp": 2,
+    "vp": 1,
     "sahada": true
    },
    {
@@ -202,7 +202,7 @@
     "ad": "Jordan Usher",
     "no": "8",
     "ilk5": false,
-    "sure": "9:07",
+    "sure": "9:26",
     "sayi": 3,
     "iki": [
      0,
@@ -358,7 +358,7 @@
     "ad": "Muhsin Yaşar",
     "no": "77",
     "ilk5": false,
-    "sure": "16:10",
+    "sure": "16:29",
     "sayi": 11,
     "iki": [
      3,
@@ -452,7 +452,7 @@
     "ad": "Ishmael El-Amin",
     "no": "5",
     "ilk5": true,
-    "sure": "24:02",
+    "sure": "24:21",
     "sayi": 22,
     "iki": [
      4,
@@ -484,7 +484,7 @@
     "ad": "Rashard Kelly",
     "no": "7",
     "ilk5": true,
-    "sure": "19:50",
+    "sure": "20:09",
     "sayi": 6,
     "iki": [
      2,
@@ -578,7 +578,7 @@
     "ad": "Muhaymin Mustafa",
     "no": "1",
     "ilk5": false,
-    "sure": "10:28",
+    "sure": "10:47",
     "sayi": 4,
     "iki": [
      0,
@@ -598,11 +598,11 @@
     "ast": 2,
     "tc": 0,
     "blk": 0,
-    "tk": 0,
+    "tk": 1,
     "faul": 2,
     "af": 1,
     "pm": "6",
-    "vp": 8,
+    "vp": 7,
     "sahada": true
    },
    {
@@ -610,7 +610,7 @@
     "ad": "Xavier Munford",
     "no": "3",
     "ilk5": false,
-    "sure": "10:44",
+    "sure": "11:03",
     "sayi": 5,
     "iki": [
      1,
@@ -766,7 +766,7 @@
     "ad": "Cyril Langevine",
     "no": "55",
     "ilk5": false,
-    "sure": "8:58",
+    "sure": "9:17",
     "sayi": 2,
     "iki": [
      0,
@@ -814,7 +814,7 @@
    "benc": 15,
    "fark": 5,
    "seri": 12,
-   "lider": 188,
+   "lider": 207,
    "degisim": 1,
    "esitlik": 2
   },
@@ -826,9 +826,9 @@
  "yayin": "beINSports",
  "canliDurum": {
   "periyot": 3,
-  "saat": "02:19",
+  "saat": "02:00",
   "uzatma": false,
-  "hucum": "ev"
+  "hucum": "dep"
  },
  "fark": {
   "sure": 2400,
@@ -2223,13 +2223,13 @@
       "sr": 2,
       "rib": 2,
       "ast": 0,
-      "tc": 0,
+      "tc": 1,
       "blk": 0,
       "tk": 0,
       "faul": 1,
       "af": 2,
       "pm": -10,
-      "vp": 5
+      "vp": 6
      },
      "9": {
       "sn": 311,
@@ -2360,11 +2360,11 @@
       "ast": 0,
       "tc": 0,
       "blk": 0,
-      "tk": 0,
+      "tk": 1,
       "faul": 0,
       "af": 0,
       "pm": 0,
-      "vp": -1
+      "vp": -2
      }
     },
     "takim": {
@@ -2398,11 +2398,11 @@
       "ast": 2,
       "tc": 0,
       "blk": 0,
-      "tk": 0,
+      "tk": 1,
       "faul": 1,
       "af": 1,
       "pm": 10,
-      "vp": 8
+      "vp": 7
      },
      "2": {
       "sn": 285,
