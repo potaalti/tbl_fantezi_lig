@@ -13460,8 +13460,8 @@
     "id": "120437",
     "ad": "Egehan Arna",
     "takim": "ESENLER EROKSPOR",
-    "pm": 2,
-    "fark": 2,
+    "pm": 1,
+    "fark": 1,
     "mac": 1,
     "ulke": "TÜRKİYE"
    },
@@ -13469,8 +13469,8 @@
     "id": "667498",
     "ad": "James Webb Iii",
     "takim": "ESENLER EROKSPOR",
-    "pm": 2,
-    "fark": 2,
+    "pm": 1,
+    "fark": 1,
     "mac": 1,
     "ulke": "ABD"
    },
@@ -13478,8 +13478,8 @@
     "id": "776570",
     "ad": "Kevin Yebo",
     "takim": "ESENLER EROKSPOR",
-    "pm": 2,
-    "fark": 2,
+    "pm": 1,
+    "fark": 1,
     "mac": 1,
     "ulke": "ALMANYA"
    },
@@ -13487,8 +13487,8 @@
     "id": "470574",
     "ad": "Keye Van Der Vuurst",
     "takim": "ESENLER EROKSPOR",
-    "pm": 2,
-    "fark": 2,
+    "pm": 1,
+    "fark": 1,
     "mac": 1,
     "ulke": "HOLLANDA"
    },
@@ -13496,8 +13496,8 @@
     "id": "606624",
     "ad": "Mike Davis Jr.",
     "takim": "ESENLER EROKSPOR",
-    "pm": 2,
-    "fark": 2,
+    "pm": 1,
+    "fark": 1,
     "mac": 1,
     "ulke": "ABD"
    },
@@ -13505,8 +13505,8 @@
     "id": "573226",
     "ad": "Briante Weber",
     "takim": "KARŞIYAKA",
-    "pm": -2,
-    "fark": -2,
+    "pm": -1,
+    "fark": -1,
     "mac": 1,
     "ulke": "ABD"
    },
@@ -13514,8 +13514,8 @@
     "id": "779071",
     "ad": "Ishmael El-Amin",
     "takim": "KARŞIYAKA",
-    "pm": -2,
-    "fark": -2,
+    "pm": -1,
+    "fark": -1,
     "mac": 1,
     "ulke": "ABD"
    },
@@ -13523,8 +13523,8 @@
     "id": "500079",
     "ad": "Rashard Kelly",
     "takim": "KARŞIYAKA",
-    "pm": -2,
-    "fark": -2,
+    "pm": -1,
+    "fark": -1,
     "mac": 1,
     "ulke": "ABD"
    },
@@ -13532,8 +13532,8 @@
     "id": "609083",
     "ad": "Steven Enoch",
     "takim": "KARŞIYAKA",
-    "pm": -2,
-    "fark": -2,
+    "pm": -1,
+    "fark": -1,
     "mac": 1,
     "ulke": "ABD"
    },
@@ -13541,8 +13541,8 @@
     "id": "254789",
     "ad": "Yavuz Gültekin",
     "takim": "KARŞIYAKA",
-    "pm": -2,
-    "fark": -2,
+    "pm": -1,
+    "fark": -1,
     "mac": 1,
     "ulke": "TÜRKİYE"
    }
@@ -13928,6 +13928,15 @@
    "ulke": "KANADA"
   },
   {
+   "id": "609083",
+   "ad": "Steven Enoch",
+   "takim": "KARŞIYAKA",
+   "pm": 23,
+   "fark": -15,
+   "mac": 10,
+   "ulke": "ABD"
+  },
+  {
    "id": "310250",
    "ad": "Yiğit Onan",
    "takim": "ALİAĞA PETKİM SPOR",
@@ -13952,15 +13961,6 @@
    "pm": 23,
    "fark": 115,
    "mac": 9,
-   "ulke": "ABD"
-  },
-  {
-   "id": "609083",
-   "ad": "Steven Enoch",
-   "takim": "KARŞIYAKA",
-   "pm": 22,
-   "fark": -16,
-   "mac": 10,
    "ulke": "ABD"
   },
   {
@@ -14171,6 +14171,24 @@
    "ulke": "TÜRKİYE"
   },
   {
+   "id": "573226",
+   "ad": "Briante Weber",
+   "takim": "KARŞIYAKA",
+   "pm": 8,
+   "fark": -15,
+   "mac": 10,
+   "ulke": "ABD"
+  },
+  {
+   "id": "254789",
+   "ad": "Yavuz Gültekin",
+   "takim": "KARŞIYAKA",
+   "pm": 8,
+   "fark": -15,
+   "mac": 10,
+   "ulke": "TÜRKİYE"
+  },
+  {
    "id": "785063",
    "ad": "Dwight Powell",
    "takim": "FENERBAHÇE TARFİN",
@@ -14196,24 +14214,6 @@
    "fark": -29,
    "mac": 9,
    "ulke": "ABD"
-  },
-  {
-   "id": "573226",
-   "ad": "Briante Weber",
-   "takim": "KARŞIYAKA",
-   "pm": 7,
-   "fark": -16,
-   "mac": 10,
-   "ulke": "ABD"
-  },
-  {
-   "id": "254789",
-   "ad": "Yavuz Gültekin",
-   "takim": "KARŞIYAKA",
-   "pm": 7,
-   "fark": -16,
-   "mac": 10,
-   "ulke": "TÜRKİYE"
   },
   {
    "id": "500121",
@@ -14387,6 +14387,15 @@
    "ulke": "TÜRKİYE"
   },
   {
+   "id": "779071",
+   "ad": "Ishmael El-Amin",
+   "takim": "KARŞIYAKA",
+   "pm": 0,
+   "fark": -15,
+   "mac": 10,
+   "ulke": "ABD"
+  },
+  {
    "id": "447092",
    "ad": "Mustafa Yiğit Açar",
    "takim": "BAHÇEŞEHİR KOLEJİ",
@@ -14457,15 +14466,6 @@
    "fark": -17,
    "mac": 1,
    "ulke": "TÜRKİYE"
-  },
-  {
-   "id": "779071",
-   "ad": "Ishmael El-Amin",
-   "takim": "KARŞIYAKA",
-   "pm": -1,
-   "fark": -16,
-   "mac": 10,
-   "ulke": "ABD"
   },
   {
    "id": "444994",
@@ -14711,15 +14711,6 @@
    "ulke": "FRANSA"
   },
   {
-   "id": "470574",
-   "ad": "Keye Van Der Vuurst",
-   "takim": "ESENLER EROKSPOR",
-   "pm": -6,
-   "fark": -27,
-   "mac": 8,
-   "ulke": "HOLLANDA"
-  },
-  {
    "id": "392627",
    "ad": "Yaman Alişan",
    "takim": "YUKATEL DENİZLİ BASKET",
@@ -14727,6 +14718,24 @@
    "fark": -16,
    "mac": 3,
    "ulke": "TÜRKİYE"
+  },
+  {
+   "id": "500079",
+   "ad": "Rashard Kelly",
+   "takim": "KARŞIYAKA",
+   "pm": -6,
+   "fark": -15,
+   "mac": 10,
+   "ulke": "ABD"
+  },
+  {
+   "id": "470574",
+   "ad": "Keye Van Der Vuurst",
+   "takim": "ESENLER EROKSPOR",
+   "pm": -7,
+   "fark": -28,
+   "mac": 8,
+   "ulke": "HOLLANDA"
   },
   {
    "id": "307500",
@@ -14747,15 +14756,6 @@
    "ulke": "ABD"
   },
   {
-   "id": "500079",
-   "ad": "Rashard Kelly",
-   "takim": "KARŞIYAKA",
-   "pm": -7,
-   "fark": -16,
-   "mac": 10,
-   "ulke": "ABD"
-  },
-  {
    "id": "369269",
    "ad": "Yiğit Hamza Mestoğlu",
    "takim": "TRABZONSPOR",
@@ -14772,15 +14772,6 @@
    "fark": -4,
    "mac": 1,
    "ulke": "LİTVANYA"
-  },
-  {
-   "id": "776570",
-   "ad": "Kevin Yebo",
-   "takim": "ESENLER EROKSPOR",
-   "pm": -8,
-   "fark": -54,
-   "mac": 10,
-   "ulke": "ALMANYA"
   },
   {
    "id": "778080",
@@ -14808,6 +14799,15 @@
    "fark": -70,
    "mac": 9,
    "ulke": "ABD"
+  },
+  {
+   "id": "776570",
+   "ad": "Kevin Yebo",
+   "takim": "ESENLER EROKSPOR",
+   "pm": -9,
+   "fark": -55,
+   "mac": 10,
+   "ulke": "ALMANYA"
   },
   {
    "id": "85925",
@@ -14855,24 +14855,6 @@
    "ulke": "ABD"
   },
   {
-   "id": "120437",
-   "ad": "Egehan Arna",
-   "takim": "ESENLER EROKSPOR",
-   "pm": -11,
-   "fark": -54,
-   "mac": 10,
-   "ulke": "TÜRKİYE"
-  },
-  {
-   "id": "606624",
-   "ad": "Mike Davis Jr.",
-   "takim": "ESENLER EROKSPOR",
-   "pm": -11,
-   "fark": -54,
-   "mac": 10,
-   "ulke": "ABD"
-  },
-  {
    "id": "227173",
    "ad": "Sadık Kabaca",
    "takim": "TOFAŞ",
@@ -14897,6 +14879,24 @@
    "pm": -11,
    "fark": 20,
    "mac": 6,
+   "ulke": "ABD"
+  },
+  {
+   "id": "120437",
+   "ad": "Egehan Arna",
+   "takim": "ESENLER EROKSPOR",
+   "pm": -12,
+   "fark": -55,
+   "mac": 10,
+   "ulke": "TÜRKİYE"
+  },
+  {
+   "id": "606624",
+   "ad": "Mike Davis Jr.",
+   "takim": "ESENLER EROKSPOR",
+   "pm": -12,
+   "fark": -55,
+   "mac": 10,
    "ulke": "ABD"
   },
   {
@@ -15260,15 +15260,6 @@
    "ulke": ""
   },
   {
-   "id": "667498",
-   "ad": "James Webb Iii",
-   "takim": "ESENLER EROKSPOR",
-   "pm": -31,
-   "fark": -54,
-   "mac": 10,
-   "ulke": "ABD"
-  },
-  {
    "id": "779010",
    "ad": "Victor Bailey Jr.",
    "takim": "YUKATEL DENİZLİ BASKET",
@@ -15293,6 +15284,15 @@
    "pm": -32,
    "fark": -56,
    "mac": 9,
+   "ulke": "ABD"
+  },
+  {
+   "id": "667498",
+   "ad": "James Webb Iii",
+   "takim": "ESENLER EROKSPOR",
+   "pm": -32,
+   "fark": -55,
+   "mac": 10,
    "ulke": "ABD"
   },
   {
