@@ -35,7 +35,7 @@
    "durum": "canli",
    "ev": "KİPAŞ K.B.B.",
    "dep": "iLab BASKETBOL",
-   "evSkor": "65",
+   "evSkor": "68",
    "depSkor": "66",
    "salon": "Kahramanmaraş Merkez Spor Salonu",
    "yayin": "Youtube / TBF TV",
@@ -43,7 +43,7 @@
     "periyot": 4,
     "saat": "09:13",
     "uzatma": false,
-    "hucum": null
+    "hucum": "dep"
    }
   },
   {
@@ -54,15 +54,15 @@
    "durum": "canli",
    "ev": "FENERBAHÇE GELİŞİM",
    "dep": "GÖZTEPE ISONEM",
-   "evSkor": "31",
+   "evSkor": "33",
    "depSkor": "30",
    "salon": "Fenerbahçe Metro Enerji Spor Salonu",
    "yayin": "Youtube / TBF TV",
    "canliDurum": {
     "periyot": 2,
-    "saat": "05:25",
+    "saat": "05:13",
     "uzatma": false,
-    "hucum": "ev"
+    "hucum": "dep"
    }
   },
   {
@@ -545,7 +545,7 @@
   "777125": {
    "ad": "Brandon Jefferson",
    "takim": "KİPAŞ K.B.B.",
-   "vp": 17,
+   "vp": 20,
    "saniye": 1449,
    "maclar": [
     346016
@@ -599,7 +599,7 @@
   "230443": {
    "ad": "Boran Güler",
    "takim": "KİPAŞ K.B.B.",
-   "vp": 1,
+   "vp": 2,
    "saniye": 491,
    "maclar": [
     346016
@@ -762,7 +762,7 @@
    "ad": "Erik Jamal Pratt",
    "takim": "FENERBAHÇE GELİŞİM",
    "vp": 7,
-   "saniye": 719,
+   "saniye": 732,
    "maclar": [
     346018
    ]
@@ -770,8 +770,8 @@
   "318204": {
    "ad": "Demircan Demir",
    "takim": "FENERBAHÇE GELİŞİM",
-   "vp": 1,
-   "saniye": 683,
+   "vp": 2,
+   "saniye": 696,
    "maclar": [
     346018
    ]
@@ -789,7 +789,7 @@
    "ad": "Justyn Alonzo Hamilton",
    "takim": "FENERBAHÇE GELİŞİM",
    "vp": 9,
-   "saniye": 637,
+   "saniye": 650,
    "maclar": [
     346018
    ]
@@ -797,8 +797,8 @@
   "378292": {
    "ad": "Yiğit Yancı",
    "takim": "FENERBAHÇE GELİŞİM",
-   "vp": 6,
-   "saniye": 425,
+   "vp": 8,
+   "saniye": 438,
    "maclar": [
     346018
    ]
@@ -825,7 +825,7 @@
    "ad": "Bartu Encü",
    "takim": "FENERBAHÇE GELİŞİM",
    "vp": 2,
-   "saniye": 517,
+   "saniye": 530,
    "maclar": [
     346018
    ]
@@ -870,7 +870,7 @@
    "ad": "Deandre Pinckney",
    "takim": "GÖZTEPE ISONEM",
    "vp": 7,
-   "saniye": 672,
+   "saniye": 685,
    "maclar": [
     346018
    ]
@@ -879,7 +879,7 @@
    "ad": "Emir Arda Sivas",
    "takim": "GÖZTEPE ISONEM",
    "vp": 6,
-   "saniye": 555,
+   "saniye": 568,
    "maclar": [
     346018
    ]
@@ -888,7 +888,7 @@
    "ad": "Fatih Cantitiz",
    "takim": "GÖZTEPE ISONEM",
    "vp": 7,
-   "saniye": 639,
+   "saniye": 652,
    "maclar": [
     346018
    ]
@@ -906,7 +906,7 @@
    "ad": "Eray Büyükcangaz",
    "takim": "GÖZTEPE ISONEM",
    "vp": 1,
-   "saniye": 555,
+   "saniye": 568,
    "maclar": [
     346018
    ]
@@ -951,7 +951,7 @@
    "ad": "Kaan Sarıaslan",
    "takim": "GÖZTEPE ISONEM",
    "vp": 3,
-   "saniye": 583,
+   "saniye": 596,
    "maclar": [
     346018
    ]
