@@ -32,38 +32,26 @@
    "lig": "tbl",
    "hafta": 14,
    "tarih": "2026-12-05T17:00:00",
-   "durum": "canli",
+   "durum": "bitti",
    "ev": "KİPAŞ K.B.B.",
    "dep": "iLab BASKETBOL",
    "evSkor": "106",
    "depSkor": "104",
    "salon": "Kahramanmaraş Merkez Spor Salonu",
-   "yayin": "Youtube / TBF TV",
-   "canliDurum": {
-    "periyot": 2,
-    "saat": "00:00",
-    "uzatma": true,
-    "hucum": null
-   }
+   "yayin": "Youtube / TBF TV"
   },
   {
    "id": 346018,
    "lig": "tbl",
    "hafta": 14,
    "tarih": "2026-12-05T18:00:00",
-   "durum": "canli",
+   "durum": "bitti",
    "ev": "FENERBAHÇE GELİŞİM",
    "dep": "GÖZTEPE ISONEM",
    "evSkor": "81",
    "depSkor": "77",
    "salon": "Fenerbahçe Metro Enerji Spor Salonu",
-   "yayin": "Youtube / TBF TV",
-   "canliDurum": {
-    "periyot": 4,
-    "saat": "00:00",
-    "uzatma": false,
-    "hucum": null
-   }
+   "yayin": "Youtube / TBF TV"
   },
   {
    "id": 346021,
@@ -92,19 +80,6 @@
    "yayin": "Youtube / TBF TV"
   },
   {
-   "id": 346019,
-   "lig": "tbl",
-   "hafta": 14,
-   "tarih": "2026-12-06T16:30:00",
-   "durum": "oynanmadi",
-   "ev": "YALOVA HAREM SPOR",
-   "dep": "MERSİN SPOR",
-   "evSkor": null,
-   "depSkor": null,
-   "salon": "90. Yıl Spor Salonu",
-   "yayin": "Youtube / TBF TV"
-  },
-  {
    "id": 346017,
    "lig": "tbl",
    "hafta": 14,
@@ -116,6 +91,19 @@
    "depSkor": null,
    "salon": "Darüşşafaka Ayhan Şahenk Spor Salonu",
    "yayin": "HT SPOR"
+  },
+  {
+   "id": 346019,
+   "lig": "tbl",
+   "hafta": 14,
+   "tarih": "2026-12-06T16:30:00",
+   "durum": "oynanmadi",
+   "ev": "YALOVA HAREM SPOR",
+   "dep": "MERSİN SPOR",
+   "evSkor": null,
+   "depSkor": null,
+   "salon": "90. Yıl Spor Salonu",
+   "yayin": "Youtube / TBF TV"
   }
  ],
  "oyuncular": {
@@ -600,7 +588,7 @@
    "ad": "Boran Güler",
    "takim": "KİPAŞ K.B.B.",
    "vp": 2,
-   "saniye": 679,
+   "saniye": 680,
    "maclar": [
     346016
    ]
@@ -645,7 +633,7 @@
    "ad": "Çağatay Özkan",
    "takim": "KİPAŞ K.B.B.",
    "vp": 1,
-   "saniye": 95,
+   "saniye": 96,
    "maclar": [
     346016
    ]
@@ -867,7 +855,7 @@
    ]
   },
   "786709": {
-   "ad": "Deandre Pinckney",
+   "ad": "DeAndre Pinckney",
    "takim": "GÖZTEPE ISONEM",
    "vp": 23,
    "saniye": 2128,
@@ -939,7 +927,7 @@
    ]
   },
   "790497": {
-   "ad": "Tyrese Dy'shawn Hunter",
+   "ad": "Tyrese Dy'Shawn Hunter",
    "takim": "GÖZTEPE ISONEM",
    "vp": 2,
    "saniye": 526,

@@ -92,25 +92,25 @@
    "id": 266058,
    "name": "KİPAŞ K.B.B.",
    "logoUrl": "https://tbf.org.tr/res/bdedef69-bd49-4198-a1e1-2d328509f239_KipaKahramanmarasBuyuksehirBelediyesporLogo.pdf2.png",
-   "score": "",
+   "score": "106",
    "isHome": true
   },
   "awayTeam": {
    "id": 266057,
    "name": "iLab BASKETBOL",
    "logoUrl": "https://tbf.org.tr/res/85fe0f54-cfed-4fae-bc3e-35a5d3073476_iLabBasketbolLogo.png",
-   "score": "",
+   "score": "104",
    "isHome": false
   },
   "youtubeLink": "https://www.youtube.com/watch?v=U_fnP_nIpSI",
   "broadcastChannel": "Youtube / TBF TV",
   "isFavorite": false,
   "cinsiyet": "Erkek",
-  "matchStatusId": 4,
+  "matchStatusId": 1,
   "salonAdi": "Kahramanmaraş Merkez Spor Salonu",
   "matchCode": "2EA5829",
   "genuisId": "2963411",
-  "hasUzatma": false,
+  "hasUzatma": true,
   "il": "KAHRAMANMARAŞ"
  },
  {
@@ -130,21 +130,21 @@
    "id": 266053,
    "name": "FENERBAHÇE GELİŞİM",
    "logoUrl": "https://tbf.org.tr/res/f0513d78-16cd-4557-a1fc-d02d213b1766_120.YlLogo.png",
-   "score": "",
+   "score": "81",
    "isHome": true
   },
   "awayTeam": {
    "id": 266055,
    "name": "GÖZTEPE ISONEM",
    "logoUrl": "https://tbf.org.tr/res/efcb736b-97a4-4b74-a449-7c657d7cad87_2163bcbb27804e5f810396745fc39bb7.png",
-   "score": "",
+   "score": "77",
    "isHome": false
   },
   "youtubeLink": "https://www.youtube.com/watch?v=4dTE-l6YrEQ",
   "broadcastChannel": "Youtube / TBF TV",
   "isFavorite": false,
   "cinsiyet": "Erkek",
-  "matchStatusId": 4,
+  "matchStatusId": 1,
   "salonAdi": "Fenerbahçe Metro Enerji Spor Salonu",
   "matchCode": "2EA5831",
   "genuisId": "2963412",
@@ -228,44 +228,6 @@
   "il": "BALIKESİR"
  },
  {
-  "matchId": 346019,
-  "activityName": "TBL 2026-2027",
-  "activityId": 22215,
-  "activityDisplayName": "Türkiye Sigorta Türkiye Basketbol Ligi",
-  "activityCode": "tbl",
-  "seasonId": 174,
-  "season": "2026-2027",
-  "matchDate": "2026-12-06T16:30:00",
-  "matchDateOnly": "2026-12-06",
-  "matchTime": "16:30",
-  "week": "14. Hafta",
-  "halfValue": "1",
-  "homeTeam": {
-   "id": 266056,
-   "name": "YALOVA HAREM SPOR",
-   "logoUrl": "https://tbf.org.tr/res/afa2d47a-2f5d-4b81-a521-4f386c581c97_dd4ef3d2ba0549259790d5b6b25bdd51.png",
-   "score": "",
-   "isHome": true
-  },
-  "awayTeam": {
-   "id": 266061,
-   "name": "MERSİN SPOR",
-   "logoUrl": "https://tbf.org.tr/res/5a2c432e-292b-4da5-9386-80d98b12233a_MersinSpor.png",
-   "score": "",
-   "isHome": false
-  },
-  "youtubeLink": "https://www.youtube.com/watch?v=cjHE0q958FU",
-  "broadcastChannel": "Youtube / TBF TV",
-  "isFavorite": false,
-  "cinsiyet": "Erkek",
-  "matchStatusId": 4,
-  "salonAdi": "90. Yıl Spor Salonu",
-  "matchCode": "2EA5832",
-  "genuisId": "2963416",
-  "hasUzatma": false,
-  "il": "YALOVA"
- },
- {
   "matchId": 346017,
   "activityName": "TBL 2026-2027",
   "activityId": 22215,
@@ -302,5 +264,43 @@
   "genuisId": "2963415",
   "hasUzatma": false,
   "il": "İSTANBUL"
+ },
+ {
+  "matchId": 346019,
+  "activityName": "TBL 2026-2027",
+  "activityId": 22215,
+  "activityDisplayName": "Türkiye Sigorta Türkiye Basketbol Ligi",
+  "activityCode": "tbl",
+  "seasonId": 174,
+  "season": "2026-2027",
+  "matchDate": "2026-12-06T16:30:00",
+  "matchDateOnly": "2026-12-06",
+  "matchTime": "16:30",
+  "week": "14. Hafta",
+  "halfValue": "1",
+  "homeTeam": {
+   "id": 266056,
+   "name": "YALOVA HAREM SPOR",
+   "logoUrl": "https://tbf.org.tr/res/afa2d47a-2f5d-4b81-a521-4f386c581c97_dd4ef3d2ba0549259790d5b6b25bdd51.png",
+   "score": "",
+   "isHome": true
+  },
+  "awayTeam": {
+   "id": 266061,
+   "name": "MERSİN SPOR",
+   "logoUrl": "https://tbf.org.tr/res/5a2c432e-292b-4da5-9386-80d98b12233a_MersinSpor.png",
+   "score": "",
+   "isHome": false
+  },
+  "youtubeLink": "https://www.youtube.com/watch?v=cjHE0q958FU",
+  "broadcastChannel": "Youtube / TBF TV",
+  "isFavorite": false,
+  "cinsiyet": "Erkek",
+  "matchStatusId": 4,
+  "salonAdi": "90. Yıl Spor Salonu",
+  "matchCode": "2EA5832",
+  "genuisId": "2963416",
+  "hasUzatma": false,
+  "il": "YALOVA"
  }
 ]

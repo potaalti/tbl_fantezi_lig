@@ -33,38 +33,26 @@
    "lig": "tbl",
    "hafta": 14,
    "tarih": "2026-12-05T17:00:00",
-   "durum": "canli",
+   "durum": "bitti",
    "ev": "KİPAŞ K.B.B.",
    "dep": "iLab BASKETBOL",
    "evSkor": "106",
    "depSkor": "104",
    "salon": "Kahramanmaraş Merkez Spor Salonu",
-   "yayin": "Youtube / TBF TV",
-   "canliDurum": {
-    "periyot": 2,
-    "saat": "00:00",
-    "uzatma": true,
-    "hucum": null
-   }
+   "yayin": "Youtube / TBF TV"
   },
   {
    "id": 346018,
    "lig": "tbl",
    "hafta": 14,
    "tarih": "2026-12-05T18:00:00",
-   "durum": "canli",
+   "durum": "bitti",
    "ev": "FENERBAHÇE GELİŞİM",
    "dep": "GÖZTEPE ISONEM",
    "evSkor": "81",
    "depSkor": "77",
    "salon": "Fenerbahçe Metro Enerji Spor Salonu",
-   "yayin": "Youtube / TBF TV",
-   "canliDurum": {
-    "periyot": 4,
-    "saat": "00:00",
-    "uzatma": false,
-    "hucum": null
-   }
+   "yayin": "Youtube / TBF TV"
   },
   {
    "id": 346021,
@@ -93,19 +81,6 @@
    "yayin": "Youtube / TBF TV"
   },
   {
-   "id": 346019,
-   "lig": "tbl",
-   "hafta": 14,
-   "tarih": "2026-12-06T16:30:00",
-   "durum": "oynanmadi",
-   "ev": "YALOVA HAREM SPOR",
-   "dep": "MERSİN SPOR",
-   "evSkor": null,
-   "depSkor": null,
-   "salon": "90. Yıl Spor Salonu",
-   "yayin": "Youtube / TBF TV"
-  },
-  {
    "id": 346017,
    "lig": "tbl",
    "hafta": 14,
@@ -117,6 +92,19 @@
    "depSkor": null,
    "salon": "Darüşşafaka Ayhan Şahenk Spor Salonu",
    "yayin": "HT SPOR"
+  },
+  {
+   "id": 346019,
+   "lig": "tbl",
+   "hafta": 14,
+   "tarih": "2026-12-06T16:30:00",
+   "durum": "oynanmadi",
+   "ev": "YALOVA HAREM SPOR",
+   "dep": "MERSİN SPOR",
+   "evSkor": null,
+   "depSkor": null,
+   "salon": "90. Yıl Spor Salonu",
+   "yayin": "Youtube / TBF TV"
   }
  ]
 }
