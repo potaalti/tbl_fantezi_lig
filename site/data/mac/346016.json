@@ -101,7 +101,8 @@
     "faul": 2,
     "af": 3,
     "pm": "0",
-    "vp": 9
+    "vp": 9,
+    "sahada": true
    },
    {
     "id": "202113",
@@ -132,7 +133,8 @@
     "faul": 3,
     "af": 0,
     "pm": "-4",
-    "vp": 8
+    "vp": 8,
+    "sahada": true
    },
    {
     "id": "777124",
@@ -288,8 +290,7 @@
     "faul": 0,
     "af": 1,
     "pm": "0",
-    "vp": -3,
-    "sahada": true
+    "vp": -3
    },
    {
     "id": "229233",
@@ -320,8 +321,7 @@
     "faul": 1,
     "af": 0,
     "pm": "-2",
-    "vp": -1,
-    "sahada": true
+    "vp": -1
    },
    {
     "id": "354964",
@@ -476,7 +476,8 @@
     "faul": 0,
     "af": 2,
     "pm": "-8",
-    "vp": 6
+    "vp": 6,
+    "sahada": true
    },
    {
     "id": "257839",
@@ -507,7 +508,8 @@
     "faul": 2,
     "af": 2,
     "pm": "2",
-    "vp": 7
+    "vp": 7,
+    "sahada": true
    },
    {
     "id": "776565",
@@ -664,8 +666,7 @@
     "faul": 0,
     "af": 0,
     "pm": "13",
-    "vp": 9,
-    "sahada": true
+    "vp": 9
    },
    {
     "id": "214924",
@@ -758,8 +759,7 @@
     "faul": 1,
     "af": 0,
     "pm": "3",
-    "vp": 2,
-    "sahada": true
+    "vp": 2
    },
    {
     "id": "393623",
@@ -823,8 +823,8 @@
  "salon": "Kahramanmaraş Merkez Spor Salonu",
  "yayin": "Youtube / TBF TV",
  "canliDurum": {
-  "periyot": 2,
-  "saat": "00:00",
+  "periyot": 3,
+  "saat": "10:00",
   "uzatma": false,
   "hucum": null
  },
