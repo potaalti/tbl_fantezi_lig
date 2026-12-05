@@ -27,8 +27,8 @@
    "salon": "Gazanfer Bilge Spor Salonu",
    "yayin": "HT SPOR",
    "canliDurum": {
-    "periyot": 2,
-    "saat": "00:00",
+    "periyot": 3,
+    "saat": "10:00",
     "uzatma": false,
     "hucum": null
    }
@@ -41,15 +41,15 @@
    "durum": "canli",
    "ev": "KİPAŞ K.B.B.",
    "dep": "iLab BASKETBOL",
-   "evSkor": "28",
-   "depSkor": "21",
+   "evSkor": "32",
+   "depSkor": "23",
    "salon": "Kahramanmaraş Merkez Spor Salonu",
    "yayin": "Youtube / TBF TV",
    "canliDurum": {
     "periyot": 2,
-    "saat": "08:46",
+    "saat": "07:46",
     "uzatma": false,
-    "hucum": "ev"
+    "hucum": "dep"
    }
   },
   {
@@ -590,8 +590,8 @@
   "381976": {
    "ad": "Karahan Efeoğlu",
    "takim": "KİPAŞ K.B.B.",
-   "vp": 0,
-   "saniye": 0,
+   "vp": 1,
+   "saniye": 60,
    "maclar": [
     346016
    ]
@@ -599,8 +599,8 @@
   "230443": {
    "ad": "Boran Güler",
    "takim": "KİPAŞ K.B.B.",
-   "vp": 0,
-   "saniye": 199,
+   "vp": 1,
+   "saniye": 259,
    "maclar": [
     346016
    ]
@@ -608,8 +608,8 @@
   "782948": {
    "ad": "Kaya Bayram",
    "takim": "KİPAŞ K.B.B.",
-   "vp": 0,
-   "saniye": 125,
+   "vp": 2,
+   "saniye": 185,
    "maclar": [
     346016
    ]
@@ -627,7 +627,7 @@
    "ad": "Baran Avşar",
    "takim": "KİPAŞ K.B.B.",
    "vp": 0,
-   "saniye": 199,
+   "saniye": 259,
    "maclar": [
     346016
    ]
@@ -635,8 +635,8 @@
   "354964": {
    "ad": "Arda Özdoğan",
    "takim": "KİPAŞ K.B.B.",
-   "vp": 0,
-   "saniye": 177,
+   "vp": 1,
+   "saniye": 237,
    "maclar": [
     346016
    ]
@@ -653,8 +653,8 @@
   "223836": {
    "ad": "Eray Akyüz",
    "takim": "iLab BASKETBOL",
-   "vp": -1,
-   "saniye": 577,
+   "vp": 0,
+   "saniye": 637,
    "maclar": [
     346016
    ]
@@ -680,8 +680,8 @@
   "776565": {
    "ad": "Jeremiah Lamonure Tilmon Jr",
    "takim": "iLab BASKETBOL",
-   "vp": 2,
-   "saniye": 568,
+   "vp": 3,
+   "saniye": 628,
    "maclar": [
     346016
    ]
@@ -699,7 +699,7 @@
    "ad": "Meriç Kuntker",
    "takim": "iLab BASKETBOL",
    "vp": 1,
-   "saniye": 199,
+   "saniye": 259,
    "maclar": [
     346016
    ]
@@ -717,7 +717,7 @@
    "ad": "Batuhan Acar",
    "takim": "iLab BASKETBOL",
    "vp": 3,
-   "saniye": 180,
+   "saniye": 240,
    "maclar": [
     346016
    ]
@@ -744,7 +744,7 @@
    "ad": "Koralp Türk",
    "takim": "iLab BASKETBOL",
    "vp": 2,
-   "saniye": 199,
+   "saniye": 259,
    "maclar": [
     346016
    ]
