@@ -28,9 +28,9 @@
    "yayin": "HT SPOR",
    "canliDurum": {
     "periyot": 2,
-    "saat": "00:03",
+    "saat": "00:00",
     "uzatma": false,
-    "hucum": "dep"
+    "hucum": null
    }
   },
   {
@@ -42,14 +42,14 @@
    "ev": "KİPAŞ K.B.B.",
    "dep": "iLab BASKETBOL",
    "evSkor": "24",
-   "depSkor": "16",
+   "depSkor": "17",
    "salon": "Kahramanmaraş Merkez Spor Salonu",
    "yayin": "Youtube / TBF TV",
    "canliDurum": {
     "periyot": 1,
-    "saat": "01:46",
+    "saat": "01:37",
     "uzatma": false,
-    "hucum": "dep"
+    "hucum": "ev"
    }
   },
   {
@@ -330,7 +330,7 @@
    "ad": "Mbala Mendzana",
    "takim": "CEDİ OSMAN BASKETBOL",
    "vp": 4,
-   "saniye": 797,
+   "saniye": 800,
    "maclar": [
     346020
    ]
@@ -339,7 +339,7 @@
    "ad": "Ömercan Engin",
    "takim": "CEDİ OSMAN BASKETBOL",
    "vp": 5,
-   "saniye": 933,
+   "saniye": 936,
    "maclar": [
     346020
    ]
@@ -366,7 +366,7 @@
    "ad": "Keshun Sherrill",
    "takim": "CEDİ OSMAN BASKETBOL",
    "vp": 1,
-   "saniye": 1197,
+   "saniye": 1200,
    "maclar": [
     346020
    ]
@@ -393,7 +393,7 @@
    "ad": "Yağız Aksu",
    "takim": "CEDİ OSMAN BASKETBOL",
    "vp": -3,
-   "saniye": 118,
+   "saniye": 121,
    "maclar": [
     346020
    ]
@@ -402,7 +402,7 @@
    "ad": "Demir Öztürk",
    "takim": "CEDİ OSMAN BASKETBOL",
    "vp": 1,
-   "saniye": 266,
+   "saniye": 269,
    "maclar": [
     346020
    ]
@@ -438,7 +438,7 @@
    "ad": "Jordan Barnes",
    "takim": "BÜYÜKÇEKMECE BASKETBOL",
    "vp": 15,
-   "saniye": 1013,
+   "saniye": 1016,
    "maclar": [
     346020
    ]
@@ -446,8 +446,8 @@
   "198380": {
    "ad": "Tevfik Akdamar",
    "takim": "BÜYÜKÇEKMECE BASKETBOL",
-   "vp": 4,
-   "saniye": 933,
+   "vp": 3,
+   "saniye": 936,
    "maclar": [
     346020
    ]
@@ -465,7 +465,7 @@
    "ad": "Bora Can Işık",
    "takim": "BÜYÜKÇEKMECE BASKETBOL",
    "vp": 3,
-   "saniye": 594,
+   "saniye": 597,
    "maclar": [
     346020
    ]
@@ -474,7 +474,7 @@
    "ad": "Can Uğur Öğüt",
    "takim": "BÜYÜKÇEKMECE BASKETBOL",
    "vp": 9,
-   "saniye": 894,
+   "saniye": 897,
    "maclar": [
     346020
    ]
@@ -510,7 +510,7 @@
    "ad": "Oğulcan Baykan",
    "takim": "BÜYÜKÇEKMECE BASKETBOL",
    "vp": -1,
-   "saniye": 303,
+   "saniye": 306,
    "maclar": [
     346020
    ]
@@ -600,7 +600,7 @@
    "ad": "Boran Güler",
    "takim": "KİPAŞ K.B.B.",
    "vp": 0,
-   "saniye": 19,
+   "saniye": 28,
    "maclar": [
     346016
    ]
@@ -609,7 +609,7 @@
    "ad": "Kaya Bayram",
    "takim": "KİPAŞ K.B.B.",
    "vp": 0,
-   "saniye": 19,
+   "saniye": 28,
    "maclar": [
     346016
    ]
@@ -618,7 +618,7 @@
    "ad": "Koray Çekici",
    "takim": "KİPAŞ K.B.B.",
    "vp": 0,
-   "saniye": 139,
+   "saniye": 148,
    "maclar": [
     346016
    ]
@@ -627,7 +627,7 @@
    "ad": "Baran Avşar",
    "takim": "KİPAŞ K.B.B.",
    "vp": 0,
-   "saniye": 19,
+   "saniye": 28,
    "maclar": [
     346016
    ]
@@ -636,7 +636,7 @@
    "ad": "Arda Özdoğan",
    "takim": "KİPAŞ K.B.B.",
    "vp": 0,
-   "saniye": 19,
+   "saniye": 28,
    "maclar": [
     346016
    ]
@@ -654,7 +654,7 @@
    "ad": "Eray Akyüz",
    "takim": "iLab BASKETBOL",
    "vp": -1,
-   "saniye": 494,
+   "saniye": 503,
    "maclar": [
     346016
    ]
@@ -680,7 +680,7 @@
   "776565": {
    "ad": "Jeremiah Lamonure Tilmon Jr",
    "takim": "iLab BASKETBOL",
-   "vp": 0,
+   "vp": 1,
    "saniye": 494,
    "maclar": [
     346016
@@ -699,7 +699,7 @@
    "ad": "Meriç Kuntker",
    "takim": "iLab BASKETBOL",
    "vp": 0,
-   "saniye": 19,
+   "saniye": 28,
    "maclar": [
     346016
    ]
@@ -717,7 +717,7 @@
    "ad": "Batuhan Acar",
    "takim": "iLab BASKETBOL",
    "vp": 0,
-   "saniye": 0,
+   "saniye": 9,
    "maclar": [
     346016
    ]
@@ -726,7 +726,7 @@
    "ad": "Yesukan Onar",
    "takim": "iLab BASKETBOL",
    "vp": 0,
-   "saniye": 0,
+   "saniye": 9,
    "maclar": [
     346016
    ]
@@ -744,7 +744,7 @@
    "ad": "Koralp Türk",
    "takim": "iLab BASKETBOL",
    "vp": 0,
-   "saniye": 19,
+   "saniye": 28,
    "maclar": [
     346016
    ]
