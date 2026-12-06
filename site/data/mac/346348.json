@@ -387,7 +387,8 @@
    }
   ],
   "ceyrekler": [
-   22
+   22,
+   0
   ],
   "takim": {
    "hr": 1,
@@ -443,8 +444,7 @@
     "faul": 0,
     "af": 1,
     "pm": "2",
-    "vp": 9,
-    "sahada": true
+    "vp": 9
    },
    {
     "id": "410568",
@@ -568,7 +568,8 @@
     "faul": 1,
     "af": 0,
     "pm": "2",
-    "vp": 9
+    "vp": 9,
+    "sahada": true
    },
    {
     "id": "202579",
@@ -793,7 +794,8 @@
    }
   ],
   "ceyrekler": [
-   20
+   20,
+   0
   ],
   "takim": {
    "hr": 0,
@@ -821,8 +823,8 @@
  "salon": "Sinan Erdem Spor Salonu",
  "yayin": "beINSports",
  "canliDurum": {
-  "periyot": 1,
-  "saat": "00:00",
+  "periyot": 2,
+  "saat": "10:00",
   "uzatma": false,
   "hucum": null
  },
@@ -1392,10 +1394,113 @@
      "faul": 0
     }
    }
+  },
+  {
+   "ad": "2",
+   "ev": {
+    "oyuncular": {},
+    "takim": {
+     "hr": 0,
+     "sr": 0,
+     "rib": 0,
+     "tk": 0,
+     "faul": 0
+    }
+   },
+   "dep": {
+    "oyuncular": {
+     "77": {
+      "sn": 0,
+      "sayi": 0,
+      "iki": [
+       0,
+       0
+      ],
+      "uc": [
+       0,
+       0
+      ],
+      "sa": [
+       0,
+       0
+      ],
+      "hr": 0,
+      "sr": 0,
+      "rib": 0,
+      "ast": 0,
+      "tc": 0,
+      "blk": 0,
+      "tk": 0,
+      "faul": 0,
+      "af": 0,
+      "pm": 0,
+      "vp": 0
+     }
+    },
+    "takim": {
+     "hr": 0,
+     "sr": 0,
+     "rib": 0,
+     "tk": 0,
+     "faul": 0
+    }
+   }
   }
  ],
  "donemIleri": {
   "1": {
+   "ev": {
+    "tks": 3,
+    "hh": 0,
+    "is": 4,
+    "ba": 10,
+    "benc": 2,
+    "fark": 5,
+    "seri": 6,
+    "lider": 413,
+    "degisim": 4,
+    "esitlik": 2
+   },
+   "dep": {
+    "tks": 7,
+    "hh": 3,
+    "is": 2,
+    "ba": 4,
+    "benc": 4,
+    "fark": 4,
+    "seri": 8,
+    "lider": 101,
+    "degisim": 4,
+    "esitlik": 2
+   }
+  },
+  "2": {
+   "ev": {
+    "tks": 0,
+    "hh": 0,
+    "is": 0,
+    "ba": 0,
+    "benc": 0,
+    "fark": 0,
+    "seri": 0,
+    "lider": 0,
+    "degisim": 0,
+    "esitlik": 0
+   },
+   "dep": {
+    "tks": 0,
+    "hh": 0,
+    "is": 0,
+    "ba": 0,
+    "benc": 0,
+    "fark": 0,
+    "seri": 0,
+    "lider": 0,
+    "degisim": 0,
+    "esitlik": 0
+   }
+  },
+  "Y1": {
    "ev": {
     "tks": 3,
     "hh": 0,
