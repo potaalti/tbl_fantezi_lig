@@ -37,7 +37,8 @@
     "faul": 0,
     "af": 0,
     "pm": "-2",
-    "vp": 1
+    "vp": 1,
+    "sahada": true
    },
    {
     "id": "736126",
@@ -100,7 +101,8 @@
     "faul": 1,
     "af": 1,
     "pm": "0",
-    "vp": 12
+    "vp": 12,
+    "sahada": true
    },
    {
     "id": "782949",
@@ -257,8 +259,7 @@
     "faul": 0,
     "af": 1,
     "pm": "3",
-    "vp": 5,
-    "sahada": true
+    "vp": 5
    },
    {
     "id": "fiba-ruzgar-fenemen",
@@ -382,13 +383,13 @@
     "faul": 2,
     "af": 2,
     "pm": "0",
-    "vp": 8,
-    "sahada": true
+    "vp": 8
    }
   ],
   "ceyrekler": [
    22,
-   20
+   20,
+   0
   ],
   "takim": {
    "hr": 2,
@@ -444,7 +445,8 @@
     "faul": 0,
     "af": 1,
     "pm": "2",
-    "vp": 9
+    "vp": 9,
+    "sahada": true
    },
    {
     "id": "410568",
@@ -507,7 +509,8 @@
     "faul": 2,
     "af": 0,
     "pm": "-7",
-    "vp": 3
+    "vp": 3,
+    "sahada": true
    },
    {
     "id": "277894",
@@ -664,8 +667,7 @@
     "faul": 1,
     "af": 1,
     "pm": "-3",
-    "vp": 8,
-    "sahada": true
+    "vp": 8
    },
    {
     "id": "129216",
@@ -696,8 +698,7 @@
     "faul": 1,
     "af": 4,
     "pm": "6",
-    "vp": 7,
-    "sahada": true
+    "vp": 7
    },
    {
     "id": "778726",
@@ -795,7 +796,8 @@
   ],
   "ceyrekler": [
    20,
-   21
+   21,
+   0
   ],
   "takim": {
    "hr": 2,
@@ -823,8 +825,8 @@
  "salon": "Sinan Erdem Spor Salonu",
  "yayin": "beINSports",
  "canliDurum": {
-  "periyot": 2,
-  "saat": "00:00",
+  "periyot": 3,
+  "saat": "10:00",
   "uzatma": false,
   "hucum": null
  },
@@ -1985,6 +1987,139 @@
      "faul": 0
     }
    }
+  },
+  {
+   "ad": "3",
+   "ev": {
+    "oyuncular": {
+     "2": {
+      "sn": 0,
+      "sayi": 0,
+      "iki": [
+       0,
+       0
+      ],
+      "uc": [
+       0,
+       0
+      ],
+      "sa": [
+       0,
+       0
+      ],
+      "hr": 0,
+      "sr": 0,
+      "rib": 0,
+      "ast": 0,
+      "tc": 0,
+      "blk": 0,
+      "tk": 0,
+      "faul": 0,
+      "af": 0,
+      "pm": 0,
+      "vp": 0
+     },
+     "5": {
+      "sn": 0,
+      "sayi": 0,
+      "iki": [
+       0,
+       0
+      ],
+      "uc": [
+       0,
+       0
+      ],
+      "sa": [
+       0,
+       0
+      ],
+      "hr": 0,
+      "sr": 0,
+      "rib": 0,
+      "ast": 0,
+      "tc": 0,
+      "blk": 0,
+      "tk": 0,
+      "faul": 0,
+      "af": 0,
+      "pm": 0,
+      "vp": 0
+     }
+    },
+    "takim": {
+     "hr": 0,
+     "sr": 0,
+     "rib": 0,
+     "tk": 0,
+     "faul": 0
+    }
+   },
+   "dep": {
+    "oyuncular": {
+     "7": {
+      "sn": 0,
+      "sayi": 0,
+      "iki": [
+       0,
+       0
+      ],
+      "uc": [
+       0,
+       0
+      ],
+      "sa": [
+       0,
+       0
+      ],
+      "hr": 0,
+      "sr": 0,
+      "rib": 0,
+      "ast": 0,
+      "tc": 0,
+      "blk": 0,
+      "tk": 0,
+      "faul": 0,
+      "af": 0,
+      "pm": 0,
+      "vp": 0
+     },
+     "28": {
+      "sn": 0,
+      "sayi": 0,
+      "iki": [
+       0,
+       0
+      ],
+      "uc": [
+       0,
+       0
+      ],
+      "sa": [
+       0,
+       0
+      ],
+      "hr": 0,
+      "sr": 0,
+      "rib": 0,
+      "ast": 0,
+      "tc": 0,
+      "blk": 0,
+      "tk": 0,
+      "faul": 0,
+      "af": 0,
+      "pm": 0,
+      "vp": 0
+     }
+    },
+    "takim": {
+     "hr": 0,
+     "sr": 0,
+     "rib": 0,
+     "tk": 0,
+     "faul": 0
+    }
+   }
   }
  ],
  "donemIleri": {
@@ -2035,6 +2170,32 @@
     "benc": 19,
     "fark": 0,
     "seri": 5,
+    "lider": 0,
+    "degisim": 0,
+    "esitlik": 0
+   }
+  },
+  "3": {
+   "ev": {
+    "tks": 0,
+    "hh": 0,
+    "is": 0,
+    "ba": 0,
+    "benc": 0,
+    "fark": 0,
+    "seri": 0,
+    "lider": 0,
+    "degisim": 0,
+    "esitlik": 0
+   },
+   "dep": {
+    "tks": 0,
+    "hh": 0,
+    "is": 0,
+    "ba": 0,
+    "benc": 0,
+    "fark": 0,
+    "seri": 0,
     "lider": 0,
     "degisim": 0,
     "esitlik": 0
