@@ -452,7 +452,7 @@
     "ad": "Bora Satır",
     "no": "4",
     "ilk5": true,
-    "sure": "7:05",
+    "sure": "7:02",
     "sayi": 0,
     "iki": [
      0,
@@ -476,15 +476,14 @@
     "faul": 1,
     "af": 2,
     "pm": "-3",
-    "vp": 0,
-    "sahada": true
+    "vp": 0
    },
    {
     "id": "779510",
     "ad": "Tyler Harris",
     "no": "8",
     "ilk5": true,
-    "sure": "13:29",
+    "sure": "13:32",
     "sayi": 3,
     "iki": [
      0,
@@ -508,7 +507,8 @@
     "faul": 0,
     "af": 1,
     "pm": "-15",
-    "vp": 1
+    "vp": 1,
+    "sahada": true
    },
    {
     "id": "72610",
@@ -725,7 +725,7 @@
     "blk": 0,
     "tk": 1,
     "faul": 0,
-    "af": 0,
+    "af": 1,
     "pm": "-2",
     "vp": -1,
     "sahada": true
@@ -1820,7 +1820,7 @@
       "blk": 0,
       "tk": 1,
       "faul": 0,
-      "af": 0,
+      "af": 1,
       "pm": -2,
       "vp": -1
      },
