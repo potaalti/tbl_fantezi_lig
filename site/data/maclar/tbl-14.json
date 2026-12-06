@@ -68,9 +68,9 @@
    "yayin": "Youtube / TBF TV",
    "canliDurum": {
     "periyot": 2,
-    "saat": "08:54",
+    "saat": "08:27",
     "uzatma": false,
-    "hucum": "ev"
+    "hucum": "dep"
    }
   },
   {
@@ -81,13 +81,13 @@
    "durum": "canli",
    "ev": "BALIKESİR BÜYÜKŞEHİR BELEDİYE SPOR",
    "dep": "MKE ANKARAGÜCÜ",
-   "evSkor": "27",
+   "evSkor": "30",
    "depSkor": "15",
    "salon": "Şehit Turgut Solak Spor Salonu",
    "yayin": "Youtube / TBF TV",
    "canliDurum": {
     "periyot": 2,
-    "saat": "06:58",
+    "saat": "06:33",
     "uzatma": false,
     "hucum": "ev"
    }
@@ -101,14 +101,14 @@
    "ev": "DARÜŞŞAFAKA",
    "dep": "GAZİANTEP BASKETBOL",
    "evSkor": "0",
-   "depSkor": "0",
+   "depSkor": "2",
    "salon": "Darüşşafaka Ayhan Şahenk Spor Salonu",
    "yayin": "HT SPOR",
    "canliDurum": {
     "periyot": 1,
-    "saat": "09:58",
+    "saat": "09:44",
     "uzatma": false,
-    "hucum": "dep"
+    "hucum": "ev"
    }
   },
   {
@@ -116,13 +116,19 @@
    "lig": "tbl",
    "hafta": 14,
    "tarih": "2026-12-06T16:30:00",
-   "durum": "oynanmadi",
+   "durum": "canli",
    "ev": "YALOVA HAREM SPOR",
    "dep": "MERSİN SPOR",
-   "evSkor": null,
-   "depSkor": null,
+   "evSkor": "0",
+   "depSkor": "0",
    "salon": "90. Yıl Spor Salonu",
-   "yayin": "Youtube / TBF TV"
+   "yayin": "Youtube / TBF TV",
+   "canliDurum": {
+    "periyot": 1,
+    "saat": "09:59",
+    "uzatma": false,
+    "hucum": "ev"
+   }
   }
  ]
 }
