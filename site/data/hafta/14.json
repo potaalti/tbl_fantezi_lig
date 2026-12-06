@@ -93,15 +93,15 @@
    "durum": "canli",
    "ev": "DARÜŞŞAFAKA",
    "dep": "GAZİANTEP BASKETBOL",
-   "evSkor": "64",
-   "depSkor": "62",
+   "evSkor": "66",
+   "depSkor": "64",
    "salon": "Darüşşafaka Ayhan Şahenk Spor Salonu",
    "yayin": "HT SPOR",
    "canliDurum": {
     "periyot": 4,
-    "saat": "10:00",
+    "saat": "09:27",
     "uzatma": false,
-    "hucum": null
+    "hucum": "ev"
    }
   },
   {
@@ -118,9 +118,9 @@
    "yayin": "Youtube / TBF TV",
    "canliDurum": {
     "periyot": 4,
-    "saat": "05:56",
+    "saat": "05:30",
     "uzatma": false,
-    "hucum": "dep"
+    "hucum": "ev"
    }
   }
  ],
@@ -1424,8 +1424,8 @@
   "734741": {
    "ad": "Trev Crews",
    "takim": "DARÜŞŞAFAKA",
-   "vp": 21,
-   "saniye": 1601,
+   "vp": 23,
+   "saniye": 1639,
    "maclar": [
     346017
    ]
@@ -1443,7 +1443,7 @@
    "ad": "Mert Ali Sert",
    "takim": "DARÜŞŞAFAKA",
    "vp": 3,
-   "saniye": 1363,
+   "saniye": 1401,
    "maclar": [
     346017
    ]
@@ -1452,7 +1452,7 @@
    "ad": "Ege Akçay",
    "takim": "DARÜŞŞAFAKA",
    "vp": 6,
-   "saniye": 949,
+   "saniye": 987,
    "maclar": [
     346017
    ]
@@ -1469,8 +1469,8 @@
   "286635": {
    "ad": "Ege Eskinazi",
    "takim": "DARÜŞŞAFAKA",
-   "vp": -1,
-   "saniye": 497,
+   "vp": 0,
+   "saniye": 535,
    "maclar": [
     346017
    ]
@@ -1497,7 +1497,7 @@
    "ad": "Yiğit Elgün",
    "takim": "DARÜŞŞAFAKA",
    "vp": 4,
-   "saniye": 331,
+   "saniye": 369,
    "maclar": [
     346017
    ]
@@ -1533,7 +1533,7 @@
    "ad": "Samet Geyik",
    "takim": "GAZİANTEP BASKETBOL",
    "vp": 10,
-   "saniye": 1069,
+   "saniye": 1107,
    "maclar": [
     346017
    ]
@@ -1577,8 +1577,8 @@
   "153295": {
    "ad": "Ömer Utku Al",
    "takim": "GAZİANTEP BASKETBOL",
-   "vp": 1,
-   "saniye": 1086,
+   "vp": 0,
+   "saniye": 1124,
    "maclar": [
     346017
    ]
@@ -1586,8 +1586,8 @@
   "58437": {
    "ad": "Utku Yücedağ",
    "takim": "GAZİANTEP BASKETBOL",
-   "vp": 4,
-   "saniye": 697,
+   "vp": 7,
+   "saniye": 735,
    "maclar": [
     346017
    ]
@@ -1605,7 +1605,7 @@
    "ad": "Scoochie Smith",
    "takim": "GAZİANTEP BASKETBOL",
    "vp": 8,
-   "saniye": 1016,
+   "saniye": 1054,
    "maclar": [
     346017
    ]
@@ -1614,7 +1614,7 @@
    "ad": "Kruize Pinkins",
    "takim": "GAZİANTEP BASKETBOL",
    "vp": 11,
-   "saniye": 825,
+   "saniye": 863,
    "maclar": [
     346017
    ]
@@ -1650,7 +1650,7 @@
    "ad": "Yavuz Kara",
    "takim": "YALOVA HAREM SPOR",
    "vp": 4,
-   "saniye": 560,
+   "saniye": 586,
    "maclar": [
     346019
    ]
@@ -1677,7 +1677,7 @@
    "ad": "Ege Havsa",
    "takim": "YALOVA HAREM SPOR",
    "vp": 9,
-   "saniye": 1154,
+   "saniye": 1180,
    "maclar": [
     346019
    ]
@@ -1686,7 +1686,7 @@
    "ad": "Metin Türen",
    "takim": "YALOVA HAREM SPOR",
    "vp": 1,
-   "saniye": 1007,
+   "saniye": 1033,
    "maclar": [
     346019
    ]
@@ -1695,7 +1695,7 @@
    "ad": "Berke Aygündüz",
    "takim": "YALOVA HAREM SPOR",
    "vp": 3,
-   "saniye": 490,
+   "saniye": 516,
    "maclar": [
     346019
    ]
@@ -1704,7 +1704,7 @@
    "ad": "Atakan Şahinkaya",
    "takim": "YALOVA HAREM SPOR",
    "vp": 10,
-   "saniye": 568,
+   "saniye": 594,
    "maclar": [
     346019
    ]
@@ -1739,8 +1739,8 @@
   "320264": {
    "ad": "Turan Altunbaş",
    "takim": "MERSİN SPOR",
-   "vp": 1,
-   "saniye": 1378,
+   "vp": 0,
+   "saniye": 1404,
    "maclar": [
     346019
    ]
@@ -1749,7 +1749,7 @@
    "ad": "Berat Ege Bulut",
    "takim": "MERSİN SPOR",
    "vp": 2,
-   "saniye": 644,
+   "saniye": 670,
    "maclar": [
     346019
    ]
@@ -1758,7 +1758,7 @@
    "ad": "Ferhat Seniçeli",
    "takim": "MERSİN SPOR",
    "vp": 3,
-   "saniye": 736,
+   "saniye": 762,
    "maclar": [
     346019
    ]
@@ -1767,7 +1767,7 @@
    "ad": "Deshon Davion Taylor",
    "takim": "MERSİN SPOR",
    "vp": 15,
-   "saniye": 1870,
+   "saniye": 1896,
    "maclar": [
     346019
    ]
@@ -1830,7 +1830,7 @@
    "ad": "Hüseyin Seviğ",
    "takim": "MERSİN SPOR",
    "vp": 2,
-   "saniye": 1010,
+   "saniye": 1036,
    "maclar": [
     346019
    ]
