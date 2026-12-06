@@ -85,13 +85,19 @@
    "lig": "bsl",
    "hafta": 10,
    "tarih": "2026-12-06T18:00:00",
-   "durum": "oynanmadi",
+   "durum": "canli",
    "ev": "BİOTEKNO KÖRFEZ BASKET",
    "dep": "GLİNT ÇAYIROVA BELEDİYESİ",
-   "evSkor": null,
-   "depSkor": null,
+   "evSkor": "2",
+   "depSkor": "0",
    "salon": "Şehit Polis Recep Topaloğlu Spor Salonu",
-   "yayin": "beINSports"
+   "yayin": "beINSports",
+   "canliDurum": {
+    "periyot": 1,
+    "saat": "08:57",
+    "uzatma": false,
+    "hucum": "ev"
+   }
   },
   {
    "id": 346353,
