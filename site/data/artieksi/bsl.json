@@ -13650,7 +13650,7 @@
     "ad": "Doğuş Özdemiroğlu",
     "takim": "TÜRK TELEKOM",
     "pm": 6,
-    "fark": 0,
+    "fark": -2,
     "mac": 1,
     "ulke": "TÜRKİYE"
    },
@@ -13659,7 +13659,7 @@
     "ad": "Kris Bankston",
     "takim": "TÜRK TELEKOM",
     "pm": 6,
-    "fark": 0,
+    "fark": -2,
     "mac": 1,
     "ulke": "ABD"
    },
@@ -13803,7 +13803,7 @@
     "ad": "Burak Can Yıldızlı",
     "takim": "ANADOLU EFES",
     "pm": 3,
-    "fark": 0,
+    "fark": 2,
     "mac": 1,
     "ulke": "TÜRKİYE"
    },
@@ -13812,16 +13812,7 @@
     "ad": "Collin Malcolm",
     "takim": "ANADOLU EFES",
     "pm": 3,
-    "fark": 0,
-    "mac": 1,
-    "ulke": "ABD"
-   },
-   {
-    "id": "778728",
-    "ad": "Jerrick Harding",
-    "takim": "TÜRK TELEKOM",
-    "pm": 3,
-    "fark": 0,
+    "fark": 2,
     "mac": 1,
     "ulke": "ABD"
    },
@@ -13830,7 +13821,7 @@
     "ad": "Pj Dozier",
     "takim": "ANADOLU EFES",
     "pm": 3,
-    "fark": 0,
+    "fark": 2,
     "mac": 1,
     "ulke": "ABD"
    },
@@ -13880,6 +13871,15 @@
     "ulke": "LİTVANYA"
    },
    {
+    "id": "778726",
+    "ad": "Anthony Lamb",
+    "takim": "TÜRK TELEKOM",
+    "pm": 2,
+    "fark": -2,
+    "mac": 1,
+    "ulke": "ABD"
+   },
+   {
     "id": "358242",
     "ad": "Martynas Sajus",
     "takim": "BURSASPOR BASKETBOL",
@@ -13889,20 +13889,11 @@
     "ulke": "LİTVANYA"
    },
    {
-    "id": "778726",
-    "ad": "Anthony Lamb",
-    "takim": "TÜRK TELEKOM",
-    "pm": 2,
-    "fark": 0,
-    "mac": 1,
-    "ulke": "ABD"
-   },
-   {
     "id": "609323",
     "ad": "Georgios Papagiannis",
     "takim": "ANADOLU EFES",
     "pm": 2,
-    "fark": 0,
+    "fark": 2,
     "mac": 1,
     "ulke": "YUNANİSTAN"
    },
@@ -13979,6 +13970,33 @@
     "ulke": "HOLLANDA"
    },
    {
+    "id": "778728",
+    "ad": "Jerrick Harding",
+    "takim": "TÜRK TELEKOM",
+    "pm": 1,
+    "fark": -2,
+    "mac": 1,
+    "ulke": "ABD"
+   },
+   {
+    "id": "333434",
+    "ad": "Dario Saric",
+    "takim": "ANADOLU EFES",
+    "pm": 1,
+    "fark": 2,
+    "mac": 1,
+    "ulke": "HIRVATİSTAN"
+   },
+   {
+    "id": "736126",
+    "ad": "Jordan Loyd",
+    "takim": "ANADOLU EFES",
+    "pm": 1,
+    "fark": 2,
+    "mac": 1,
+    "ulke": "ABD"
+   },
+   {
     "id": "218536",
     "ad": "Hakan Sayılı",
     "takim": "KARŞIYAKA",
@@ -13997,22 +14015,22 @@
     "ulke": "TÜRKİYE"
    },
    {
+    "id": "782949",
+    "ad": "Cameron Payne",
+    "takim": "ANADOLU EFES",
+    "pm": 0,
+    "fark": 2,
+    "mac": 1,
+    "ulke": "ABD"
+   },
+   {
     "id": "157002",
     "ad": "Erkan Yılmaz",
     "takim": "ANADOLU EFES",
     "pm": 0,
-    "fark": 0,
+    "fark": 2,
     "mac": 1,
     "ulke": "TÜRKİYE"
-   },
-   {
-    "id": "410568",
-    "ad": "Tony Taylor",
-    "takim": "TÜRK TELEKOM",
-    "pm": 0,
-    "fark": 0,
-    "mac": 1,
-    "ulke": "ABD"
    },
    {
     "id": "736366",
@@ -14060,31 +14078,13 @@
     "ulke": "ABD"
    },
    {
-    "id": "333434",
-    "ad": "Dario Saric",
+    "id": "508583",
+    "ad": "Darius Karutasu",
     "takim": "ANADOLU EFES",
     "pm": -1,
-    "fark": 0,
+    "fark": 2,
     "mac": 1,
-    "ulke": "HIRVATİSTAN"
-   },
-   {
-    "id": "736126",
-    "ad": "Jordan Loyd",
-    "takim": "ANADOLU EFES",
-    "pm": -1,
-    "fark": 0,
-    "mac": 1,
-    "ulke": "ABD"
-   },
-   {
-    "id": "386159",
-    "ad": "Shaquille Mckissic",
-    "takim": "TÜRK TELEKOM",
-    "pm": -1,
-    "fark": 0,
-    "mac": 1,
-    "ulke": "ABD"
+    "ulke": "TÜRKİYE"
    },
    {
     "id": "609083",
@@ -14150,13 +14150,22 @@
     "ulke": "TÜRKİYE"
    },
    {
-    "id": "782949",
-    "ad": "Cameron Payne",
-    "takim": "ANADOLU EFES",
+    "id": "410568",
+    "ad": "Tony Taylor",
+    "takim": "TÜRK TELEKOM",
     "pm": -2,
-    "fark": 0,
+    "fark": -2,
     "mac": 1,
     "ulke": "ABD"
+   },
+   {
+    "id": "735850",
+    "ad": "Kai Jones",
+    "takim": "ANADOLU EFES",
+    "pm": -2,
+    "fark": 2,
+    "mac": 1,
+    "ulke": "BAHAMALAR"
    },
    {
     "id": "500121",
@@ -14204,6 +14213,24 @@
     "ulke": "ABD"
    },
    {
+    "id": "386159",
+    "ad": "Shaquille Mckissic",
+    "takim": "TÜRK TELEKOM",
+    "pm": -3,
+    "fark": -2,
+    "mac": 1,
+    "ulke": "ABD"
+   },
+   {
+    "id": "418533",
+    "ad": "Uros Trifunovic",
+    "takim": "TÜRK TELEKOM",
+    "pm": -3,
+    "fark": -2,
+    "mac": 1,
+    "ulke": "SIRBİSTAN"
+   },
+   {
     "id": "411169",
     "ad": "Will Cummings",
     "takim": "BURSASPOR BASKETBOL",
@@ -14211,24 +14238,6 @@
     "fark": -2,
     "mac": 1,
     "ulke": "ABD"
-   },
-   {
-    "id": "508583",
-    "ad": "Darius Karutasu",
-    "takim": "ANADOLU EFES",
-    "pm": -3,
-    "fark": 0,
-    "mac": 1,
-    "ulke": "TÜRKİYE"
-   },
-   {
-    "id": "418533",
-    "ad": "Uros Trifunovic",
-    "takim": "TÜRK TELEKOM",
-    "pm": -3,
-    "fark": 0,
-    "mac": 1,
-    "ulke": "SIRBİSTAN"
    },
    {
     "id": "254789",
@@ -14274,15 +14283,6 @@
     "fark": -2,
     "mac": 1,
     "ulke": "TÜRKİYE"
-   },
-   {
-    "id": "735850",
-    "ad": "Kai Jones",
-    "takim": "ANADOLU EFES",
-    "pm": -4,
-    "fark": 0,
-    "mac": 1,
-    "ulke": "BAHAMALAR"
    },
    {
     "id": "318204",
@@ -14339,29 +14339,11 @@
     "ulke": "TÜRKİYE"
    },
    {
-    "id": "778727",
-    "ad": "Ismael Bako",
-    "takim": "TÜRK TELEKOM",
-    "pm": -6,
-    "fark": 0,
-    "mac": 1,
-    "ulke": "BELÇİKA"
-   },
-   {
     "id": "197570",
     "ad": "Leon Apaydın",
     "takim": "TOFAŞ",
     "pm": -7,
     "fark": -9,
-    "mac": 1,
-    "ulke": "TÜRKİYE"
-   },
-   {
-    "id": "277894",
-    "ad": "Göktuğ Baş",
-    "takim": "TÜRK TELEKOM",
-    "pm": -7,
-    "fark": 0,
     "mac": 1,
     "ulke": "TÜRKİYE"
    },
@@ -14402,6 +14384,15 @@
     "ulke": "ABD"
    },
    {
+    "id": "778727",
+    "ad": "Ismael Bako",
+    "takim": "TÜRK TELEKOM",
+    "pm": -8,
+    "fark": -2,
+    "mac": 1,
+    "ulke": "BELÇİKA"
+   },
+   {
     "id": "736069",
     "ad": "Tre'shawn Thurman",
     "takim": "TOFAŞ",
@@ -14409,6 +14400,15 @@
     "fark": -9,
     "mac": 1,
     "ulke": "ABD"
+   },
+   {
+    "id": "277894",
+    "ad": "Göktuğ Baş",
+    "takim": "TÜRK TELEKOM",
+    "pm": -9,
+    "fark": -2,
+    "mac": 1,
+    "ulke": "TÜRKİYE"
    },
    {
     "id": "510723",
@@ -14570,8 +14570,8 @@
    "id": "386159",
    "ad": "Shaquille Mckissic",
    "takim": "TÜRK TELEKOM",
-   "pm": 94,
-   "fark": 90,
+   "pm": 92,
+   "fark": 88,
    "mac": 8,
    "ulke": "ABD"
   },
@@ -14607,7 +14607,7 @@
    "ad": "Kris Bankston",
    "takim": "TÜRK TELEKOM",
    "pm": 82,
-   "fark": 86,
+   "fark": 84,
    "mac": 10,
    "ulke": "ABD"
   },
@@ -14652,7 +14652,7 @@
    "ad": "Doğuş Özdemiroğlu",
    "takim": "TÜRK TELEKOM",
    "pm": 67,
-   "fark": 86,
+   "fark": 84,
    "mac": 10,
    "ulke": "TÜRKİYE"
   },
@@ -14711,6 +14711,15 @@
    "ulke": "ABD"
   },
   {
+   "id": "333434",
+   "ad": "Dario Saric",
+   "takim": "ANADOLU EFES",
+   "pm": 52,
+   "fark": 53,
+   "mac": 10,
+   "ulke": "HIRVATİSTAN"
+  },
+  {
    "id": "384595",
    "ad": "Mateusz Ponitka",
    "takim": "BAHÇEŞEHİR KOLEJİ",
@@ -14718,15 +14727,6 @@
    "fark": 120,
    "mac": 10,
    "ulke": "POLONYA"
-  },
-  {
-   "id": "333434",
-   "ad": "Dario Saric",
-   "takim": "ANADOLU EFES",
-   "pm": 50,
-   "fark": 51,
-   "mac": 10,
-   "ulke": "HIRVATİSTAN"
   },
   {
    "id": "776935",
@@ -14751,7 +14751,7 @@
    "ad": "Anthony Lamb",
    "takim": "TÜRK TELEKOM",
    "pm": 47,
-   "fark": 61,
+   "fark": 59,
    "mac": 7,
    "ulke": "ABD"
   },
@@ -14783,6 +14783,15 @@
    "ulke": "ABD"
   },
   {
+   "id": "735850",
+   "ad": "Kai Jones",
+   "takim": "ANADOLU EFES",
+   "pm": 42,
+   "fark": 45,
+   "mac": 8,
+   "ulke": "BAHAMALAR"
+  },
+  {
    "id": "128768",
    "ad": "Berkan Durmaz",
    "takim": "GALATASARAY MCT TECHNIC",
@@ -14792,20 +14801,11 @@
    "ulke": "TÜRKİYE"
   },
   {
-   "id": "735850",
-   "ad": "Kai Jones",
-   "takim": "ANADOLU EFES",
-   "pm": 40,
-   "fark": 43,
-   "mac": 8,
-   "ulke": "BAHAMALAR"
-  },
-  {
    "id": "782949",
    "ad": "Cameron Payne",
    "takim": "ANADOLU EFES",
-   "pm": 39,
-   "fark": 25,
+   "pm": 41,
+   "fark": 27,
    "mac": 6,
    "ulke": "ABD"
   },
@@ -14823,7 +14823,7 @@
    "ad": "Uros Trifunovic",
    "takim": "TÜRK TELEKOM",
    "pm": 37,
-   "fark": 86,
+   "fark": 84,
    "mac": 10,
    "ulke": "SIRBİSTAN"
   },
@@ -14846,6 +14846,15 @@
    "ulke": "ABD"
   },
   {
+   "id": "736126",
+   "ad": "Jordan Loyd",
+   "takim": "ANADOLU EFES",
+   "pm": 32,
+   "fark": 40,
+   "mac": 8,
+   "ulke": "ABD"
+  },
+  {
    "id": "777676",
    "ad": "Marcus Bingham Jr.",
    "takim": "FENERBAHÇE TARFİN",
@@ -14864,15 +14873,6 @@
    "ulke": "KANADA"
   },
   {
-   "id": "736126",
-   "ad": "Jordan Loyd",
-   "takim": "ANADOLU EFES",
-   "pm": 30,
-   "fark": 38,
-   "mac": 8,
-   "ulke": "ABD"
-  },
-  {
    "id": "250129",
    "ad": "Şehmus Hazer",
    "takim": "GALATASARAY MCT TECHNIC",
@@ -14888,15 +14888,6 @@
    "pm": 29,
    "fark": -14,
    "mac": 6,
-   "ulke": "ABD"
-  },
-  {
-   "id": "778728",
-   "ad": "Jerrick Harding",
-   "takim": "TÜRK TELEKOM",
-   "pm": 29,
-   "fark": 65,
-   "mac": 9,
    "ulke": "ABD"
   },
   {
@@ -14918,6 +14909,15 @@
    "ulke": "ABD"
   },
   {
+   "id": "778728",
+   "ad": "Jerrick Harding",
+   "takim": "TÜRK TELEKOM",
+   "pm": 27,
+   "fark": 63,
+   "mac": 9,
+   "ulke": "ABD"
+  },
+  {
    "id": "609083",
    "ad": "Steven Enoch",
    "takim": "KARŞIYAKA",
@@ -14925,15 +14925,6 @@
    "fark": -11,
    "mac": 10,
    "ulke": "ABD"
-  },
-  {
-   "id": "277894",
-   "ad": "Göktuğ Baş",
-   "takim": "TÜRK TELEKOM",
-   "pm": 23,
-   "fark": 68,
-   "mac": 9,
-   "ulke": "TÜRKİYE"
   },
   {
    "id": "778403",
@@ -14949,8 +14940,17 @@
    "ad": "Erkan Yılmaz",
    "takim": "ANADOLU EFES",
    "pm": 21,
-   "fark": 51,
+   "fark": 53,
    "mac": 10,
+   "ulke": "TÜRKİYE"
+  },
+  {
+   "id": "277894",
+   "ad": "Göktuğ Baş",
+   "takim": "TÜRK TELEKOM",
+   "pm": 21,
+   "fark": 66,
+   "mac": 9,
    "ulke": "TÜRKİYE"
   },
   {
@@ -14979,15 +14979,6 @@
    "fark": 100,
    "mac": 8,
    "ulke": "TÜRKİYE"
-  },
-  {
-   "id": "410568",
-   "ad": "Tony Taylor",
-   "takim": "TÜRK TELEKOM",
-   "pm": 19,
-   "fark": 55,
-   "mac": 7,
-   "ulke": "ABD"
   },
   {
    "id": "192987",
@@ -15041,6 +15032,15 @@
    "pm": 17,
    "fark": -12,
    "mac": 6,
+   "ulke": "ABD"
+  },
+  {
+   "id": "410568",
+   "ad": "Tony Taylor",
+   "takim": "TÜRK TELEKOM",
+   "pm": 17,
+   "fark": 53,
+   "mac": 7,
    "ulke": "ABD"
   },
   {
@@ -15125,15 +15125,6 @@
    "ulke": "ABD"
   },
   {
-   "id": "778727",
-   "ad": "Ismael Bako",
-   "takim": "TÜRK TELEKOM",
-   "pm": 12,
-   "fark": 86,
-   "mac": 10,
-   "ulke": "BELÇİKA"
-  },
-  {
    "id": "283725",
    "ad": "Furkan Haltalı",
    "takim": "BAHÇEŞEHİR KOLEJİ",
@@ -15179,6 +15170,15 @@
    "ulke": "TÜRKİYE"
   },
   {
+   "id": "778727",
+   "ad": "Ismael Bako",
+   "takim": "TÜRK TELEKOM",
+   "pm": 10,
+   "fark": 84,
+   "mac": 10,
+   "ulke": "BELÇİKA"
+  },
+  {
    "id": "310250",
    "ad": "Yiğit Onan",
    "takim": "ALİAĞA PETKİM SPOR",
@@ -15201,7 +15201,7 @@
    "ad": "Collin Malcolm",
    "takim": "ANADOLU EFES",
    "pm": 9,
-   "fark": 30,
+   "fark": 32,
    "mac": 8,
    "ulke": "ABD"
   },
@@ -15219,7 +15219,7 @@
    "ad": "Georgios Papagiannis",
    "takim": "ANADOLU EFES",
    "pm": 8,
-   "fark": 7,
+   "fark": 9,
    "mac": 2,
    "ulke": "YUNANİSTAN"
   },
@@ -15786,7 +15786,7 @@
    "ad": "Pj Dozier",
    "takim": "ANADOLU EFES",
    "pm": -6,
-   "fark": -2,
+   "fark": 0,
    "mac": 2,
    "ulke": "ABD"
   },
@@ -15867,7 +15867,7 @@
    "ad": "Burak Can Yıldızlı",
    "takim": "ANADOLU EFES",
    "pm": -9,
-   "fark": 40,
+   "fark": 42,
    "mac": 4,
    "ulke": "TÜRKİYE"
   },
@@ -16124,6 +16124,15 @@
    "ulke": "TÜRKİYE"
   },
   {
+   "id": "508583",
+   "ad": "Darius Karutasu",
+   "takim": "ANADOLU EFES",
+   "pm": -19,
+   "fark": 36,
+   "mac": 5,
+   "ulke": "TÜRKİYE"
+  },
+  {
    "id": "510739",
    "ad": "Rasheed Sulaimon",
    "takim": "GLİNT ÇAYIROVA BELEDİYESİ",
@@ -16158,15 +16167,6 @@
    "fark": -1,
    "mac": 3,
    "ulke": "ABD"
-  },
-  {
-   "id": "508583",
-   "ad": "Darius Karutasu",
-   "takim": "ANADOLU EFES",
-   "pm": -21,
-   "fark": 34,
-   "mac": 5,
-   "ulke": "TÜRKİYE"
   },
   {
    "id": "434482",
