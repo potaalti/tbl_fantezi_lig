@@ -44,7 +44,7 @@
     "ad": "Dwight Powell",
     "no": "16",
     "ilk5": true,
-    "sure": "15:15",
+    "sure": "15:37",
     "sayi": 1,
     "iki": [
      0,
@@ -107,7 +107,7 @@
     "ad": "Will Clyburn",
     "no": "21",
     "ilk5": true,
-    "sure": "17:47",
+    "sure": "18:09",
     "sayi": 13,
     "iki": [
      2,
@@ -201,7 +201,7 @@
     "ad": "Wade Baldwin Iv",
     "no": "2",
     "ilk5": false,
-    "sure": "15:21",
+    "sure": "15:43",
     "sayi": 11,
     "iki": [
      4,
@@ -264,7 +264,7 @@
     "ad": "Melih Mahmutoğlu",
     "no": "10",
     "ilk5": false,
-    "sure": "10:08",
+    "sure": "10:30",
     "sayi": 8,
     "iki": [
      1,
@@ -296,7 +296,7 @@
     "ad": "Yiğit Yancı",
     "no": "14",
     "ilk5": false,
-    "sure": "1:23",
+    "sure": "1:45",
     "sayi": 0,
     "iki": [
      0,
@@ -407,7 +407,7 @@
    "benc": 34,
    "fark": 24,
    "seri": 10,
-   "lider": 1497,
+   "lider": 1519,
    "degisim": 5,
    "esitlik": 2
   },
@@ -422,7 +422,7 @@
     "ad": "Marcus Keene",
     "no": "1",
     "ilk5": true,
-    "sure": "24:55",
+    "sure": "25:17",
     "sayi": 20,
     "iki": [
      3,
@@ -485,7 +485,7 @@
     "ad": "Tolga Geçim",
     "no": "8",
     "ilk5": true,
-    "sure": "17:52",
+    "sure": "18:14",
     "sayi": 0,
     "iki": [
      0,
@@ -541,8 +541,7 @@
     "faul": 1,
     "af": 1,
     "pm": "-6",
-    "vp": 12,
-    "sahada": true
+    "vp": 12
    },
    {
     "id": "590409",
@@ -611,7 +610,7 @@
     "ad": "Akwasi Yeboah",
     "no": "15",
     "ilk5": false,
-    "sure": "4:17",
+    "sure": "4:39",
     "sayi": 0,
     "iki": [
      0,
@@ -736,7 +735,7 @@
     "ad": "Tyler Calvin Cook",
     "no": "25",
     "ilk5": false,
-    "sure": "12:18",
+    "sure": "12:40",
     "sayi": 9,
     "iki": [
      4,
@@ -760,14 +759,15 @@
     "faul": 4,
     "af": 1,
     "pm": "-16",
-    "vp": 9
+    "vp": 9,
+    "sahada": true
    },
    {
     "id": "192987",
     "ad": "Rıdvan Öncel",
     "no": "99",
     "ilk5": false,
-    "sure": "10:40",
+    "sure": "11:02",
     "sayi": 0,
     "iki": [
      0,
@@ -828,7 +828,7 @@
  "yayin": "beINSports",
  "canliDurum": {
   "periyot": 4,
-  "saat": "08:37",
+  "saat": "08:22",
   "uzatma": false,
   "hucum": "dep"
  },
@@ -3085,6 +3085,33 @@
       "vp": 0
      },
      "15": {
+      "sn": 0,
+      "sayi": 0,
+      "iki": [
+       0,
+       0
+      ],
+      "uc": [
+       0,
+       0
+      ],
+      "sa": [
+       0,
+       0
+      ],
+      "hr": 0,
+      "sr": 0,
+      "rib": 0,
+      "ast": 0,
+      "tc": 0,
+      "blk": 0,
+      "tk": 0,
+      "faul": 0,
+      "af": 0,
+      "pm": 0,
+      "vp": 0
+     },
+     "25": {
       "sn": 0,
       "sayi": 0,
       "iki": [
