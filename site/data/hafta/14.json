@@ -67,9 +67,9 @@
    "yayin": "Youtube / TBF TV",
    "canliDurum": {
     "periyot": 4,
-    "saat": "00:10",
+    "saat": "00:00",
     "uzatma": false,
-    "hucum": "ev"
+    "hucum": null
    }
   },
   {
@@ -80,7 +80,7 @@
    "durum": "canli",
    "ev": "BALIKESİR BÜYÜKŞEHİR BELEDİYE SPOR",
    "dep": "MKE ANKARAGÜCÜ",
-   "evSkor": "68",
+   "evSkor": "69",
    "depSkor": "65",
    "salon": "Şehit Turgut Solak Spor Salonu",
    "yayin": "Youtube / TBF TV",
@@ -88,7 +88,7 @@
     "periyot": 4,
     "saat": "03:06",
     "uzatma": false,
-    "hucum": "ev"
+    "hucum": "dep"
    }
   },
   {
@@ -99,7 +99,7 @@
    "durum": "canli",
    "ev": "DARÜŞŞAFAKA",
    "dep": "GAZİANTEP BASKETBOL",
-   "evSkor": "60",
+   "evSkor": "62",
    "depSkor": "58",
    "salon": "Darüşşafaka Ayhan Şahenk Spor Salonu",
    "yayin": "HT SPOR",
@@ -999,7 +999,7 @@
    "ad": "Fredrick Earl Cleveland",
    "takim": "FİNALSPOR",
    "vp": 7,
-   "saniye": 1386,
+   "saniye": 1396,
    "maclar": [
     346021
    ]
@@ -1035,7 +1035,7 @@
    "ad": "Ege Erzine",
    "takim": "FİNALSPOR",
    "vp": 1,
-   "saniye": 333,
+   "saniye": 343,
    "maclar": [
     346021
    ]
@@ -1044,7 +1044,7 @@
    "ad": "Başar Şener",
    "takim": "FİNALSPOR",
    "vp": 0,
-   "saniye": 32,
+   "saniye": 42,
    "maclar": [
     346021
    ]
@@ -1071,7 +1071,7 @@
    "ad": "Gökay Hacıoğlu",
    "takim": "FİNALSPOR",
    "vp": 19,
-   "saniye": 1531,
+   "saniye": 1541,
    "maclar": [
     346021
    ]
@@ -1089,7 +1089,7 @@
    "ad": "Ali Taşkın",
    "takim": "FİNALSPOR",
    "vp": 0,
-   "saniye": 32,
+   "saniye": 42,
    "maclar": [
     346021
    ]
@@ -1134,7 +1134,7 @@
    "ad": "Tobin Carberry",
    "takim": "OGM ORMANSPOR",
    "vp": 2,
-   "saniye": 1866,
+   "saniye": 1876,
    "maclar": [
     346021
    ]
@@ -1143,7 +1143,7 @@
    "ad": "Yağız Baykurt",
    "takim": "OGM ORMANSPOR",
    "vp": 1,
-   "saniye": 515,
+   "saniye": 525,
    "maclar": [
     346021
    ]
@@ -1161,7 +1161,7 @@
    "ad": "Tuna Han Dikmen",
    "takim": "OGM ORMANSPOR",
    "vp": 15,
-   "saniye": 731,
+   "saniye": 741,
    "maclar": [
     346021
    ]
@@ -1179,7 +1179,7 @@
    "ad": "Mustafa Baki Görür",
    "takim": "OGM ORMANSPOR",
    "vp": 3,
-   "saniye": 1462,
+   "saniye": 1472,
    "maclar": [
     346021
    ]
@@ -1197,7 +1197,7 @@
    "ad": "Doğukan Orgun",
    "takim": "OGM ORMANSPOR",
    "vp": 0,
-   "saniye": 85,
+   "saniye": 95,
    "maclar": [
     346021
    ]
@@ -1241,7 +1241,7 @@
   "777505": {
    "ad": "Jaquan Elijah Scott",
    "takim": "BALIKESİR BÜYÜKŞEHİR BELEDİYE SPOR",
-   "vp": 30,
+   "vp": 31,
    "saniye": 2031,
    "maclar": [
     346022
@@ -1448,7 +1448,7 @@
   "205923": {
    "ad": "Mert Ali Sert",
    "takim": "DARÜŞŞAFAKA",
-   "vp": 1,
+   "vp": 3,
    "saniye": 1256,
    "maclar": [
     346017
@@ -1844,7 +1844,7 @@
   "386652": {
    "ad": "Kutay Odabaşı",
    "takim": "MERSİN SPOR",
-   "vp": -1,
+   "vp": -2,
    "saniye": 973,
    "maclar": [
     346019
