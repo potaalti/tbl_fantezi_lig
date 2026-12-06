@@ -66,8 +66,8 @@
    "salon": "Tofaş Spor Salonu",
    "yayin": "Youtube / TBF TV",
    "canliDurum": {
-    "periyot": 2,
-    "saat": "00:00",
+    "periyot": 3,
+    "saat": "10:00",
     "uzatma": false,
     "hucum": null
    }
@@ -100,12 +100,12 @@
    "ev": "DARÜŞŞAFAKA",
    "dep": "GAZİANTEP BASKETBOL",
    "evSkor": "28",
-   "depSkor": "31",
+   "depSkor": "33",
    "salon": "Darüşşafaka Ayhan Şahenk Spor Salonu",
    "yayin": "HT SPOR",
    "canliDurum": {
     "periyot": 2,
-    "saat": "05:12",
+    "saat": "04:46",
     "uzatma": false,
     "hucum": "dep"
    }
@@ -119,14 +119,14 @@
    "ev": "YALOVA HAREM SPOR",
    "dep": "MERSİN SPOR",
    "evSkor": "44",
-   "depSkor": "23",
+   "depSkor": "25",
    "salon": "90. Yıl Spor Salonu",
    "yayin": "Youtube / TBF TV",
    "canliDurum": {
     "periyot": 2,
-    "saat": "02:45",
+    "saat": "02:15",
     "uzatma": false,
-    "hucum": "dep"
+    "hucum": "ev"
    }
   }
  ],
@@ -1421,8 +1421,8 @@
   "606144": {
    "ad": "Josh Sharkey",
    "takim": "DARÜŞŞAFAKA",
-   "vp": 6,
-   "saniye": 775,
+   "vp": 5,
+   "saniye": 801,
    "maclar": [
     346017
    ]
@@ -1431,7 +1431,7 @@
    "ad": "Trev Crews",
    "takim": "DARÜŞŞAFAKA",
    "vp": 11,
-   "saniye": 689,
+   "saniye": 715,
    "maclar": [
     346017
    ]
@@ -1440,7 +1440,7 @@
    "ad": "İsmail Karabilen",
    "takim": "DARÜŞŞAFAKA",
    "vp": 8,
-   "saniye": 635,
+   "saniye": 661,
    "maclar": [
     346017
    ]
@@ -1449,7 +1449,7 @@
    "ad": "Mert Ali Sert",
    "takim": "DARÜŞŞAFAKA",
    "vp": -1,
-   "saniye": 539,
+   "saniye": 565,
    "maclar": [
     346017
    ]
@@ -1512,7 +1512,7 @@
    "ad": "Eren İlyem",
    "takim": "DARÜŞŞAFAKA",
    "vp": 5,
-   "saniye": 401,
+   "saniye": 427,
    "maclar": [
     346017
    ]
@@ -1539,7 +1539,7 @@
    "ad": "Samet Geyik",
    "takim": "GAZİANTEP BASKETBOL",
    "vp": 4,
-   "saniye": 516,
+   "saniye": 542,
    "maclar": [
     346017
    ]
@@ -1547,8 +1547,8 @@
   "25674": {
    "ad": "Erdem İlter",
    "takim": "GAZİANTEP BASKETBOL",
-   "vp": 7,
-   "saniye": 494,
+   "vp": 9,
+   "saniye": 520,
    "maclar": [
     346017
    ]
@@ -1556,8 +1556,8 @@
   "123649": {
    "ad": "Alp Karahan",
    "takim": "GAZİANTEP BASKETBOL",
-   "vp": 5,
-   "saniye": 535,
+   "vp": 6,
+   "saniye": 561,
    "maclar": [
     346017
    ]
@@ -1566,7 +1566,7 @@
    "ad": "Mert Celep",
    "takim": "GAZİANTEP BASKETBOL",
    "vp": 9,
-   "saniye": 628,
+   "saniye": 654,
    "maclar": [
     346017
    ]
@@ -1583,8 +1583,8 @@
   "153295": {
    "ad": "Ömer Utku Al",
    "takim": "GAZİANTEP BASKETBOL",
-   "vp": -1,
-   "saniye": 466,
+   "vp": 0,
+   "saniye": 492,
    "maclar": [
     346017
    ]
@@ -1638,7 +1638,7 @@
    "ad": "Samuel Lee Sessoms",
    "takim": "YALOVA HAREM SPOR",
    "vp": 7,
-   "saniye": 395,
+   "saniye": 425,
    "maclar": [
     346019
    ]
@@ -1647,7 +1647,7 @@
    "ad": "Abdoulaye Gueye",
    "takim": "YALOVA HAREM SPOR",
    "vp": 10,
-   "saniye": 484,
+   "saniye": 514,
    "maclar": [
     346019
    ]
@@ -1656,7 +1656,7 @@
    "ad": "Yavuz Kara",
    "takim": "YALOVA HAREM SPOR",
    "vp": 2,
-   "saniye": 395,
+   "saniye": 425,
    "maclar": [
     346019
    ]
@@ -1674,7 +1674,7 @@
    "ad": "Alihan Deniz Genç",
    "takim": "YALOVA HAREM SPOR",
    "vp": 11,
-   "saniye": 532,
+   "saniye": 562,
    "maclar": [
     346019
    ]
@@ -1710,7 +1710,7 @@
    "ad": "Atakan Şahinkaya",
    "takim": "YALOVA HAREM SPOR",
    "vp": 6,
-   "saniye": 159,
+   "saniye": 189,
    "maclar": [
     346019
    ]
@@ -1746,7 +1746,7 @@
    "ad": "Turan Altunbaş",
    "takim": "MERSİN SPOR",
    "vp": 4,
-   "saniye": 793,
+   "saniye": 823,
    "maclar": [
     346019
    ]
@@ -1782,7 +1782,7 @@
    "ad": "Nihat Atalan",
    "takim": "MERSİN SPOR",
    "vp": 0,
-   "saniye": 639,
+   "saniye": 669,
    "maclar": [
     346019
    ]
@@ -1791,7 +1791,7 @@
    "ad": "Yiğithan Ergenç",
    "takim": "MERSİN SPOR",
    "vp": 0,
-   "saniye": 9,
+   "saniye": 39,
    "maclar": [
     346019
    ]
@@ -1808,8 +1808,8 @@
   "395705": {
    "ad": "Berkay Gönül",
    "takim": "MERSİN SPOR",
-   "vp": -1,
-   "saniye": 379,
+   "vp": 1,
+   "saniye": 409,
    "maclar": [
     346019
    ]
@@ -1827,7 +1827,7 @@
    "ad": "Gökhan Yazıcıoğlu",
    "takim": "MERSİN SPOR",
    "vp": 4,
-   "saniye": 628,
+   "saniye": 658,
    "maclar": [
     346019
    ]
