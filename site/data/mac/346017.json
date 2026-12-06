@@ -437,13 +437,13 @@
     "sr": 1,
     "rib": 2,
     "ast": 1,
-    "tc": 1,
+    "tc": 0,
     "blk": 0,
     "tk": 0,
     "faul": 2,
     "af": 1,
     "pm": "8",
-    "vp": 1
+    "vp": 0
    },
    {
     "id": "51504",
@@ -530,13 +530,13 @@
     "sr": 0,
     "rib": 0,
     "ast": 2,
-    "tc": 1,
+    "tc": 2,
     "blk": 0,
     "tk": 1,
     "faul": 0,
     "af": 1,
     "pm": "4",
-    "vp": 4
+    "vp": 5
    },
    {
     "id": "108865",
@@ -821,8 +821,8 @@
  "salon": "Darüşşafaka Ayhan Şahenk Spor Salonu",
  "yayin": "HT SPOR",
  "canliDurum": {
-  "periyot": 1,
-  "saat": "00:00",
+  "periyot": 2,
+  "saat": "10:00",
   "uzatma": false,
   "hucum": null
  },
@@ -1233,13 +1233,13 @@
       "sr": 0,
       "rib": 0,
       "ast": 2,
-      "tc": 1,
+      "tc": 2,
       "blk": 0,
       "tk": 1,
       "faul": 0,
       "af": 1,
       "pm": 4,
-      "vp": 4
+      "vp": 5
      },
      "0": {
       "sn": 349,
@@ -1260,13 +1260,13 @@
       "sr": 1,
       "rib": 2,
       "ast": 1,
-      "tc": 1,
+      "tc": 0,
       "blk": 0,
       "tk": 0,
       "faul": 2,
       "af": 1,
       "pm": 8,
-      "vp": 1
+      "vp": 0
      },
      "4": {
       "sn": 464,
