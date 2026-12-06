@@ -72,13 +72,19 @@
    "lig": "bsl",
    "hafta": 10,
    "tarih": "2026-12-06T15:30:00",
-   "durum": "oynanmadi",
+   "durum": "canli",
    "ev": "ANADOLU EFES",
    "dep": "TÜRK TELEKOM",
-   "evSkor": null,
-   "depSkor": null,
+   "evSkor": "0",
+   "depSkor": "0",
    "salon": "Sinan Erdem Spor Salonu",
-   "yayin": "beINSports"
+   "yayin": "beINSports",
+   "canliDurum": {
+    "periyot": 1,
+    "saat": "09:58",
+    "uzatma": false,
+    "hucum": "ev"
+   }
   },
   {
    "id": 346350,
