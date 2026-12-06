@@ -44,7 +44,7 @@
     "ad": "Jordan Loyd",
     "no": "3",
     "ilk5": true,
-    "sure": "23:53",
+    "sure": "23:55",
     "sayi": 9,
     "iki": [
      3,
@@ -76,7 +76,7 @@
     "ad": "Dario Saric",
     "no": "5",
     "ilk5": true,
-    "sure": "26:21",
+    "sure": "26:23",
     "sayi": 21,
     "iki": [
      2,
@@ -100,14 +100,15 @@
     "faul": 2,
     "af": 5,
     "pm": "12",
-    "vp": 23
+    "vp": 23,
+    "sahada": true
    },
    {
     "id": "782949",
     "ad": "Cameron Payne",
     "no": "22",
     "ilk5": true,
-    "sure": "34:49",
+    "sure": "34:51",
     "sayi": 19,
     "iki": [
      3,
@@ -163,8 +164,7 @@
     "faul": 2,
     "af": 1,
     "pm": "-6",
-    "vp": 12,
-    "sahada": true
+    "vp": 12
    },
    {
     "id": "fiba-erdinc-alex-koyun",
@@ -233,7 +233,7 @@
     "ad": "Pj Dozier",
     "no": "15",
     "ilk5": false,
-    "sure": "23:01",
+    "sure": "23:02",
     "sayi": 5,
     "iki": [
      0,
@@ -327,7 +327,7 @@
     "ad": "Burak Can Yıldızlı",
     "no": "19",
     "ilk5": false,
-    "sure": "6:34",
+    "sure": "6:36",
     "sayi": 0,
     "iki": [
      0,
@@ -407,7 +407,7 @@
    "benc": 28,
    "fark": 18,
    "seri": 8,
-   "lider": 1992,
+   "lider": 1993,
    "degisim": 10,
    "esitlik": 3
   },
@@ -422,7 +422,7 @@
     "ad": "Jerrick Harding",
     "no": "7",
     "ilk5": true,
-    "sure": "31:43",
+    "sure": "31:45",
     "sayi": 20,
     "iki": [
      3,
@@ -516,7 +516,7 @@
     "ad": "Göktuğ Baş",
     "no": "57",
     "ilk5": true,
-    "sure": "12:38",
+    "sure": "12:39",
     "sayi": 1,
     "iki": [
      0,
@@ -572,15 +572,14 @@
     "faul": 1,
     "af": 4,
     "pm": "-7",
-    "vp": 11,
-    "sahada": true
+    "vp": 11
    },
    {
     "id": "202579",
     "ad": "Ata Kahraman",
     "no": "6",
     "ilk5": false,
-    "sure": "3:44",
+    "sure": "3:46",
     "sayi": 10,
     "iki": [
      1,
@@ -736,7 +735,7 @@
     "ad": "Kris Bankston",
     "no": "30",
     "ilk5": false,
-    "sure": "17:57",
+    "sure": "17:58",
     "sayi": 10,
     "iki": [
      4,
@@ -768,7 +767,7 @@
     "ad": "Mete Tekçevik",
     "no": "55",
     "ilk5": false,
-    "sure": "0:00",
+    "sure": "0:01",
     "sayi": 0,
     "iki": [
      0,
@@ -792,7 +791,8 @@
     "faul": 0,
     "af": 0,
     "pm": "0",
-    "vp": 0
+    "vp": 0,
+    "sahada": true
    }
   ],
   "ceyrekler": [
@@ -828,7 +828,7 @@
  "yayin": "beINSports",
  "canliDurum": {
   "periyot": 4,
-  "saat": "00:08",
+  "saat": "00:07",
   "uzatma": false,
   "hucum": "ev"
  },
@@ -3204,6 +3204,33 @@
       "faul": 0,
       "af": 0,
       "pm": 5,
+      "vp": 0
+     },
+     "55": {
+      "sn": 0,
+      "sayi": 0,
+      "iki": [
+       0,
+       0
+      ],
+      "uc": [
+       0,
+       0
+      ],
+      "sa": [
+       0,
+       0
+      ],
+      "hr": 0,
+      "sr": 0,
+      "rib": 0,
+      "ast": 0,
+      "tc": 0,
+      "blk": 0,
+      "tk": 0,
+      "faul": 0,
+      "af": 0,
+      "pm": 0,
       "vp": 0
      }
     },
