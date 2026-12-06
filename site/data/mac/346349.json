@@ -13,7 +13,7 @@
     "ad": "Talen Horton-Tucker",
     "no": "8",
     "ilk5": true,
-    "sure": "9:25",
+    "sure": "9:39",
     "sayi": 3,
     "iki": [
      1,
@@ -45,7 +45,7 @@
     "ad": "Dwight Powell",
     "no": "16",
     "ilk5": true,
-    "sure": "8:39",
+    "sure": "8:53",
     "sayi": 0,
     "iki": [
      0,
@@ -69,14 +69,15 @@
     "faul": 0,
     "af": 1,
     "pm": "4",
-    "vp": 3
+    "vp": 3,
+    "sahada": true
    },
    {
     "id": "144725",
     "ad": "Onuralp Bitim",
     "no": "17",
     "ilk5": true,
-    "sure": "9:55",
+    "sure": "10:09",
     "sayi": 4,
     "iki": [
      0,
@@ -108,7 +109,7 @@
     "ad": "Will Clyburn",
     "no": "21",
     "ilk5": true,
-    "sure": "9:47",
+    "sure": "10:01",
     "sayi": 5,
     "iki": [
      1,
@@ -140,7 +141,7 @@
     "ad": "Shavon Shields",
     "no": "31",
     "ilk5": true,
-    "sure": "13:03",
+    "sure": "13:17",
     "sayi": 11,
     "iki": [
      3,
@@ -164,7 +165,8 @@
     "faul": 0,
     "af": 2,
     "pm": "2",
-    "vp": 10
+    "vp": 10,
+    "sahada": true
    },
    {
     "id": "777676",
@@ -257,8 +259,7 @@
     "faul": 1,
     "af": 0,
     "pm": "10",
-    "vp": 7,
-    "sahada": true
+    "vp": 7
    },
    {
     "id": "27541",
@@ -351,8 +352,7 @@
     "faul": 0,
     "af": 1,
     "pm": "15",
-    "vp": 1,
-    "sahada": true
+    "vp": 1
    },
    {
     "id": "318204",
@@ -388,7 +388,8 @@
   ],
   "ceyrekler": [
    22,
-   27
+   27,
+   0
   ],
   "takim": {
    "hr": 0,
@@ -405,7 +406,7 @@
    "benc": 26,
    "fark": 17,
    "seri": 10,
-   "lider": 814,
+   "lider": 828,
    "degisim": 5,
    "esitlik": 2
   },
@@ -420,7 +421,7 @@
     "ad": "Marcus Keene",
     "no": "1",
     "ilk5": true,
-    "sure": "15:30",
+    "sure": "15:44",
     "sayi": 11,
     "iki": [
      2,
@@ -444,14 +445,15 @@
     "faul": 1,
     "af": 1,
     "pm": "-5",
-    "vp": 13
+    "vp": 13,
+    "sahada": true
    },
    {
     "id": "735812",
     "ad": "Brandon Boston Jr.",
     "no": "5",
     "ilk5": true,
-    "sure": "12:11",
+    "sure": "12:25",
     "sayi": 2,
     "iki": [
      1,
@@ -475,7 +477,8 @@
     "faul": 2,
     "af": 1,
     "pm": "-3",
-    "vp": 2
+    "vp": 2,
+    "sahada": true
    },
    {
     "id": "133530",
@@ -506,8 +509,7 @@
     "faul": 1,
     "af": 0,
     "pm": "1",
-    "vp": -3,
-    "sahada": true
+    "vp": -3
    },
    {
     "id": "473256",
@@ -545,7 +547,7 @@
     "ad": "Brady Manek",
     "no": "45",
     "ilk5": true,
-    "sure": "11:11",
+    "sure": "11:25",
     "sayi": 2,
     "iki": [
      1,
@@ -569,14 +571,15 @@
     "faul": 2,
     "af": 1,
     "pm": "-2",
-    "vp": 1
+    "vp": 1,
+    "sahada": true
    },
    {
     "id": "105532",
     "ad": "Yiğit Arslan",
     "no": "7",
     "ilk5": false,
-    "sure": "11:18",
+    "sure": "11:32",
     "sayi": 5,
     "iki": [
      1,
@@ -663,8 +666,7 @@
     "faul": 0,
     "af": 0,
     "pm": "-12",
-    "vp": 0,
-    "sahada": true
+    "vp": 0
    },
    {
     "id": "129295",
@@ -733,7 +735,7 @@
     "ad": "Tyler Calvin Cook",
     "no": "25",
     "ilk5": false,
-    "sure": "10:40",
+    "sure": "10:54",
     "sayi": 9,
     "iki": [
      4,
@@ -789,13 +791,13 @@
     "faul": 0,
     "af": 2,
     "pm": "-9",
-    "vp": 0,
-    "sahada": true
+    "vp": 0
    }
   ],
   "ceyrekler": [
    15,
-   20
+   20,
+   0
   ],
   "takim": {
    "hr": 0,
@@ -2140,6 +2142,166 @@
      "faul": 0
     }
    }
+  },
+  {
+   "ad": "3",
+   "ev": {
+    "oyuncular": {
+     "16": {
+      "sn": 0,
+      "sayi": 0,
+      "iki": [
+       0,
+       0
+      ],
+      "uc": [
+       0,
+       0
+      ],
+      "sa": [
+       0,
+       0
+      ],
+      "hr": 0,
+      "sr": 0,
+      "rib": 0,
+      "ast": 0,
+      "tc": 0,
+      "blk": 0,
+      "tk": 0,
+      "faul": 0,
+      "af": 0,
+      "pm": 0,
+      "vp": 0
+     },
+     "31": {
+      "sn": 0,
+      "sayi": 0,
+      "iki": [
+       0,
+       0
+      ],
+      "uc": [
+       0,
+       0
+      ],
+      "sa": [
+       0,
+       0
+      ],
+      "hr": 0,
+      "sr": 0,
+      "rib": 0,
+      "ast": 0,
+      "tc": 0,
+      "blk": 0,
+      "tk": 0,
+      "faul": 0,
+      "af": 0,
+      "pm": 0,
+      "vp": 0
+     }
+    },
+    "takim": {
+     "hr": 0,
+     "sr": 0,
+     "rib": 0,
+     "tk": 0,
+     "faul": 0
+    }
+   },
+   "dep": {
+    "oyuncular": {
+     "1": {
+      "sn": 0,
+      "sayi": 0,
+      "iki": [
+       0,
+       0
+      ],
+      "uc": [
+       0,
+       0
+      ],
+      "sa": [
+       0,
+       0
+      ],
+      "hr": 0,
+      "sr": 0,
+      "rib": 0,
+      "ast": 0,
+      "tc": 0,
+      "blk": 0,
+      "tk": 0,
+      "faul": 0,
+      "af": 0,
+      "pm": 0,
+      "vp": 0
+     },
+     "5": {
+      "sn": 0,
+      "sayi": 0,
+      "iki": [
+       0,
+       0
+      ],
+      "uc": [
+       0,
+       0
+      ],
+      "sa": [
+       0,
+       0
+      ],
+      "hr": 0,
+      "sr": 0,
+      "rib": 0,
+      "ast": 0,
+      "tc": 0,
+      "blk": 0,
+      "tk": 0,
+      "faul": 0,
+      "af": 0,
+      "pm": 0,
+      "vp": 0
+     },
+     "45": {
+      "sn": 0,
+      "sayi": 0,
+      "iki": [
+       0,
+       0
+      ],
+      "uc": [
+       0,
+       0
+      ],
+      "sa": [
+       0,
+       0
+      ],
+      "hr": 0,
+      "sr": 0,
+      "rib": 0,
+      "ast": 0,
+      "tc": 0,
+      "blk": 0,
+      "tk": 0,
+      "faul": 0,
+      "af": 0,
+      "pm": 0,
+      "vp": 0
+     }
+    },
+    "takim": {
+     "hr": 0,
+     "sr": 0,
+     "rib": 0,
+     "tk": 0,
+     "faul": 0
+    }
+   }
   }
  ],
  "donemIleri": {
@@ -2190,6 +2352,32 @@
     "benc": 6,
     "fark": 0,
     "seri": 6,
+    "lider": 0,
+    "degisim": 0,
+    "esitlik": 0
+   }
+  },
+  "3": {
+   "ev": {
+    "tks": 0,
+    "hh": 0,
+    "is": 0,
+    "ba": 0,
+    "benc": 0,
+    "fark": 0,
+    "seri": 0,
+    "lider": 0,
+    "degisim": 0,
+    "esitlik": 0
+   },
+   "dep": {
+    "tks": 0,
+    "hh": 0,
+    "is": 0,
+    "ba": 0,
+    "benc": 0,
+    "fark": 0,
+    "seri": 0,
     "lider": 0,
     "degisim": 0,
     "esitlik": 0
