@@ -139,7 +139,7 @@
     "ad": "Kai Jones",
     "no": "88",
     "ilk5": true,
-    "sure": "9:48",
+    "sure": "9:57",
     "sayi": 3,
     "iki": [
      1,
@@ -163,7 +163,8 @@
     "faul": 1,
     "af": 1,
     "pm": "-3",
-    "vp": 4
+    "vp": 4,
+    "sahada": true
    },
    {
     "id": "fiba-erdinc-alex-koyun",
@@ -295,7 +296,7 @@
     "ad": "Collin Malcolm",
     "no": "17",
     "ilk5": false,
-    "sure": "13:30",
+    "sure": "13:21",
     "sayi": 8,
     "iki": [
      4,
@@ -319,8 +320,7 @@
     "faul": 1,
     "af": 0,
     "pm": "3",
-    "vp": 6,
-    "sahada": true
+    "vp": 6
    },
    {
     "id": "137459",
@@ -826,7 +826,7 @@
   "periyot": 2,
   "saat": "00:00",
   "uzatma": false,
-  "hucum": "ev"
+  "hucum": null
  },
  "fark": {
   "sure": 2400,
@@ -1480,7 +1480,7 @@
    "ev": {
     "oyuncular": {
      "88": {
-      "sn": 141,
+      "sn": 150,
       "sayi": 0,
       "iki": [
        0,
@@ -1561,7 +1561,7 @@
       "vp": 6
      },
      "17": {
-      "sn": 600,
+      "sn": 591,
       "sayi": 8,
       "iki": [
        4,
