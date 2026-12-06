@@ -68,9 +68,9 @@
    "yayin": "Youtube / TBF TV",
    "canliDurum": {
     "periyot": 2,
-    "saat": "09:11",
+    "saat": "08:54",
     "uzatma": false,
-    "hucum": "dep"
+    "hucum": "ev"
    }
   },
   {
@@ -87,7 +87,7 @@
    "yayin": "Youtube / TBF TV",
    "canliDurum": {
     "periyot": 2,
-    "saat": "07:10",
+    "saat": "06:58",
     "uzatma": false,
     "hucum": "ev"
    }
@@ -97,13 +97,19 @@
    "lig": "tbl",
    "hafta": 14,
    "tarih": "2026-12-06T16:30:00",
-   "durum": "oynanmadi",
+   "durum": "canli",
    "ev": "DARÜŞŞAFAKA",
    "dep": "GAZİANTEP BASKETBOL",
-   "evSkor": null,
-   "depSkor": null,
+   "evSkor": "0",
+   "depSkor": "0",
    "salon": "Darüşşafaka Ayhan Şahenk Spor Salonu",
-   "yayin": "HT SPOR"
+   "yayin": "HT SPOR",
+   "canliDurum": {
+    "periyot": 1,
+    "saat": "09:58",
+    "uzatma": false,
+    "hucum": "dep"
+   }
   },
   {
    "id": 346019,
