@@ -131,7 +131,8 @@
     "faul": 0,
     "af": 2,
     "pm": "-9",
-    "vp": 6
+    "vp": 6,
+    "sahada": true
    },
    {
     "id": "501076",
@@ -194,7 +195,8 @@
     "faul": 2,
     "af": 3,
     "pm": "-15",
-    "vp": 5
+    "vp": 5,
+    "sahada": true
    },
    {
     "id": "704476",
@@ -287,8 +289,7 @@
     "faul": 1,
     "af": 0,
     "pm": "0",
-    "vp": 2,
-    "sahada": true
+    "vp": 2
    },
    {
     "id": "85925",
@@ -350,8 +351,7 @@
     "faul": 1,
     "af": 2,
     "pm": "-3",
-    "vp": 3,
-    "sahada": true
+    "vp": 3
    },
    {
     "id": "307500",
@@ -388,7 +388,8 @@
   ],
   "ceyrekler": [
    16,
-   19
+   19,
+   0
   ],
   "takim": {
    "hr": 1,
@@ -444,7 +445,8 @@
     "faul": 2,
     "af": 2,
     "pm": "17",
-    "vp": 12
+    "vp": 12,
+    "sahada": true
    },
    {
     "id": "777634",
@@ -475,7 +477,8 @@
     "faul": 2,
     "af": 1,
     "pm": "19",
-    "vp": 2
+    "vp": 2,
+    "sahada": true
    },
    {
     "id": "363061",
@@ -570,7 +573,8 @@
     "faul": 2,
     "af": 1,
     "pm": "11",
-    "vp": 14
+    "vp": 14,
+    "sahada": true
    },
    {
     "id": "782996",
@@ -632,8 +636,7 @@
     "faul": 0,
     "af": 2,
     "pm": "-5",
-    "vp": 6,
-    "sahada": true
+    "vp": 6
    },
    {
     "id": "445794",
@@ -695,8 +698,7 @@
     "faul": 2,
     "af": 1,
     "pm": "6",
-    "vp": 3,
-    "sahada": true
+    "vp": 3
    },
    {
     "id": "381972",
@@ -789,13 +791,13 @@
     "faul": 0,
     "af": 1,
     "pm": "-7",
-    "vp": 7,
-    "sahada": true
+    "vp": 7
    }
   ],
   "ceyrekler": [
    26,
-   21
+   21,
+   0
   ],
   "takim": {
    "hr": 0,
@@ -823,8 +825,8 @@
  "salon": "Bandırma 17 Eylül Üniversitesi Spor Salonu",
  "yayin": "beINSports",
  "canliDurum": {
-  "periyot": 2,
-  "saat": "00:00",
+  "periyot": 3,
+  "saat": "10:00",
   "uzatma": false,
   "hucum": null
  },
@@ -2168,6 +2170,166 @@
      "faul": 0
     }
    }
+  },
+  {
+   "ad": "3",
+   "ev": {
+    "oyuncular": {
+     "2": {
+      "sn": 0,
+      "sayi": 0,
+      "iki": [
+       0,
+       0
+      ],
+      "uc": [
+       0,
+       0
+      ],
+      "sa": [
+       0,
+       0
+      ],
+      "hr": 0,
+      "sr": 0,
+      "rib": 0,
+      "ast": 0,
+      "tc": 0,
+      "blk": 0,
+      "tk": 0,
+      "faul": 0,
+      "af": 0,
+      "pm": 0,
+      "vp": 0
+     },
+     "35": {
+      "sn": 0,
+      "sayi": 0,
+      "iki": [
+       0,
+       0
+      ],
+      "uc": [
+       0,
+       0
+      ],
+      "sa": [
+       0,
+       0
+      ],
+      "hr": 0,
+      "sr": 0,
+      "rib": 0,
+      "ast": 0,
+      "tc": 0,
+      "blk": 0,
+      "tk": 0,
+      "faul": 0,
+      "af": 0,
+      "pm": 0,
+      "vp": 0
+     }
+    },
+    "takim": {
+     "hr": 0,
+     "sr": 0,
+     "rib": 0,
+     "tk": 0,
+     "faul": 0
+    }
+   },
+   "dep": {
+    "oyuncular": {
+     "1": {
+      "sn": 0,
+      "sayi": 0,
+      "iki": [
+       0,
+       0
+      ],
+      "uc": [
+       0,
+       0
+      ],
+      "sa": [
+       0,
+       0
+      ],
+      "hr": 0,
+      "sr": 0,
+      "rib": 0,
+      "ast": 0,
+      "tc": 0,
+      "blk": 0,
+      "tk": 0,
+      "faul": 0,
+      "af": 0,
+      "pm": 0,
+      "vp": 0
+     },
+     "2": {
+      "sn": 0,
+      "sayi": 0,
+      "iki": [
+       0,
+       0
+      ],
+      "uc": [
+       0,
+       0
+      ],
+      "sa": [
+       0,
+       0
+      ],
+      "hr": 0,
+      "sr": 0,
+      "rib": 0,
+      "ast": 0,
+      "tc": 0,
+      "blk": 0,
+      "tk": 0,
+      "faul": 0,
+      "af": 0,
+      "pm": 0,
+      "vp": 0
+     },
+     "41": {
+      "sn": 0,
+      "sayi": 0,
+      "iki": [
+       0,
+       0
+      ],
+      "uc": [
+       0,
+       0
+      ],
+      "sa": [
+       0,
+       0
+      ],
+      "hr": 0,
+      "sr": 0,
+      "rib": 0,
+      "ast": 0,
+      "tc": 0,
+      "blk": 0,
+      "tk": 0,
+      "faul": 0,
+      "af": 0,
+      "pm": 0,
+      "vp": 0
+     }
+    },
+    "takim": {
+     "hr": 0,
+     "sr": 0,
+     "rib": 0,
+     "tk": 0,
+     "faul": 0
+    }
+   }
   }
  ],
  "donemIleri": {
@@ -2219,6 +2381,32 @@
     "fark": 14,
     "seri": 7,
     "lider": 600,
+    "degisim": 0,
+    "esitlik": 0
+   }
+  },
+  "3": {
+   "ev": {
+    "tks": 0,
+    "hh": 0,
+    "is": 0,
+    "ba": 0,
+    "benc": 0,
+    "fark": 0,
+    "seri": 0,
+    "lider": 0,
+    "degisim": 0,
+    "esitlik": 0
+   },
+   "dep": {
+    "tks": 0,
+    "hh": 0,
+    "is": 0,
+    "ba": 0,
+    "benc": 0,
+    "fark": 0,
+    "seri": 0,
+    "lider": 0,
     "degisim": 0,
     "esitlik": 0
    }
