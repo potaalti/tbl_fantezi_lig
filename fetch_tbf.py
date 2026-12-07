@@ -549,6 +549,22 @@ def kutu_skor(mac, stat, ozet):
             **({"donemIleri": stat["donemIleri"]} if stat.get("donemIleri") else {})}
 
 
+# Pota Altı Kupası (TBL Fantezi, kullanıcı 2026-12-07): oyuncunun haftalık kategori toplamları; atışlar [isabet, deneme],
+# sah: saha içi (2+3). BSL'de bsl/veri_guncelle.py'de aynısı
+KATEGORI_ALANLARI = (("sayi", "points"), ("rib", "totalRebounds"), ("ast", "assists"), ("tc", "steals"), ("blk", "blocks"), ("tk", "turnovers"))
+
+
+def kategori_ekle(k, o):
+    n = lambda a: o.get(a) or 0  # noqa: E731
+    for alan, tbf in KATEGORI_ALANLARI:
+        k[alan] = k.get(alan, 0) + n(tbf)
+    for alan, isabet, deneme in (("uc", ("threePointShots",), ("threePointShotAttempts",)),
+                                 ("sah", ("twoPointShots", "threePointShots"), ("twoPointShotAttempts", "threePointShotAttempts")),
+                                 ("sa", ("freeThrows",), ("freeThrowAttempts",))):
+        eski = k.get(alan, [0, 0])
+        k[alan] = [eski[0] + sum(n(a) for a in isabet), eski[1] + sum(n(a) for a in deneme)]
+
+
 def hafta_mac_listesi(hafta, guncel, lig_id=LIG_ID, onek="hafta"):
     """Haftanın maç listesi; tüm maçları bitmiş geçmiş haftalar önbellekten okunur."""
     cache_yol = CACHE / f"{onek}-{hafta}-maclar.json"
@@ -885,6 +901,7 @@ def main():
                     kayit["vp"] += o["efficiency"] or 0
                     kayit["saniye"] += saniye(o["minutesPlayed"])
                     kayit["maclar"].append(m["matchId"])
+                    kategori_ekle(kayit, o)
                     gecmis.setdefault(pid, []).append(oyuncu_maci(o, mac, taraf))
                     artieksi_ekle(artieksi, hafta, pid, mac, taraf, o)
 
