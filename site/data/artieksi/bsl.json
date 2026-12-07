@@ -13538,20 +13538,11 @@
     "ulke": "ABD"
    },
    {
-    "id": "704476",
-    "ad": "Edon Maxhuni",
-    "takim": "PİZZABULLS BORDO BANDIRMA",
-    "pm": 13,
-    "fark": -1,
-    "mac": 1,
-    "ulke": "FİNLANDİYA"
-   },
-   {
     "id": "777634",
     "ad": "Daquan Jeffries",
     "takim": "BEŞİKTAŞ FUZUL",
     "pm": 13,
-    "fark": 1,
+    "fark": -2,
     "mac": 1,
     "ulke": "ABD"
    },
@@ -13560,9 +13551,18 @@
     "ad": "Devon Dotson",
     "takim": "BEŞİKTAŞ FUZUL",
     "pm": 13,
-    "fark": 1,
+    "fark": -2,
     "mac": 1,
     "ulke": "ABD"
+   },
+   {
+    "id": "704476",
+    "ad": "Edon Maxhuni",
+    "takim": "PİZZABULLS BORDO BANDIRMA",
+    "pm": 13,
+    "fark": 2,
+    "mac": 1,
+    "ulke": "FİNLANDİYA"
    },
    {
     "id": "778184",
@@ -13722,7 +13722,7 @@
     "ad": "Conor Morgan",
     "takim": "BEŞİKTAŞ FUZUL",
     "pm": 8,
-    "fark": 1,
+    "fark": -2,
     "mac": 1,
     "ulke": "KANADA"
    },
@@ -13758,7 +13758,7 @@
     "ad": "Kadir Bayram",
     "takim": "PİZZABULLS BORDO BANDIRMA",
     "pm": 7,
-    "fark": -1,
+    "fark": 2,
     "mac": 1,
     "ulke": "TÜRKİYE"
    },
@@ -13790,20 +13790,11 @@
     "ulke": "TÜRKİYE"
    },
    {
-    "id": "307500",
-    "ad": "Mehmet Oğuzhan Kızıl",
-    "takim": "PİZZABULLS BORDO BANDIRMA",
-    "pm": 6,
-    "fark": -1,
-    "mac": 1,
-    "ulke": "TÜRKİYE"
-   },
-   {
     "id": "501381",
     "ad": "Anthony Brown",
     "takim": "BEŞİKTAŞ FUZUL",
     "pm": 6,
-    "fark": 1,
+    "fark": -2,
     "mac": 1,
     "ulke": "ABD"
    },
@@ -13812,7 +13803,7 @@
     "ad": "Scottie Wilbekin",
     "takim": "BEŞİKTAŞ FUZUL",
     "pm": 6,
-    "fark": 1,
+    "fark": -2,
     "mac": 1,
     "ulke": "TÜRKİYE"
    },
@@ -13824,6 +13815,15 @@
     "fark": 2,
     "mac": 1,
     "ulke": "ABD"
+   },
+   {
+    "id": "307500",
+    "ad": "Mehmet Oğuzhan Kızıl",
+    "takim": "PİZZABULLS BORDO BANDIRMA",
+    "pm": 6,
+    "fark": 2,
+    "mac": 1,
+    "ulke": "TÜRKİYE"
    },
    {
     "id": "778182",
@@ -13983,7 +13983,7 @@
     "ad": "Berk Demir",
     "takim": "PİZZABULLS BORDO BANDIRMA",
     "pm": 3,
-    "fark": -1,
+    "fark": 2,
     "mac": 1,
     "ulke": "TÜRKİYE"
    },
@@ -14060,18 +14060,18 @@
     "ulke": "LİTVANYA"
    },
    {
-    "id": "778310",
-    "ad": "Zach Hankins",
-    "takim": "PİZZABULLS BORDO BANDIRMA",
+    "id": "779011",
+    "ad": "Jhonathan Dunn",
+    "takim": "YUKATEL DENİZLİ BASKET",
     "pm": 2,
-    "fark": -1,
+    "fark": 2,
     "mac": 1,
     "ulke": "ABD"
    },
    {
-    "id": "779011",
-    "ad": "Jhonathan Dunn",
-    "takim": "YUKATEL DENİZLİ BASKET",
+    "id": "778310",
+    "ad": "Zach Hankins",
+    "takim": "PİZZABULLS BORDO BANDIRMA",
     "pm": 2,
     "fark": 2,
     "mac": 1,
@@ -14172,7 +14172,7 @@
     "ad": "Quentin Peterson",
     "takim": "PİZZABULLS BORDO BANDIRMA",
     "pm": 1,
-    "fark": -1,
+    "fark": 2,
     "mac": 1,
     "ulke": "ABD"
    },
@@ -14181,7 +14181,7 @@
     "ad": "Ty Gordon",
     "takim": "PİZZABULLS BORDO BANDIRMA",
     "pm": 1,
-    "fark": -1,
+    "fark": 2,
     "mac": 1,
     "ulke": "ABD"
    },
@@ -14235,23 +14235,23 @@
     "ad": "Boubacar Toure",
     "takim": "PİZZABULLS BORDO BANDIRMA",
     "pm": 0,
-    "fark": -1,
+    "fark": 2,
     "mac": 1,
     "ulke": "SENEGAL"
-   },
-   {
-    "id": "473261",
-    "ad": "Peyton Aldridge",
-    "takim": "PİZZABULLS BORDO BANDIRMA",
-    "pm": 0,
-    "fark": -1,
-    "mac": 1,
-    "ulke": "ABD"
    },
    {
     "id": "736366",
     "ad": "John Meeks",
     "takim": "YUKATEL DENİZLİ BASKET",
+    "pm": 0,
+    "fark": 2,
+    "mac": 1,
+    "ulke": "ABD"
+   },
+   {
+    "id": "473261",
+    "ad": "Peyton Aldridge",
+    "takim": "PİZZABULLS BORDO BANDIRMA",
     "pm": 0,
     "fark": 2,
     "mac": 1,
@@ -14532,7 +14532,7 @@
     "ad": "Ante Zizic",
     "takim": "BEŞİKTAŞ FUZUL",
     "pm": -5,
-    "fark": 1,
+    "fark": -2,
     "mac": 1,
     "ulke": "HIRVATİSTAN"
    },
@@ -14541,7 +14541,7 @@
     "ad": "Berk Uğurlu",
     "takim": "BEŞİKTAŞ FUZUL",
     "pm": -5,
-    "fark": 1,
+    "fark": -2,
     "mac": 1,
     "ulke": "TÜRKİYE"
    },
@@ -14694,7 +14694,7 @@
     "ad": "Alex Perez",
     "takim": "PİZZABULLS BORDO BANDIRMA",
     "pm": -9,
-    "fark": -1,
+    "fark": 2,
     "mac": 1,
     "ulke": "ABD"
    },
@@ -14757,7 +14757,7 @@
     "ad": "Eugene Omoruyi",
     "takim": "BEŞİKTAŞ FUZUL",
     "pm": -13,
-    "fark": 1,
+    "fark": -2,
     "mac": 1,
     "ulke": "KANADA"
    },
@@ -14820,7 +14820,7 @@
     "ad": "Okben Ulubay",
     "takim": "PİZZABULLS BORDO BANDIRMA",
     "pm": -14,
-    "fark": -1,
+    "fark": 2,
     "mac": 1,
     "ulke": "TÜRKİYE"
    },
@@ -14847,7 +14847,7 @@
     "ad": "Furkan Korkmaz",
     "takim": "BEŞİKTAŞ FUZUL",
     "pm": -15,
-    "fark": 1,
+    "fark": -2,
     "mac": 1,
     "ulke": "TÜRKİYE"
    },
@@ -14892,7 +14892,7 @@
     "ad": "Lonnie Walker Iv",
     "takim": "BEŞİKTAŞ FUZUL",
     "pm": -18,
-    "fark": 1,
+    "fark": -2,
     "mac": 1,
     "ulke": "ABD"
    },
@@ -15057,7 +15057,7 @@
    "ad": "Peyton Aldridge",
    "takim": "PİZZABULLS BORDO BANDIRMA",
    "pm": 57,
-   "fark": -22,
+   "fark": -19,
    "mac": 10,
    "ulke": "ABD"
   },
@@ -15372,7 +15372,7 @@
    "ad": "Kadir Bayram",
    "takim": "PİZZABULLS BORDO BANDIRMA",
    "pm": 18,
-   "fark": -29,
+   "fark": -26,
    "mac": 8,
    "ulke": "TÜRKİYE"
   },
@@ -15444,7 +15444,7 @@
    "ad": "Anthony Brown",
    "takim": "BEŞİKTAŞ FUZUL",
    "pm": 16,
-   "fark": -5,
+   "fark": -8,
    "mac": 10,
    "ulke": "ABD"
   },
@@ -15543,7 +15543,7 @@
    "ad": "Devon Dotson",
    "takim": "BEŞİKTAŞ FUZUL",
    "pm": 11,
-   "fark": -4,
+   "fark": -7,
    "mac": 7,
    "ulke": "ABD"
   },
@@ -15642,7 +15642,7 @@
    "ad": "Quentin Peterson",
    "takim": "PİZZABULLS BORDO BANDIRMA",
    "pm": 5,
-   "fark": -22,
+   "fark": -19,
    "mac": 10,
    "ulke": "ABD"
   },
@@ -15669,7 +15669,7 @@
    "ad": "Berk Uğurlu",
    "takim": "BEŞİKTAŞ FUZUL",
    "pm": 5,
-   "fark": -5,
+   "fark": -8,
    "mac": 10,
    "ulke": "TÜRKİYE"
   },
@@ -15795,7 +15795,7 @@
    "ad": "Zach Hankins",
    "takim": "PİZZABULLS BORDO BANDIRMA",
    "pm": 0,
-   "fark": -22,
+   "fark": -19,
    "mac": 10,
    "ulke": "ABD"
   },
@@ -15894,7 +15894,7 @@
    "ad": "Mehmet Oğuzhan Kızıl",
    "takim": "PİZZABULLS BORDO BANDIRMA",
    "pm": -1,
-   "fark": -24,
+   "fark": -21,
    "mac": 5,
    "ulke": "TÜRKİYE"
   },
@@ -16092,7 +16092,7 @@
    "ad": "Daquan Jeffries",
    "takim": "BEŞİKTAŞ FUZUL",
    "pm": -5,
-   "fark": 10,
+   "fark": 7,
    "mac": 3,
    "ulke": "ABD"
   },
@@ -16142,21 +16142,21 @@
    "ulke": "TÜRKİYE"
   },
   {
-   "id": "441857",
-   "ad": "Alex Perez",
-   "takim": "PİZZABULLS BORDO BANDIRMA",
-   "pm": -6,
-   "fark": -6,
-   "mac": 4,
-   "ulke": "ABD"
-  },
-  {
    "id": "411169",
    "ad": "Will Cummings",
    "takim": "BURSASPOR BASKETBOL",
    "pm": -6,
    "fark": -6,
    "mac": 2,
+   "ulke": "ABD"
+  },
+  {
+   "id": "441857",
+   "ad": "Alex Perez",
+   "takim": "PİZZABULLS BORDO BANDIRMA",
+   "pm": -6,
+   "fark": -3,
+   "mac": 4,
    "ulke": "ABD"
   },
   {
@@ -16173,7 +16173,7 @@
    "ad": "Ante Zizic",
    "takim": "BEŞİKTAŞ FUZUL",
    "pm": -7,
-   "fark": -22,
+   "fark": -25,
    "mac": 9,
    "ulke": "HIRVATİSTAN"
   },
@@ -16281,7 +16281,7 @@
    "ad": "Ty Gordon",
    "takim": "PİZZABULLS BORDO BANDIRMA",
    "pm": -13,
-   "fark": -22,
+   "fark": -19,
    "mac": 10,
    "ulke": "ABD"
   },
@@ -16299,7 +16299,7 @@
    "ad": "Furkan Korkmaz",
    "takim": "BEŞİKTAŞ FUZUL",
    "pm": -14,
-   "fark": -1,
+   "fark": -4,
    "mac": 9,
    "ulke": "TÜRKİYE"
   },
@@ -16362,7 +16362,7 @@
    "ad": "Edon Maxhuni",
    "takim": "PİZZABULLS BORDO BANDIRMA",
    "pm": -16,
-   "fark": -32,
+   "fark": -29,
    "mac": 6,
    "ulke": "FİNLANDİYA"
   },
@@ -16380,7 +16380,7 @@
    "ad": "Berk Demir",
    "takim": "PİZZABULLS BORDO BANDIRMA",
    "pm": -16,
-   "fark": -7,
+   "fark": -4,
    "mac": 5,
    "ulke": "TÜRKİYE"
   },
@@ -16551,7 +16551,7 @@
    "ad": "Okben Ulubay",
    "takim": "PİZZABULLS BORDO BANDIRMA",
    "pm": -22,
-   "fark": -22,
+   "fark": -19,
    "mac": 10,
    "ulke": "TÜRKİYE"
   },
@@ -16650,7 +16650,7 @@
    "ad": "Eugene Omoruyi",
    "takim": "BEŞİKTAŞ FUZUL",
    "pm": -29,
-   "fark": 20,
+   "fark": 17,
    "mac": 9,
    "ulke": "KANADA"
   },
@@ -16686,7 +16686,7 @@
    "ad": "Boubacar Toure",
    "takim": "PİZZABULLS BORDO BANDIRMA",
    "pm": -32,
-   "fark": -22,
+   "fark": -19,
    "mac": 10,
    "ulke": "SENEGAL"
   },
@@ -16695,7 +16695,7 @@
    "ad": "Conor Morgan",
    "takim": "BEŞİKTAŞ FUZUL",
    "pm": -32,
-   "fark": -5,
+   "fark": -8,
    "mac": 10,
    "ulke": "KANADA"
   },
@@ -16749,7 +16749,7 @@
    "ad": "Scottie Wilbekin",
    "takim": "BEŞİKTAŞ FUZUL",
    "pm": -36,
-   "fark": -10,
+   "fark": -13,
    "mac": 9,
    "ulke": "TÜRKİYE"
   },
@@ -16803,7 +16803,7 @@
    "ad": "Lonnie Walker Iv",
    "takim": "BEŞİKTAŞ FUZUL",
    "pm": -39,
-   "fark": 0,
+   "fark": -3,
    "mac": 4,
    "ulke": "ABD"
   },
