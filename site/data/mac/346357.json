@@ -44,7 +44,7 @@
     "ad": "Fabian White Jr.",
     "no": "4",
     "ilk5": true,
-    "sure": "10:32",
+    "sure": "11:03",
     "sayi": 2,
     "iki": [
      1,
@@ -138,7 +138,7 @@
     "ad": "Michal Sokolowski",
     "no": "24",
     "ilk5": true,
-    "sure": "9:31",
+    "sure": "10:02",
     "sayi": 0,
     "iki": [
      0,
@@ -201,7 +201,7 @@
     "ad": "Kartal Özmızrak",
     "no": "3",
     "ilk5": false,
-    "sure": "0:32",
+    "sure": "1:03",
     "sayi": 0,
     "iki": [
      0,
@@ -216,8 +216,8 @@
      0
     ],
     "hr": 0,
-    "sr": 0,
-    "rib": 0,
+    "sr": 1,
+    "rib": 1,
     "ast": 0,
     "tc": 0,
     "blk": 0,
@@ -225,7 +225,7 @@
     "faul": 0,
     "af": 0,
     "pm": "2",
-    "vp": 0,
+    "vp": 1,
     "sahada": true
    },
    {
@@ -264,7 +264,7 @@
     "ad": "Nate Watson",
     "no": "8",
     "ilk5": false,
-    "sure": "5:51",
+    "sure": "6:22",
     "sayi": 6,
     "iki": [
      3,
@@ -296,7 +296,7 @@
     "ad": "Rasheed Sulaimon",
     "no": "10",
     "ilk5": false,
-    "sure": "7:29",
+    "sure": "8:00",
     "sayi": 3,
     "iki": [
      0,
@@ -316,11 +316,11 @@
     "ast": 0,
     "tc": 0,
     "blk": 0,
-    "tk": 0,
+    "tk": 1,
     "faul": 0,
     "af": 0,
     "pm": "-5",
-    "vp": 3,
+    "vp": 2,
     "sahada": true
    },
    {
@@ -420,7 +420,7 @@
     "ad": "Khyri Thomas",
     "no": "0",
     "ilk5": true,
-    "sure": "8:36",
+    "sure": "9:07",
     "sayi": 3,
     "iki": [
      0,
@@ -428,7 +428,7 @@
     ],
     "uc": [
      1,
-     2
+     3
     ],
     "sa": [
      0,
@@ -444,15 +444,14 @@
     "faul": 0,
     "af": 0,
     "pm": "7",
-    "vp": 2,
-    "sahada": true
+    "vp": 1
    },
    {
     "id": "778279",
     "ad": "Chris Horton",
     "no": "2",
     "ilk5": true,
-    "sure": "8:00",
+    "sure": "8:31",
     "sayi": 7,
     "iki": [
      3,
@@ -508,14 +507,15 @@
     "faul": 0,
     "af": 0,
     "pm": "10",
-    "vp": 8
+    "vp": 8,
+    "sahada": true
    },
    {
     "id": "310250",
     "ad": "Yiğit Onan",
     "no": "7",
     "ilk5": true,
-    "sure": "8:36",
+    "sure": "9:07",
     "sayi": 2,
     "iki": [
      1,
@@ -547,7 +547,7 @@
     "ad": "Vrenz Bleijenbergh",
     "no": "10",
     "ilk5": true,
-    "sure": "12:35",
+    "sure": "13:06",
     "sayi": 4,
     "iki": [
      0,
@@ -734,7 +734,7 @@
     "ad": "Olivier Hanlan",
     "no": "21",
     "ilk5": false,
-    "sure": "7:29",
+    "sure": "8:00",
     "sayi": 3,
     "iki": [
      0,
@@ -812,7 +812,7 @@
    "benc": 11,
    "fark": 12,
    "seri": 9,
-   "lider": 590,
+   "lider": 621,
    "degisim": 1,
    "esitlik": 0
   },
@@ -824,13 +824,13 @@
  "yayin": "beINSports",
  "canliDurum": {
   "periyot": 2,
-  "saat": "06:14",
+  "saat": "05:43",
   "uzatma": false,
   "hucum": "dep"
  },
  "fark": {
   "sure": 2400,
-  "simdi": 826,
+  "simdi": 857,
   "d": [
    [
     0,
@@ -1420,7 +1420,7 @@
    "ev": {
     "oyuncular": {
      "24": {
-      "sn": 194,
+      "sn": 225,
       "sayi": 0,
       "iki": [
        0,
@@ -1447,7 +1447,7 @@
       "vp": 0
      },
      "10": {
-      "sn": 226,
+      "sn": 257,
       "sayi": 0,
       "iki": [
        0,
@@ -1467,14 +1467,14 @@
       "ast": 0,
       "tc": 0,
       "blk": 0,
-      "tk": 0,
+      "tk": 1,
       "faul": 0,
       "af": 0,
       "pm": 0,
-      "vp": 0
+      "vp": -1
      },
      "8": {
-      "sn": 226,
+      "sn": 257,
       "sayi": 6,
       "iki": [
        3,
@@ -1555,7 +1555,7 @@
       "vp": 3
      },
      "3": {
-      "sn": 32,
+      "sn": 63,
       "sayi": 0,
       "iki": [
        0,
@@ -1570,8 +1570,8 @@
        0
       ],
       "hr": 0,
-      "sr": 0,
-      "rib": 0,
+      "sr": 1,
+      "rib": 1,
       "ast": 0,
       "tc": 0,
       "blk": 0,
@@ -1579,10 +1579,10 @@
       "faul": 0,
       "af": 0,
       "pm": 2,
-      "vp": 0
+      "vp": 1
      },
      "4": {
-      "sn": 32,
+      "sn": 63,
       "sayi": 0,
       "iki": [
        0,
@@ -1620,7 +1620,7 @@
    "dep": {
     "oyuncular": {
      "21": {
-      "sn": 226,
+      "sn": 257,
       "sayi": 0,
       "iki": [
        0,
@@ -1728,7 +1728,7 @@
       "vp": 2
      },
      "10": {
-      "sn": 226,
+      "sn": 257,
       "sayi": 0,
       "iki": [
        0,
@@ -1755,7 +1755,7 @@
       "vp": 2
      },
      "0": {
-      "sn": 68,
+      "sn": 99,
       "sayi": 0,
       "iki": [
        0,
@@ -1763,7 +1763,7 @@
       ],
       "uc": [
        0,
-       0
+       1
       ],
       "sa": [
        0,
@@ -1779,10 +1779,10 @@
       "faul": 0,
       "af": 0,
       "pm": 0,
-      "vp": -1
+      "vp": -2
      },
      "7": {
-      "sn": 68,
+      "sn": 99,
       "sayi": 0,
       "iki": [
        0,
@@ -1809,7 +1809,7 @@
       "vp": 0
      },
      "2": {
-      "sn": 32,
+      "sn": 63,
       "sayi": 0,
       "iki": [
        0,
@@ -1833,6 +1833,33 @@
       "faul": 0,
       "af": 0,
       "pm": -2,
+      "vp": 0
+     },
+     "3": {
+      "sn": 0,
+      "sayi": 0,
+      "iki": [
+       0,
+       0
+      ],
+      "uc": [
+       0,
+       0
+      ],
+      "sa": [
+       0,
+       0
+      ],
+      "hr": 0,
+      "sr": 0,
+      "rib": 0,
+      "ast": 0,
+      "tc": 0,
+      "blk": 0,
+      "tk": 0,
+      "faul": 0,
+      "af": 0,
+      "pm": 0,
       "vp": 0
      }
     },
@@ -1894,7 +1921,7 @@
     "benc": 6,
     "fark": 11,
     "seri": 2,
-    "lider": 226,
+    "lider": 257,
     "degisim": 0,
     "esitlik": 0
    }
@@ -1920,7 +1947,7 @@
     "benc": 11,
     "fark": 12,
     "seri": 9,
-    "lider": 590,
+    "lider": 621,
     "degisim": 1,
     "esitlik": 0
    }
