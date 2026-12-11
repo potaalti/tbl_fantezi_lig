@@ -10,31 +10,23 @@
   14
  ],
  "guncelHafta": 14,
- "guncelleme": "2026-12-10T20:01:03+00:00",
- "rehberGuncelleme": "2026-12-10T20:00:52+00:00",
+ "guncelleme": "2026-12-11T16:28:14+00:00",
+ "rehberGuncelleme": "2026-12-11T16:28:04+00:00",
  "macGunleri": [
   "2026-12-05",
   "2026-12-06",
-  "2026-12-07",
   "2026-12-11",
   "2026-12-12",
-  "2026-12-13"
+  "2026-12-13",
+  "2026-12-18",
+  "2026-12-19",
+  "2026-12-20"
  ],
  "macSaatleri": [
-  {
-   "tarih": "2026-12-05T13:00:00",
-   "bitti": true,
-   "lig": "bsl"
-  },
   {
    "tarih": "2026-12-05T15:00:00",
    "bitti": true,
    "lig": "tbl"
-  },
-  {
-   "tarih": "2026-12-05T15:30:00",
-   "bitti": true,
-   "lig": "bsl"
   },
   {
    "tarih": "2026-12-05T16:30:00",
@@ -52,26 +44,6 @@
    "lig": "tbl"
   },
   {
-   "tarih": "2026-12-05T18:00:00",
-   "bitti": true,
-   "lig": "bsl"
-  },
-  {
-   "tarih": "2026-12-05T20:30:00",
-   "bitti": true,
-   "lig": "bsl"
-  },
-  {
-   "tarih": "2026-12-06T13:00:00",
-   "bitti": true,
-   "lig": "bsl"
-  },
-  {
-   "tarih": "2026-12-06T15:30:00",
-   "bitti": true,
-   "lig": "bsl"
-  },
-  {
    "tarih": "2026-12-06T16:00:00",
    "bitti": true,
    "lig": "tbl"
@@ -90,16 +62,6 @@
    "tarih": "2026-12-06T16:30:00",
    "bitti": true,
    "lig": "tbl"
-  },
-  {
-   "tarih": "2026-12-06T18:00:00",
-   "bitti": true,
-   "lig": "bsl"
-  },
-  {
-   "tarih": "2026-12-07T19:00:00",
-   "bitti": true,
-   "lig": "bsl"
   },
   {
    "tarih": "2026-12-11T19:00:00",
@@ -178,6 +140,46 @@
   },
   {
    "tarih": "2026-12-13T18:00:00",
+   "bitti": false,
+   "lig": "bsl"
+  },
+  {
+   "tarih": "2026-12-18T19:00:00",
+   "bitti": false,
+   "lig": "bsl"
+  },
+  {
+   "tarih": "2026-12-19T13:00:00",
+   "bitti": false,
+   "lig": "bsl"
+  },
+  {
+   "tarih": "2026-12-19T15:30:00",
+   "bitti": false,
+   "lig": "bsl"
+  },
+  {
+   "tarih": "2026-12-19T18:00:00",
+   "bitti": false,
+   "lig": "bsl"
+  },
+  {
+   "tarih": "2026-12-20T13:00:00",
+   "bitti": false,
+   "lig": "bsl"
+  },
+  {
+   "tarih": "2026-12-20T15:30:00",
+   "bitti": false,
+   "lig": "bsl"
+  },
+  {
+   "tarih": "2026-12-20T18:00:00",
+   "bitti": false,
+   "lig": "bsl"
+  },
+  {
+   "tarih": "2026-12-20T20:30:00",
    "bitti": false,
    "lig": "bsl"
   }
@@ -260,11 +262,11 @@
     29,
     30
    ],
-   "guncel": 10,
-   "guncelBitti": true,
+   "guncel": 11,
+   "guncelBitti": false,
    "siradaki": {
-    "hafta": 11,
-    "gosterim": "2026-12-10T00:00:00+03:00"
+    "hafta": 12,
+    "gosterim": "2026-12-17T00:00:00+03:00"
    }
   }
  },
