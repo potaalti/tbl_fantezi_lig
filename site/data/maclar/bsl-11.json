@@ -59,13 +59,19 @@
    "lig": "bsl",
    "hafta": 11,
    "tarih": "2026-12-12T20:30:00",
-   "durum": "oynanmadi",
+   "durum": "canli",
    "ev": "GALATASARAY MCT TECHNIC",
    "dep": "ANADOLU EFES",
-   "evSkor": null,
-   "depSkor": null,
+   "evSkor": "0",
+   "depSkor": "3",
    "salon": "Sinan Erdem Spor Salonu",
-   "yayin": "beINSports"
+   "yayin": "beINSports",
+   "canliDurum": {
+    "periyot": 1,
+    "saat": "09:28",
+    "uzatma": false,
+    "hucum": null
+   }
   },
   {
    "id": 346356,
