@@ -42,25 +42,6 @@
    "yayin": "HT SPOR"
   },
   {
-   "id": 346025,
-   "lig": "tbl",
-   "hafta": 15,
-   "tarih": "2026-12-12T18:00:00",
-   "durum": "canli",
-   "ev": "BÜYÜKÇEKMECE BASKETBOL",
-   "dep": "YALOVA HAREM SPOR",
-   "evSkor": "68",
-   "depSkor": "72",
-   "salon": "Gazanfer Bilge Spor Salonu",
-   "yayin": "Youtube / TBF TV",
-   "canliDurum": {
-    "periyot": 4,
-    "saat": "00:00",
-    "uzatma": false,
-    "hucum": null
-   }
-  },
-  {
    "id": 346030,
    "lig": "tbl",
    "hafta": 15,
@@ -68,13 +49,13 @@
    "durum": "canli",
    "ev": "MKE ANKARAGÜCÜ",
    "dep": "KEÇİÖREN BELEDİYESİ BAĞLUM",
-   "evSkor": "71",
+   "evSkor": "73",
    "depSkor": "80",
    "salon": "Mamak Belediyesi Hidayet Türkoğlu Spor Salonu",
    "yayin": "Youtube / TBF TV",
    "canliDurum": {
     "periyot": 4,
-    "saat": "03:05",
+    "saat": "02:35",
     "uzatma": false,
     "hucum": "ev"
    }
@@ -97,6 +78,19 @@
     "uzatma": false,
     "hucum": "dep"
    }
+  },
+  {
+   "id": 346025,
+   "lig": "tbl",
+   "hafta": 15,
+   "tarih": "2026-12-12T18:00:00",
+   "durum": "bitti",
+   "ev": "BÜYÜKÇEKMECE BASKETBOL",
+   "dep": "YALOVA HAREM SPOR",
+   "evSkor": "68",
+   "depSkor": "72",
+   "salon": "Gazanfer Bilge Spor Salonu",
+   "yayin": "Youtube / TBF TV"
   },
   {
    "id": 346029,
