@@ -20490,35 +20490,8 @@
     "id": "285246",
     "ad": "Batuhan Acar",
     "takim": "iLab BASKETBOL",
-    "pm": 0,
-    "fark": 0,
-    "mac": 1,
-    "ulke": "TÜRKİYE"
-   },
-   {
-    "id": "248386",
-    "ad": "Berkay Genç",
-    "takim": "TED ANKARA KOLEJLİLER",
-    "pm": 0,
-    "fark": 0,
-    "mac": 1,
-    "ulke": "TÜRKİYE"
-   },
-   {
-    "id": "271655",
-    "ad": "Ekrem Sancaklı",
-    "takim": "TED ANKARA KOLEJLİLER",
-    "pm": 0,
-    "fark": 0,
-    "mac": 1,
-    "ulke": "TÜRKİYE"
-   },
-   {
-    "id": "295250",
-    "ad": "Emir Adıgüzel",
-    "takim": "TED ANKARA KOLEJLİLER",
-    "pm": 0,
-    "fark": 0,
+    "pm": 2,
+    "fark": 2,
     "mac": 1,
     "ulke": "TÜRKİYE"
    },
@@ -20526,8 +20499,8 @@
     "id": "223836",
     "ad": "Eray Akyüz",
     "takim": "iLab BASKETBOL",
-    "pm": 0,
-    "fark": 0,
+    "pm": 2,
+    "fark": 2,
     "mac": 1,
     "ulke": "TÜRKİYE"
    },
@@ -20535,8 +20508,8 @@
     "id": "776565",
     "ad": "Jeremiah Lamonure Tilmon Jr",
     "takim": "iLab BASKETBOL",
-    "pm": 0,
-    "fark": 0,
+    "pm": 2,
+    "fark": 2,
     "mac": 1,
     "ulke": "ABD"
    },
@@ -20544,8 +20517,44 @@
     "id": "288806",
     "ad": "Koralp Türk",
     "takim": "iLab BASKETBOL",
-    "pm": 0,
-    "fark": 0,
+    "pm": 2,
+    "fark": 2,
+    "mac": 1,
+    "ulke": "TÜRKİYE"
+   },
+   {
+    "id": "386617",
+    "ad": "Stefan Tyler Moody",
+    "takim": "iLab BASKETBOL",
+    "pm": 2,
+    "fark": 2,
+    "mac": 1,
+    "ulke": "ABD"
+   },
+   {
+    "id": "248386",
+    "ad": "Berkay Genç",
+    "takim": "TED ANKARA KOLEJLİLER",
+    "pm": -2,
+    "fark": -2,
+    "mac": 1,
+    "ulke": "TÜRKİYE"
+   },
+   {
+    "id": "271655",
+    "ad": "Ekrem Sancaklı",
+    "takim": "TED ANKARA KOLEJLİLER",
+    "pm": -2,
+    "fark": -2,
+    "mac": 1,
+    "ulke": "TÜRKİYE"
+   },
+   {
+    "id": "295250",
+    "ad": "Emir Adıgüzel",
+    "takim": "TED ANKARA KOLEJLİLER",
+    "pm": -2,
+    "fark": -2,
     "mac": 1,
     "ulke": "TÜRKİYE"
    },
@@ -20553,17 +20562,8 @@
     "id": "791539",
     "ad": "Kyle Robert Cardacı",
     "takim": "TED ANKARA KOLEJLİLER",
-    "pm": 0,
-    "fark": 0,
-    "mac": 1,
-    "ulke": "ABD"
-   },
-   {
-    "id": "386617",
-    "ad": "Stefan Tyler Moody",
-    "takim": "iLab BASKETBOL",
-    "pm": 0,
-    "fark": 0,
+    "pm": -2,
+    "fark": -2,
     "mac": 1,
     "ulke": "ABD"
    },
@@ -20571,8 +20571,8 @@
     "id": "776821",
     "ad": "Vitalis Chikoko",
     "takim": "TED ANKARA KOLEJLİLER",
-    "pm": 0,
-    "fark": 0,
+    "pm": -2,
+    "fark": -2,
     "mac": 1,
     "ulke": "ZİMBABVE"
    }
@@ -20967,6 +20967,15 @@
    "ulke": "TÜRKİYE"
   },
   {
+   "id": "776565",
+   "ad": "Jeremiah Lamonure Tilmon Jr",
+   "takim": "iLab BASKETBOL",
+   "pm": 39,
+   "fark": -10,
+   "mac": 14,
+   "ulke": "ABD"
+  },
+  {
    "id": "196982",
    "ad": "Ahmet Can Duran",
    "takim": "GÖZTEPE ISONEM",
@@ -20974,15 +20983,6 @@
    "fark": 84,
    "mac": 13,
    "ulke": "TÜRKİYE"
-  },
-  {
-   "id": "776565",
-   "ad": "Jeremiah Lamonure Tilmon Jr",
-   "takim": "iLab BASKETBOL",
-   "pm": 37,
-   "fark": -12,
-   "mac": 14,
-   "ulke": "ABD"
   },
   {
    "id": "117624",
@@ -21084,6 +21084,15 @@
    "ulke": "TÜRKİYE"
   },
   {
+   "id": "386617",
+   "ad": "Stefan Tyler Moody",
+   "takim": "iLab BASKETBOL",
+   "pm": 24,
+   "fark": 12,
+   "mac": 10,
+   "ulke": "ABD"
+  },
+  {
    "id": "782948",
    "ad": "Kaya Bayram",
    "takim": "KİPAŞ K.B.B.",
@@ -21102,30 +21111,21 @@
    "ulke": "TÜRKİYE"
   },
   {
+   "id": "288806",
+   "ad": "Koralp Türk",
+   "takim": "iLab BASKETBOL",
+   "pm": 23,
+   "fark": -34,
+   "mac": 11,
+   "ulke": "TÜRKİYE"
+  },
+  {
    "id": "460265",
    "ad": "Efe Kemal Akayın",
    "takim": "KEÇİÖREN BELEDİYESİ BAĞLUM",
    "pm": 22,
    "fark": -13,
    "mac": 6,
-   "ulke": "TÜRKİYE"
-  },
-  {
-   "id": "386617",
-   "ad": "Stefan Tyler Moody",
-   "takim": "iLab BASKETBOL",
-   "pm": 22,
-   "fark": 10,
-   "mac": 10,
-   "ulke": "ABD"
-  },
-  {
-   "id": "288806",
-   "ad": "Koralp Türk",
-   "takim": "iLab BASKETBOL",
-   "pm": 21,
-   "fark": -36,
-   "mac": 11,
    "ulke": "TÜRKİYE"
   },
   {
@@ -21318,6 +21318,15 @@
    "ulke": "ABD"
   },
   {
+   "id": "223836",
+   "ad": "Eray Akyüz",
+   "takim": "iLab BASKETBOL",
+   "pm": 11,
+   "fark": 14,
+   "mac": 13,
+   "ulke": "TÜRKİYE"
+  },
+  {
    "id": "230443",
    "ad": "Boran Güler",
    "takim": "KİPAŞ K.B.B.",
@@ -21342,15 +21351,6 @@
    "pm": 10,
    "fark": -7,
    "mac": 7,
-   "ulke": "TÜRKİYE"
-  },
-  {
-   "id": "223836",
-   "ad": "Eray Akyüz",
-   "takim": "iLab BASKETBOL",
-   "pm": 9,
-   "fark": 12,
-   "mac": 13,
    "ulke": "TÜRKİYE"
   },
   {
@@ -21597,15 +21597,6 @@
    "ulke": "TÜRKİYE"
   },
   {
-   "id": "791539",
-   "ad": "Kyle Robert Cardacı",
-   "takim": "TED ANKARA KOLEJLİLER",
-   "pm": 0,
-   "fark": 0,
-   "mac": 1,
-   "ulke": "ABD"
-  },
-  {
    "id": "375553",
    "ad": "Kerem Soyuçaylı",
    "takim": "GÖZTEPE ISONEM",
@@ -21658,6 +21649,15 @@
    "fark": -45,
    "mac": 13,
    "ulke": "TÜRKİYE"
+  },
+  {
+   "id": "791539",
+   "ad": "Kyle Robert Cardacı",
+   "takim": "TED ANKARA KOLEJLİLER",
+   "pm": -2,
+   "fark": -2,
+   "mac": 1,
+   "ulke": "ABD"
   },
   {
    "id": "381976",
@@ -21993,15 +21993,6 @@
    "ulke": "TÜRKİYE"
   },
   {
-   "id": "295250",
-   "ad": "Emir Adıgüzel",
-   "takim": "TED ANKARA KOLEJLİLER",
-   "pm": -11,
-   "fark": 25,
-   "mac": 7,
-   "ulke": "TÜRKİYE"
-  },
-  {
    "id": "457130",
    "ad": "Ahmet Karaman",
    "takim": "KİPAŞ K.B.B.",
@@ -22053,6 +22044,15 @@
    "pm": -13,
    "fark": -16,
    "mac": 12,
+   "ulke": "TÜRKİYE"
+  },
+  {
+   "id": "295250",
+   "ad": "Emir Adıgüzel",
+   "takim": "TED ANKARA KOLEJLİLER",
+   "pm": -13,
+   "fark": 23,
+   "mac": 7,
    "ulke": "TÜRKİYE"
   },
   {
@@ -22128,15 +22128,6 @@
    "ulke": "TÜRKİYE"
   },
   {
-   "id": "776821",
-   "ad": "Vitalis Chikoko",
-   "takim": "TED ANKARA KOLEJLİLER",
-   "pm": -19,
-   "fark": -65,
-   "mac": 13,
-   "ulke": "ZİMBABVE"
-  },
-  {
    "id": "293126",
    "ad": "Ufuk Tan Ertan",
    "takim": "BALIKESİR BÜYÜKŞEHİR BELEDİYE SPOR",
@@ -22151,15 +22142,6 @@
    "takim": "KEÇİÖREN BELEDİYESİ BAĞLUM",
    "pm": -19,
    "fark": -7,
-   "mac": 11,
-   "ulke": "TÜRKİYE"
-  },
-  {
-   "id": "271655",
-   "ad": "Ekrem Sancaklı",
-   "takim": "TED ANKARA KOLEJLİLER",
-   "pm": -20,
-   "fark": -54,
    "mac": 11,
    "ulke": "TÜRKİYE"
   },
@@ -22200,6 +22182,15 @@
    "ulke": "TÜRKİYE"
   },
   {
+   "id": "776821",
+   "ad": "Vitalis Chikoko",
+   "takim": "TED ANKARA KOLEJLİLER",
+   "pm": -21,
+   "fark": -67,
+   "mac": 13,
+   "ulke": "ZİMBABVE"
+  },
+  {
    "id": "332037",
    "ad": "Emir Apaydın",
    "takim": "KEÇİÖREN BELEDİYESİ BAĞLUM",
@@ -22209,12 +22200,30 @@
    "ulke": "TÜRKİYE"
   },
   {
+   "id": "271655",
+   "ad": "Ekrem Sancaklı",
+   "takim": "TED ANKARA KOLEJLİLER",
+   "pm": -22,
+   "fark": -56,
+   "mac": 11,
+   "ulke": "TÜRKİYE"
+  },
+  {
    "id": "219716",
    "ad": "Sedat Ali Karagülle",
    "takim": "KONYA BÜYÜKŞEHİR BELEDİYESİ SPOR",
    "pm": -22,
    "fark": -27,
    "mac": 3,
+   "ulke": "TÜRKİYE"
+  },
+  {
+   "id": "285246",
+   "ad": "Batuhan Acar",
+   "takim": "iLab BASKETBOL",
+   "pm": -22,
+   "fark": -10,
+   "mac": 14,
    "ulke": "TÜRKİYE"
   },
   {
@@ -22242,15 +22251,6 @@
    "pm": -24,
    "fark": -81,
    "mac": 2,
-   "ulke": "TÜRKİYE"
-  },
-  {
-   "id": "285246",
-   "ad": "Batuhan Acar",
-   "takim": "iLab BASKETBOL",
-   "pm": -24,
-   "fark": -12,
-   "mac": 14,
    "ulke": "TÜRKİYE"
   },
   {
@@ -22461,15 +22461,6 @@
    "ulke": "TÜRKİYE"
   },
   {
-   "id": "248386",
-   "ad": "Berkay Genç",
-   "takim": "TED ANKARA KOLEJLİLER",
-   "pm": -39,
-   "fark": -34,
-   "mac": 11,
-   "ulke": "TÜRKİYE"
-  },
-  {
    "id": "343659",
    "ad": "Erbey Kemal Paltacı",
    "takim": "MKE ANKARAGÜCÜ",
@@ -22513,6 +22504,15 @@
    "fark": -42,
    "mac": 8,
    "ulke": "ABD"
+  },
+  {
+   "id": "248386",
+   "ad": "Berkay Genç",
+   "takim": "TED ANKARA KOLEJLİLER",
+   "pm": -41,
+   "fark": -36,
+   "mac": 11,
+   "ulke": "TÜRKİYE"
   },
   {
    "id": "335737",
