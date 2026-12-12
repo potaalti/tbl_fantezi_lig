@@ -6,14 +6,14 @@
  "durum": "canli",
  "ev": {
   "ad": "iLab BASKETBOL",
-  "skor": "76",
+  "skor": "77",
   "oyuncular": [
    {
     "id": "223836",
     "ad": "Eray Akyüz",
     "no": "1",
     "ilk5": true,
-    "sure": "32:30",
+    "sure": "32:52",
     "sayi": 27,
     "iki": [
      9,
@@ -45,7 +45,7 @@
     "ad": "Batuhan Acar",
     "no": "7",
     "ilk5": true,
-    "sure": "25:01",
+    "sure": "25:23",
     "sayi": 5,
     "iki": [
      1,
@@ -77,7 +77,7 @@
     "ad": "Koralp Türk",
     "no": "21",
     "ilk5": true,
-    "sure": "29:22",
+    "sure": "29:44",
     "sayi": 3,
     "iki": [
      0,
@@ -140,7 +140,7 @@
     "ad": "Stefan Tyler Moody",
     "no": "42",
     "ilk5": true,
-    "sure": "31:59",
+    "sure": "32:21",
     "sayi": 20,
     "iki": [
      7,
@@ -296,7 +296,7 @@
     "ad": "Yesukan Onar",
     "no": "14",
     "ilk5": false,
-    "sure": "14:15",
+    "sure": "14:37",
     "sayi": 5,
     "iki": [
      1,
@@ -407,7 +407,7 @@
    "benc": 8,
    "fark": 9,
    "seri": 6,
-   "lider": 1332,
+   "lider": 1354,
    "degisim": 16,
    "esitlik": 5
   },
@@ -422,7 +422,7 @@
     "ad": "Kyle Robert Cardacı",
     "no": "3",
     "ilk5": true,
-    "sure": "33:27",
+    "sure": "33:49",
     "sayi": 14,
     "iki": [
      3,
@@ -485,7 +485,7 @@
     "ad": "Vitalis Chikoko",
     "no": "5",
     "ilk5": true,
-    "sure": "25:39",
+    "sure": "26:01",
     "sayi": 15,
     "iki": [
      6,
@@ -548,7 +548,7 @@
     "ad": "Berkay Genç",
     "no": "18",
     "ilk5": true,
-    "sure": "38:23",
+    "sure": "38:45",
     "sayi": 8,
     "iki": [
      3,
@@ -704,7 +704,7 @@
     "ad": "Burak Erol",
     "no": "23",
     "ilk5": false,
-    "sure": "29:14",
+    "sure": "29:36",
     "sayi": 17,
     "iki": [
      3,
@@ -736,7 +736,7 @@
     "ad": "Ege Yaşar",
     "no": "29",
     "ilk5": false,
-    "sure": "16:39",
+    "sure": "17:01",
     "sayi": 9,
     "iki": [
      2,
@@ -822,13 +822,13 @@
   },
   "koc": "SERKAN ERDOĞAN"
  },
- "evSkor": "76",
+ "evSkor": "77",
  "depSkor": "73",
  "salon": "Beşiktaş Akatlar Spor Kompleksi",
  "yayin": "Youtube / TBF TV",
  "canliDurum": {
   "periyot": 4,
-  "saat": "01:37",
+  "saat": "01:15",
   "uzatma": false,
   "hucum": "dep"
  },
@@ -1191,6 +1191,10 @@
    [
     2303,
     3
+   ],
+   [
+    2303,
+    4
    ]
   ]
  },
@@ -2864,12 +2868,12 @@
       "tk": 0,
       "faul": 0,
       "af": 0,
-      "pm": -2,
+      "pm": -1,
       "vp": -2
      },
      "1": {
       "sn": 503,
-      "sayi": 2,
+      "sayi": 3,
       "iki": [
        1,
        1
@@ -2879,8 +2883,8 @@
        0
       ],
       "sa": [
-       0,
-       0
+       1,
+       1
       ],
       "hr": 0,
       "sr": 0,
@@ -2891,8 +2895,8 @@
       "tk": 1,
       "faul": 1,
       "af": 1,
-      "pm": -2,
-      "vp": 2
+      "pm": -1,
+      "vp": 3
      },
      "21": {
       "sn": 335,
@@ -2918,7 +2922,7 @@
       "tk": 0,
       "faul": 4,
       "af": 0,
-      "pm": -5,
+      "pm": -4,
       "vp": 1
      },
      "42": {
@@ -2945,7 +2949,7 @@
       "tk": 0,
       "faul": 0,
       "af": 2,
-      "pm": -2,
+      "pm": -1,
       "vp": 8
      },
      "14": {
@@ -2972,7 +2976,7 @@
       "tk": 0,
       "faul": 0,
       "af": 1,
-      "pm": 3,
+      "pm": 4,
       "vp": 2
      }
     },
@@ -3010,7 +3014,7 @@
       "tk": 1,
       "faul": 1,
       "af": 0,
-      "pm": 2,
+      "pm": 1,
       "vp": 2
      },
      "5": {
@@ -3037,7 +3041,7 @@
       "tk": 0,
       "faul": 2,
       "af": 3,
-      "pm": 2,
+      "pm": 1,
       "vp": 10
      },
      "23": {
@@ -3064,7 +3068,7 @@
       "tk": 0,
       "faul": 2,
       "af": 0,
-      "pm": 2,
+      "pm": 1,
       "vp": 6
      },
      "29": {
@@ -3091,7 +3095,7 @@
       "tk": 0,
       "faul": 0,
       "af": 1,
-      "pm": 2,
+      "pm": 1,
       "vp": 7
      },
      "3": {
@@ -3118,7 +3122,7 @@
       "tk": 1,
       "faul": 1,
       "af": 1,
-      "pm": 2,
+      "pm": 1,
       "vp": 1
      }
     },
@@ -3213,8 +3217,8 @@
   },
   "4": {
    "ev": {
-    "tks": 4,
-    "hh": 2,
+    "tks": 5,
+    "hh": 3,
     "is": 0,
     "ba": 14,
     "benc": 3,
@@ -3265,8 +3269,8 @@
   },
   "Y2": {
    "ev": {
-    "tks": 12,
-    "hh": 4,
+    "tks": 13,
+    "hh": 5,
     "is": 2,
     "ba": 26,
     "benc": 3,
