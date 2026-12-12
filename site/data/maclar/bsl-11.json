@@ -33,13 +33,19 @@
    "lig": "bsl",
    "hafta": 11,
    "tarih": "2026-12-12T15:30:00",
-   "durum": "oynanmadi",
+   "durum": "canli",
    "ev": "BAHÇEŞEHİR KOLEJİ",
    "dep": "TOFAŞ",
-   "evSkor": null,
-   "depSkor": null,
+   "evSkor": "0",
+   "depSkor": "0",
    "salon": "Sinan Erdem Spor Salonu",
-   "yayin": "beINSports"
+   "yayin": "beINSports",
+   "canliDurum": {
+    "periyot": 1,
+    "saat": "09:59",
+    "uzatma": false,
+    "hucum": "ev"
+   }
   },
   {
    "id": 346358,
