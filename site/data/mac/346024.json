@@ -37,8 +37,7 @@
     "faul": 1,
     "af": 4,
     "pm": "14",
-    "vp": 33,
-    "sahada": true
+    "vp": 33
    },
    {
     "id": "316467",
@@ -76,7 +75,7 @@
     "ad": "Fatih Cantitiz",
     "no": "9",
     "ilk5": true,
-    "sure": "15:58",
+    "sure": "16:04",
     "sayi": 4,
     "iki": [
      2,
@@ -108,7 +107,7 @@
     "ad": "Ahmet Can Duran",
     "no": "10",
     "ilk5": true,
-    "sure": "19:14",
+    "sure": "19:20",
     "sayi": 5,
     "iki": [
      2,
@@ -140,7 +139,7 @@
     "ad": "Tyrese Dy'shawn Hunter",
     "no": "11",
     "ilk5": true,
-    "sure": "21:14",
+    "sure": "21:20",
     "sayi": 9,
     "iki": [
      0,
@@ -203,7 +202,7 @@
     "ad": "Murat Can Esen",
     "no": "7",
     "ilk5": false,
-    "sure": "7:18",
+    "sure": "7:25",
     "sayi": 0,
     "iki": [
      0,
@@ -227,7 +226,8 @@
     "faul": 0,
     "af": 0,
     "pm": "6",
-    "vp": 2
+    "vp": 2,
+    "sahada": true
    },
    {
     "id": "400882",
@@ -296,7 +296,7 @@
     "ad": "Rijad Aydın",
     "no": "14",
     "ilk5": false,
-    "sure": "4:11",
+    "sure": "4:18",
     "sayi": 4,
     "iki": [
      1,
@@ -320,7 +320,8 @@
     "faul": 1,
     "af": 1,
     "pm": "5",
-    "vp": 4
+    "vp": 4,
+    "sahada": true
    },
    {
     "id": "399293",
@@ -382,8 +383,7 @@
     "faul": 4,
     "af": 0,
     "pm": "4",
-    "vp": 10,
-    "sahada": true
+    "vp": 10
    }
   ],
   "ceyrekler": [
@@ -406,7 +406,7 @@
    "benc": 18,
    "fark": 22,
    "seri": 16,
-   "lider": 1753,
+   "lider": 1759,
    "degisim": 0,
    "esitlik": 0
   },
@@ -421,7 +421,7 @@
     "ad": "Turan Altunbaş",
     "no": "2",
     "ilk5": true,
-    "sure": "15:11",
+    "sure": "15:17",
     "sayi": 4,
     "iki": [
      2,
@@ -515,7 +515,7 @@
     "ad": "Deshon Davion Taylor",
     "no": "23",
     "ilk5": true,
-    "sure": "23:15",
+    "sure": "23:21",
     "sayi": 7,
     "iki": [
      1,
@@ -609,7 +609,7 @@
     "ad": "Faik Can Kaşıkçı",
     "no": "8",
     "ilk5": false,
-    "sure": "13:08",
+    "sure": "13:14",
     "sayi": 2,
     "iki": [
      1,
@@ -672,7 +672,7 @@
     "ad": "Nihat Atalan",
     "no": "26",
     "ilk5": false,
-    "sure": "10:48",
+    "sure": "10:54",
     "sayi": 2,
     "iki": [
      1,
@@ -735,7 +735,7 @@
     "ad": "Hüseyin Seviğ",
     "no": "61",
     "ilk5": false,
-    "sure": "7:37",
+    "sure": "7:43",
     "sayi": 0,
     "iki": [
      0,
@@ -2411,6 +2411,60 @@
       "faul": 0,
       "af": 1,
       "pm": 6,
+      "vp": 0
+     },
+     "7": {
+      "sn": 0,
+      "sayi": 0,
+      "iki": [
+       0,
+       0
+      ],
+      "uc": [
+       0,
+       0
+      ],
+      "sa": [
+       0,
+       0
+      ],
+      "hr": 0,
+      "sr": 0,
+      "rib": 0,
+      "ast": 0,
+      "tc": 0,
+      "blk": 0,
+      "tk": 0,
+      "faul": 0,
+      "af": 0,
+      "pm": 0,
+      "vp": 0
+     },
+     "14": {
+      "sn": 0,
+      "sayi": 0,
+      "iki": [
+       0,
+       0
+      ],
+      "uc": [
+       0,
+       0
+      ],
+      "sa": [
+       0,
+       0
+      ],
+      "hr": 0,
+      "sr": 0,
+      "rib": 0,
+      "ast": 0,
+      "tc": 0,
+      "blk": 0,
+      "tk": 0,
+      "faul": 0,
+      "af": 0,
+      "pm": 0,
       "vp": 0
      }
     },
