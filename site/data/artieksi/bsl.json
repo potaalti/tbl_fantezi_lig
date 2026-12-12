@@ -15232,11 +15232,20 @@
     "ulke": "ABD"
    },
    {
+    "id": "144725",
+    "ad": "Onuralp Bitim",
+    "takim": "FENERBAHÇE TARFİN",
+    "pm": 1,
+    "fark": 10,
+    "mac": 1,
+    "ulke": "TÜRKİYE"
+   },
+   {
     "id": "419874",
     "ad": "Berk Can Akın",
     "takim": "BİOTEKNO KÖRFEZ BASKET",
-    "pm": 1,
-    "fark": 1,
+    "pm": 0,
+    "fark": 0,
     "mac": 1,
     "ulke": "TÜRKİYE"
    },
@@ -15244,8 +15253,26 @@
     "id": "778181",
     "ad": "Boo Buie",
     "takim": "BİOTEKNO KÖRFEZ BASKET",
-    "pm": 1,
-    "fark": 1,
+    "pm": 0,
+    "fark": 0,
+    "mac": 1,
+    "ulke": "ABD"
+   },
+   {
+    "id": "573226",
+    "ad": "Briante Weber",
+    "takim": "KARŞIYAKA",
+    "pm": 0,
+    "fark": 0,
+    "mac": 1,
+    "ulke": "ABD"
+   },
+   {
+    "id": "779071",
+    "ad": "Ishmael El-Amin",
+    "takim": "KARŞIYAKA",
+    "pm": 0,
+    "fark": 0,
     "mac": 1,
     "ulke": "ABD"
    },
@@ -15253,8 +15280,8 @@
     "id": "778161",
     "ad": "Johnny Davis",
     "takim": "BİOTEKNO KÖRFEZ BASKET",
-    "pm": 1,
-    "fark": 1,
+    "pm": 0,
+    "fark": 0,
     "mac": 1,
     "ulke": "ABD"
    },
@@ -15262,8 +15289,8 @@
     "id": "609266",
     "ad": "Matt Mitchell",
     "takim": "BİOTEKNO KÖRFEZ BASKET",
-    "pm": 1,
-    "fark": 1,
+    "pm": 0,
+    "fark": 0,
     "mac": 1,
     "ulke": "ABD"
    },
@@ -15271,17 +15298,35 @@
     "id": "778184",
     "ad": "Oscar Cluff",
     "takim": "BİOTEKNO KÖRFEZ BASKET",
-    "pm": 1,
-    "fark": 1,
+    "pm": 0,
+    "fark": 0,
     "mac": 1,
     "ulke": "AVUSTRALYA"
    },
    {
-    "id": "144725",
-    "ad": "Onuralp Bitim",
-    "takim": "FENERBAHÇE TARFİN",
-    "pm": 1,
-    "fark": 10,
+    "id": "500079",
+    "ad": "Rashard Kelly",
+    "takim": "KARŞIYAKA",
+    "pm": 0,
+    "fark": 0,
+    "mac": 1,
+    "ulke": "ABD"
+   },
+   {
+    "id": "609083",
+    "ad": "Steven Enoch",
+    "takim": "KARŞIYAKA",
+    "pm": 0,
+    "fark": 0,
+    "mac": 1,
+    "ulke": "ABD"
+   },
+   {
+    "id": "254789",
+    "ad": "Yavuz Gültekin",
+    "takim": "KARŞIYAKA",
+    "pm": 0,
+    "fark": 0,
     "mac": 1,
     "ulke": "TÜRKİYE"
    },
@@ -15311,51 +15356,6 @@
     "fark": 7,
     "mac": 1,
     "ulke": "ABD"
-   },
-   {
-    "id": "573226",
-    "ad": "Briante Weber",
-    "takim": "KARŞIYAKA",
-    "pm": -1,
-    "fark": -1,
-    "mac": 1,
-    "ulke": "ABD"
-   },
-   {
-    "id": "779071",
-    "ad": "Ishmael El-Amin",
-    "takim": "KARŞIYAKA",
-    "pm": -1,
-    "fark": -1,
-    "mac": 1,
-    "ulke": "ABD"
-   },
-   {
-    "id": "500079",
-    "ad": "Rashard Kelly",
-    "takim": "KARŞIYAKA",
-    "pm": -1,
-    "fark": -1,
-    "mac": 1,
-    "ulke": "ABD"
-   },
-   {
-    "id": "609083",
-    "ad": "Steven Enoch",
-    "takim": "KARŞIYAKA",
-    "pm": -1,
-    "fark": -1,
-    "mac": 1,
-    "ulke": "ABD"
-   },
-   {
-    "id": "254789",
-    "ad": "Yavuz Gültekin",
-    "takim": "KARŞIYAKA",
-    "pm": -1,
-    "fark": -1,
-    "mac": 1,
-    "ulke": "TÜRKİYE"
    },
    {
     "id": "734505",
@@ -15991,6 +15991,15 @@
    "ulke": "SIRBİSTAN"
   },
   {
+   "id": "609083",
+   "ad": "Steven Enoch",
+   "takim": "KARŞIYAKA",
+   "pm": 23,
+   "fark": -11,
+   "mac": 11,
+   "ulke": "ABD"
+  },
+  {
    "id": "389934",
    "ad": "Efe Postel",
    "takim": "TOFAŞ",
@@ -15998,15 +16007,6 @@
    "fark": -43,
    "mac": 11,
    "ulke": "TÜRKİYE"
-  },
-  {
-   "id": "609083",
-   "ad": "Steven Enoch",
-   "takim": "KARŞIYAKA",
-   "pm": 22,
-   "fark": -12,
-   "mac": 11,
-   "ulke": "ABD"
   },
   {
    "id": "778403",
@@ -16198,6 +16198,15 @@
    "ulke": "ABD"
   },
   {
+   "id": "573226",
+   "ad": "Briante Weber",
+   "takim": "KARŞIYAKA",
+   "pm": 12,
+   "fark": -11,
+   "mac": 11,
+   "ulke": "ABD"
+  },
+  {
    "id": "778423",
    "ad": "Mike James",
    "takim": "ANADOLU EFES",
@@ -16214,15 +16223,6 @@
    "fark": -25,
    "mac": 8,
    "ulke": "TÜRKİYE"
-  },
-  {
-   "id": "573226",
-   "ad": "Briante Weber",
-   "takim": "KARŞIYAKA",
-   "pm": 11,
-   "fark": -12,
-   "mac": 11,
-   "ulke": "ABD"
   },
   {
    "id": "410568",
@@ -16279,6 +16279,15 @@
    "ulke": "ABD"
   },
   {
+   "id": "254789",
+   "ad": "Yavuz Gültekin",
+   "takim": "KARŞIYAKA",
+   "pm": 6,
+   "fark": -11,
+   "mac": 11,
+   "ulke": "TÜRKİYE"
+  },
+  {
    "id": "310250",
    "ad": "Yiğit Onan",
    "takim": "ALİAĞA PETKİM SPOR",
@@ -16288,13 +16297,13 @@
    "ulke": "TÜRKİYE"
   },
   {
-   "id": "254789",
-   "ad": "Yavuz Gültekin",
+   "id": "779071",
+   "ad": "Ishmael El-Amin",
    "takim": "KARŞIYAKA",
    "pm": 5,
-   "fark": -12,
+   "fark": -11,
    "mac": 11,
-   "ulke": "TÜRKİYE"
+   "ulke": "ABD"
   },
   {
    "id": "129295",
@@ -16348,15 +16357,6 @@
    "pm": 4,
    "fark": -14,
    "mac": 2,
-   "ulke": "ABD"
-  },
-  {
-   "id": "779071",
-   "ad": "Ishmael El-Amin",
-   "takim": "KARŞIYAKA",
-   "pm": 4,
-   "fark": -12,
-   "mac": 11,
    "ulke": "ABD"
   },
   {
@@ -16639,15 +16639,6 @@
    "ulke": "TÜRKİYE"
   },
   {
-   "id": "419874",
-   "ad": "Berk Can Akın",
-   "takim": "BİOTEKNO KÖRFEZ BASKET",
-   "pm": -3,
-   "fark": -56,
-   "mac": 11,
-   "ulke": "TÜRKİYE"
-  },
-  {
    "id": "227173",
    "ad": "Sadık Kabaca",
    "takim": "TOFAŞ",
@@ -16655,6 +16646,15 @@
    "fark": -43,
    "mac": 11,
    "ulke": "TÜRKİYE"
+  },
+  {
+   "id": "500079",
+   "ad": "Rashard Kelly",
+   "takim": "KARŞIYAKA",
+   "pm": -3,
+   "fark": -11,
+   "mac": 11,
+   "ulke": "ABD"
   },
   {
    "id": "247547",
@@ -16666,13 +16666,13 @@
    "ulke": "TÜRKİYE"
   },
   {
-   "id": "609266",
-   "ad": "Matt Mitchell",
+   "id": "419874",
+   "ad": "Berk Can Akın",
    "takim": "BİOTEKNO KÖRFEZ BASKET",
    "pm": -4,
-   "fark": -56,
+   "fark": -57,
    "mac": 11,
-   "ulke": "ABD"
+   "ulke": "TÜRKİYE"
   },
   {
    "id": "778310",
@@ -16680,15 +16680,6 @@
    "takim": "PİZZABULLS BORDO BANDIRMA",
    "pm": -4,
    "fark": -38,
-   "mac": 11,
-   "ulke": "ABD"
-  },
-  {
-   "id": "500079",
-   "ad": "Rashard Kelly",
-   "takim": "KARŞIYAKA",
-   "pm": -4,
-   "fark": -12,
    "mac": 11,
    "ulke": "ABD"
   },
@@ -16727,6 +16718,15 @@
    "fark": 67,
    "mac": 4,
    "ulke": "TÜRKİYE"
+  },
+  {
+   "id": "609266",
+   "ad": "Matt Mitchell",
+   "takim": "BİOTEKNO KÖRFEZ BASKET",
+   "pm": -5,
+   "fark": -57,
+   "mac": 11,
+   "ulke": "ABD"
   },
   {
    "id": "217226",
@@ -16945,15 +16945,6 @@
    "ulke": "ABD"
   },
   {
-   "id": "778184",
-   "ad": "Oscar Cluff",
-   "takim": "BİOTEKNO KÖRFEZ BASKET",
-   "pm": -14,
-   "fark": -21,
-   "mac": 9,
-   "ulke": "AVUSTRALYA"
-  },
-  {
    "id": "137459",
    "ad": "Burak Can Yıldızlı",
    "takim": "ANADOLU EFES",
@@ -16979,6 +16970,15 @@
    "fark": -50,
    "mac": 9,
    "ulke": "ABD"
+  },
+  {
+   "id": "778184",
+   "ad": "Oscar Cluff",
+   "takim": "BİOTEKNO KÖRFEZ BASKET",
+   "pm": -15,
+   "fark": -22,
+   "mac": 9,
+   "ulke": "AVUSTRALYA"
   },
   {
    "id": "410874",
@@ -17458,15 +17458,6 @@
    "ulke": "TÜRKİYE"
   },
   {
-   "id": "778161",
-   "ad": "Johnny Davis",
-   "takim": "BİOTEKNO KÖRFEZ BASKET",
-   "pm": -40,
-   "fark": -50,
-   "mac": 10,
-   "ulke": "ABD"
-  },
-  {
    "id": "779010",
    "ad": "Victor Bailey Jr.",
    "takim": "YUKATEL DENİZLİ BASKET",
@@ -17494,21 +17485,21 @@
    "ulke": "ABD"
   },
   {
+   "id": "778161",
+   "ad": "Johnny Davis",
+   "takim": "BİOTEKNO KÖRFEZ BASKET",
+   "pm": -41,
+   "fark": -51,
+   "mac": 10,
+   "ulke": "ABD"
+  },
+  {
    "id": "736069",
    "ad": "Tre'shawn Thurman",
    "takim": "TOFAŞ",
    "pm": -43,
    "fark": -44,
    "mac": 10,
-   "ulke": "ABD"
-  },
-  {
-   "id": "778181",
-   "ad": "Boo Buie",
-   "takim": "BİOTEKNO KÖRFEZ BASKET",
-   "pm": -44,
-   "fark": -56,
-   "mac": 11,
    "ulke": "ABD"
   },
   {
@@ -17527,6 +17518,15 @@
    "pm": -44,
    "fark": -49,
    "mac": 10,
+   "ulke": "ABD"
+  },
+  {
+   "id": "778181",
+   "ad": "Boo Buie",
+   "takim": "BİOTEKNO KÖRFEZ BASKET",
+   "pm": -45,
+   "fark": -57,
+   "mac": 11,
    "ulke": "ABD"
   },
   {
