@@ -33,19 +33,13 @@
    "lig": "tbl",
    "hafta": 15,
    "tarih": "2026-12-12T17:00:00",
-   "durum": "canli",
+   "durum": "bitti",
    "ev": "GAZİANTEP BASKETBOL",
    "dep": "KİPAŞ K.B.B.",
    "evSkor": "78",
    "depSkor": "61",
    "salon": "Kamil Ocak Spor Salonu",
-   "yayin": "HT SPOR",
-   "canliDurum": {
-    "periyot": 4,
-    "saat": "00:00",
-    "uzatma": false,
-    "hucum": null
-   }
+   "yayin": "HT SPOR"
   },
   {
    "id": 346025,
@@ -55,15 +49,15 @@
    "durum": "canli",
    "ev": "BÜYÜKÇEKMECE BASKETBOL",
    "dep": "YALOVA HAREM SPOR",
-   "evSkor": "34",
+   "evSkor": "37",
    "depSkor": "46",
    "salon": "Gazanfer Bilge Spor Salonu",
    "yayin": "Youtube / TBF TV",
    "canliDurum": {
     "periyot": 3,
-    "saat": "05:03",
+    "saat": "04:42",
     "uzatma": false,
-    "hucum": "ev"
+    "hucum": "dep"
    }
   },
   {
@@ -74,13 +68,13 @@
    "durum": "canli",
    "ev": "MKE ANKARAGÜCÜ",
    "dep": "KEÇİÖREN BELEDİYESİ BAĞLUM",
-   "evSkor": "44",
+   "evSkor": "47",
    "depSkor": "52",
    "salon": "Mamak Belediyesi Hidayet Türkoğlu Spor Salonu",
    "yayin": "Youtube / TBF TV",
    "canliDurum": {
     "periyot": 3,
-    "saat": "07:33",
+    "saat": "06:43",
     "uzatma": false,
     "hucum": "ev"
    }
@@ -99,9 +93,9 @@
    "yayin": "Youtube / TBF TV",
    "canliDurum": {
     "periyot": 3,
-    "saat": "04:35",
+    "saat": "04:09",
     "uzatma": false,
-    "hucum": "dep"
+    "hucum": "ev"
    }
   },
   {
