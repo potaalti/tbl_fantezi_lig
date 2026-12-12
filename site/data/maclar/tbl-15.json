@@ -10,15 +10,15 @@
    "durum": "canli",
    "ev": "iLab BASKETBOL",
    "dep": "TED ANKARA KOLEJLİLER",
-   "evSkor": "33",
+   "evSkor": "35",
    "depSkor": "34",
    "salon": "Beşiktaş Akatlar Spor Kompleksi",
    "yayin": "Youtube / TBF TV",
    "canliDurum": {
     "periyot": 3,
-    "saat": "09:04",
+    "saat": "08:52",
     "uzatma": false,
-    "hucum": null
+    "hucum": "dep"
    }
   },
   {
@@ -26,13 +26,19 @@
    "lig": "tbl",
    "hafta": 15,
    "tarih": "2026-12-12T16:30:00",
-   "durum": "oynanmadi",
+   "durum": "canli",
    "ev": "GÖZTEPE ISONEM",
    "dep": "MERSİN SPOR",
-   "evSkor": null,
-   "depSkor": null,
+   "evSkor": "0",
+   "depSkor": "0",
    "salon": "Altındağ Atatürk Spor Kompleksi",
-   "yayin": "Youtube / TBF TV"
+   "yayin": "Youtube / TBF TV",
+   "canliDurum": {
+    "periyot": 1,
+    "saat": "09:59",
+    "uzatma": false,
+    "hucum": "ev"
+   }
   },
   {
    "id": 346027,
