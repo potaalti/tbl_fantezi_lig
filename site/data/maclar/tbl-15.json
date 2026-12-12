@@ -42,7 +42,7 @@
    "durum": "canli",
    "ev": "GAZİANTEP BASKETBOL",
    "dep": "KİPAŞ K.B.B.",
-   "evSkor": "49",
+   "evSkor": "50",
    "depSkor": "30",
    "salon": "Kamil Ocak Spor Salonu",
    "yayin": "HT SPOR",
@@ -66,8 +66,8 @@
    "salon": "Mamak Belediyesi Hidayet Türkoğlu Spor Salonu",
    "yayin": "Youtube / TBF TV",
    "canliDurum": {
-    "periyot": 1,
-    "saat": "00:00",
+    "periyot": 2,
+    "saat": "10:00",
     "uzatma": false,
     "hucum": null
    }
@@ -80,15 +80,15 @@
    "durum": "canli",
    "ev": "OGM ORMANSPOR",
    "dep": "CEDİ OSMAN BASKETBOL",
-   "evSkor": "25",
-   "depSkor": "10",
+   "evSkor": "28",
+   "depSkor": "13",
    "salon": "M. Sait Zarifoğlu Spor Salonu",
    "yayin": "Youtube / TBF TV",
    "canliDurum": {
     "periyot": 2,
-    "saat": "10:00",
+    "saat": "09:16",
     "uzatma": false,
-    "hucum": null
+    "hucum": "dep"
    }
   },
   {
@@ -105,9 +105,9 @@
    "yayin": "Youtube / TBF TV",
    "canliDurum": {
     "periyot": 2,
-    "saat": "10:00",
+    "saat": "09:23",
     "uzatma": false,
-    "hucum": null
+    "hucum": "ev"
    }
   },
   {
