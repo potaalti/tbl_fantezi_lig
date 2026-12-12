@@ -126,6 +126,9 @@ def mac_verisi(uc, onek, mac_id, bitti):
     veri = api(f"/Match/{uc}?matchId={mac_id}")
     # TBF maçı "bitti" yapıp istatistikleri birkaç dakika geç yayınlayabiliyor: boş veriyi saklama
     dolu = (veri or {}).get("homeTopFive") or (veri or {}).get("homeTeamScore")
+    # Bir takımı boş olan istatistik de saklanmaz (TBF düzeltirse sonraki çalışmada gelir; o zamana kadar FIBA'dan, bos_taraflar)
+    if onek == "mac" and bos_taraflar(veri):
+        dolu = False
     if bitti and dolu:
         json_yaz(cache_yol, veri)
     return veri
@@ -495,6 +498,40 @@ def mac_saatinde(m):
     return baslama - timedelta(minutes=10) <= simdi <= baslama + MAC_PENCERESI
 
 
+def bos_taraflar(stat):
+    """TBF'nin bir takımı boş verdiği biten maçlar (2026-12-12 iLab–TED: TED'in ilk beşi yok, 13 oyuncunun hepsi 0 dakika,
+    oyuncular da maçtakiler değil): oyuncusu olup ilk beşi olmayan ya da hiç süre yazılmamış taraflar ('home'/'away')."""
+    bos = []
+    for on in ("home", "away"):
+        ilk5, yedek = (stat or {}).get(f"{on}TopFive") or [], (stat or {}).get(f"{on}BenchPlayers") or []
+        if (ilk5 or yedek) and (not ilk5 or not any(saniye(o.get("minutesPlayed")) for o in ilk5 + yedek)):
+            bos.append(on)
+    return bos
+
+
+def bos_tarafi_fibadan(stat, ozet, m, mac, rehber):
+    """Biten maçta TBF'nin boş verdiği takım FIBA LiveStats'ten doldurulur (oyuncular TBF kimliğiyle eşleşir, fiba_istatistik)."""
+    bos = bos_taraflar(stat)
+    if not bos or mac["durum"] != "bitti" or not m.get("genuisId"):
+        return
+    yol = CACHE / f"fiba-{m['genuisId']}.json"
+    d = json.loads(yol.read_text(encoding="utf-8")) if yol.exists() else fiba_canli(m["genuisId"])
+    if not d or not d.get("tm") or not fiba_takimlari_tutuyor(d, mac):
+        print(f"  {mac['id']}: TBF'de {', '.join(bos)} boş, FIBA verisi de yok")
+        return
+    if not yol.exists() and any(e.get("actionType") == "game" and e.get("subType") == "end" for e in d.get("pbp") or []):
+        json_yaz(yol, d)
+    fstat, fozet, _ = fiba_istatistik(d, {"ev": mac["ev"], "dep": mac["dep"]}, rehber)
+    for on in bos:
+        for k in ("TopFive", "BenchPlayers", "TeamStats"):
+            stat[f"{on}{k}"] = fstat.get(f"{on}{k}")
+        for o in stat[f"{on}TopFive"] + stat[f"{on}BenchPlayers"]:
+            o.pop("onCourt", None)
+        if ozet is not None and not ozet.get(f"{on}TeamScore"):
+            ozet[f"{on}TeamScore"] = fozet.get(f"{on}TeamScore")
+    print(f"  {mac['id']}: TBF'de boş olan {', '.join(bos)} FIBA'dan dolduruldu")
+
+
 def mac_istatistik(mac_id, bitti):
     return mac_verisi("mac-istatistik", "mac", mac_id, bitti)
 
@@ -788,6 +825,7 @@ def bsl_guncelle(yenile):
             else:
                 bitti = mac["durum"] == "bitti"
                 stat, ozet = mac_istatistik(mac["id"], bitti), mac_ozet(mac["id"], bitti)
+                bos_tarafi_fibadan(stat, ozet, m, mac, oyuncular)
                 donem_ekle(stat, m, mac, hafta)
             json_yaz(SITE_DATA / "mac" / f"{mac['id']}.json", kutu_skor(mac, stat, ozet))
             for liste, taraf in STAT_LISTELERI:
@@ -883,6 +921,7 @@ def main():
             else:
                 stat = mac_istatistik(m["matchId"], durum == "bitti")
                 ozet = mac_ozet(m["matchId"], durum == "bitti")
+                bos_tarafi_fibadan(stat, ozet, m, mac, rehber)
                 donem_ekle(stat, m, mac, hafta)
             json_yaz(SITE_DATA / "mac" / f"{m['matchId']}.json", kutu_skor(mac, stat, ozet))
             for liste, taraf in STAT_LISTELERI:
