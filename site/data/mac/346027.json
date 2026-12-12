@@ -106,7 +106,7 @@
     "ad": "Alp Karahan",
     "no": "33",
     "ilk5": true,
-    "sure": "10:00",
+    "sure": "10:01",
     "sayi": 8,
     "iki": [
      1,
@@ -138,7 +138,7 @@
     "ad": "Mert Celep",
     "no": "35",
     "ilk5": true,
-    "sure": "6:47",
+    "sure": "6:48",
     "sayi": 2,
     "iki": [
      1,
@@ -170,7 +170,7 @@
     "ad": "Sarp Coşkun",
     "no": "0",
     "ilk5": false,
-    "sure": "5:14",
+    "sure": "5:15",
     "sayi": 0,
     "iki": [
      0,
@@ -202,7 +202,7 @@
     "ad": "Erdem İlter",
     "no": "5",
     "ilk5": false,
-    "sure": "2:58",
+    "sure": "2:59",
     "sayi": 2,
     "iki": [
      1,
@@ -296,7 +296,7 @@
     "ad": "Kruize Pinkins",
     "no": "12",
     "ilk5": false,
-    "sure": "6:01",
+    "sure": "6:02",
     "sayi": 0,
     "iki": [
      0,
@@ -387,7 +387,8 @@
    }
   ],
   "ceyrekler": [
-   12
+   12,
+   0
   ],
   "takim": {
    "hr": 0,
@@ -543,7 +544,7 @@
     "ad": "Ike Nweke",
     "no": "15",
     "ilk5": true,
-    "sure": "8:21",
+    "sure": "8:22",
     "sayi": 4,
     "iki": [
      2,
@@ -575,7 +576,7 @@
     "ad": "Karahan Efeoğlu",
     "no": "1",
     "ilk5": false,
-    "sure": "3:44",
+    "sure": "3:45",
     "sayi": 2,
     "iki": [
      1,
@@ -607,7 +608,7 @@
     "ad": "Boran Güler",
     "no": "2",
     "ilk5": false,
-    "sure": "3:44",
+    "sure": "3:45",
     "sayi": 0,
     "iki": [
      0,
@@ -639,7 +640,7 @@
     "ad": "Kaya Bayram",
     "no": "5",
     "ilk5": false,
-    "sure": "0:31",
+    "sure": "0:32",
     "sayi": 0,
     "iki": [
      0,
@@ -671,7 +672,7 @@
     "ad": "Baran Avşar",
     "no": "8",
     "ilk5": false,
-    "sure": "3:44",
+    "sure": "3:45",
     "sayi": 0,
     "iki": [
      0,
@@ -793,7 +794,8 @@
    }
   ],
   "ceyrekler": [
-   19
+   19,
+   0
   ],
   "takim": {
    "hr": 0,
@@ -810,7 +812,7 @@
    "benc": 2,
    "fark": 10,
    "seri": 6,
-   "lider": 511,
+   "lider": 512,
    "degisim": 0,
    "esitlik": 0
   },
@@ -821,8 +823,8 @@
  "salon": "Kamil Ocak Spor Salonu",
  "yayin": "HT SPOR",
  "canliDurum": {
-  "periyot": 1,
-  "saat": "00:00",
+  "periyot": 2,
+  "saat": "10:00",
   "uzatma": false,
   "hucum": null
  },
@@ -1392,6 +1394,58 @@
  ],
  "donemIleri": {
   "1": {
+   "ev": {
+    "tks": 7,
+    "hh": 7,
+    "is": 2,
+    "ba": 6,
+    "benc": 2,
+    "fark": 0,
+    "seri": 4,
+    "lider": 0,
+    "degisim": 0,
+    "esitlik": 0
+   },
+   "dep": {
+    "tks": 3,
+    "hh": 5,
+    "is": 3,
+    "ba": 10,
+    "benc": 2,
+    "fark": 10,
+    "seri": 6,
+    "lider": 511,
+    "degisim": 0,
+    "esitlik": 0
+   }
+  },
+  "2": {
+   "ev": {
+    "tks": 0,
+    "hh": 0,
+    "is": 0,
+    "ba": 0,
+    "benc": 0,
+    "fark": 0,
+    "seri": 0,
+    "lider": 0,
+    "degisim": 0,
+    "esitlik": 0
+   },
+   "dep": {
+    "tks": 0,
+    "hh": 0,
+    "is": 0,
+    "ba": 0,
+    "benc": 0,
+    "fark": 0,
+    "seri": 0,
+    "lider": 0,
+    "degisim": 0,
+    "esitlik": 0
+   }
+  },
+  "Y1": {
    "ev": {
     "tks": 7,
     "hh": 7,
