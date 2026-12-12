@@ -7,19 +7,13 @@
    "lig": "tbl",
    "hafta": 15,
    "tarih": "2026-12-12T15:30:00",
-   "durum": "canli",
+   "durum": "bitti",
    "ev": "iLab BASKETBOL",
    "dep": "TED ANKARA KOLEJLİLER",
    "evSkor": "80",
    "depSkor": "75",
    "salon": "Beşiktaş Akatlar Spor Kompleksi",
-   "yayin": "Youtube / TBF TV",
-   "canliDurum": {
-    "periyot": 4,
-    "saat": "00:00",
-    "uzatma": false,
-    "hucum": null
-   }
+   "yayin": "Youtube / TBF TV"
   },
   {
    "id": 346024,
@@ -54,9 +48,9 @@
    "yayin": "HT SPOR",
    "canliDurum": {
     "periyot": 2,
-    "saat": "09:24",
+    "saat": "09:03",
     "uzatma": false,
-    "hucum": "dep"
+    "hucum": "ev"
    }
   },
   {
