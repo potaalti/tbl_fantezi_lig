@@ -152,44 +152,6 @@
   "il": "ANKARA"
  },
  {
-  "matchId": 346031,
-  "activityName": "TBL 2026-2027",
-  "activityId": 22215,
-  "activityDisplayName": "Türkiye Sigorta Türkiye Basketbol Ligi",
-  "activityCode": "tbl",
-  "seasonId": 174,
-  "season": "2026-2027",
-  "matchDate": "2026-12-12T18:00:00",
-  "matchDateOnly": "2026-12-12",
-  "matchTime": "18:00",
-  "week": "15. Hafta",
-  "halfValue": "1",
-  "homeTeam": {
-   "id": 266063,
-   "name": "OGM ORMANSPOR",
-   "logoUrl": "https://tbf.org.tr/res/333682-188_120-7947d81f-b5fc-4d18-9a46-742217698f49.png",
-   "score": "",
-   "isHome": true
-  },
-  "awayTeam": {
-   "id": 266064,
-   "name": "CEDİ OSMAN BASKETBOL",
-   "logoUrl": "https://tbf.org.tr/res/f5c9d80a-64ab-4eca-a08b-b433227215f9_IMG_4722copy.png",
-   "score": "",
-   "isHome": false
-  },
-  "youtubeLink": "https://www.youtube.com/watch?v=Uv5FvnvYWBQ",
-  "broadcastChannel": "Youtube / TBF TV",
-  "isFavorite": false,
-  "cinsiyet": "Erkek",
-  "matchStatusId": 4,
-  "salonAdi": "M. Sait Zarifoğlu Spor Salonu",
-  "matchCode": "2EA5844",
-  "genuisId": "2963927",
-  "hasUzatma": false,
-  "il": "ANKARA"
- },
- {
   "matchId": 346025,
   "activityName": "TBL 2026-2027",
   "activityId": 22215,
@@ -226,6 +188,44 @@
   "genuisId": "2963925",
   "hasUzatma": false,
   "il": "İSTANBUL"
+ },
+ {
+  "matchId": 346031,
+  "activityName": "TBL 2026-2027",
+  "activityId": 22215,
+  "activityDisplayName": "Türkiye Sigorta Türkiye Basketbol Ligi",
+  "activityCode": "tbl",
+  "seasonId": 174,
+  "season": "2026-2027",
+  "matchDate": "2026-12-12T18:00:00",
+  "matchDateOnly": "2026-12-12",
+  "matchTime": "18:00",
+  "week": "15. Hafta",
+  "halfValue": "1",
+  "homeTeam": {
+   "id": 266063,
+   "name": "OGM ORMANSPOR",
+   "logoUrl": "https://tbf.org.tr/res/333682-188_120-7947d81f-b5fc-4d18-9a46-742217698f49.png",
+   "score": "89",
+   "isHome": true
+  },
+  "awayTeam": {
+   "id": 266064,
+   "name": "CEDİ OSMAN BASKETBOL",
+   "logoUrl": "https://tbf.org.tr/res/f5c9d80a-64ab-4eca-a08b-b433227215f9_IMG_4722copy.png",
+   "score": "70",
+   "isHome": false
+  },
+  "youtubeLink": "https://www.youtube.com/watch?v=Uv5FvnvYWBQ",
+  "broadcastChannel": "Youtube / TBF TV",
+  "isFavorite": false,
+  "cinsiyet": "Erkek",
+  "matchStatusId": 1,
+  "salonAdi": "M. Sait Zarifoğlu Spor Salonu",
+  "matchCode": "2EA5844",
+  "genuisId": "2963927",
+  "hasUzatma": false,
+  "il": "ANKARA"
  },
  {
   "matchId": 346029,
