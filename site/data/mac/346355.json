@@ -13,7 +13,7 @@
     "ad": "Jerome Robinson Jr.",
     "no": "1",
     "ilk5": true,
-    "sure": "12:35",
+    "sure": "12:38",
     "sayi": 2,
     "iki": [
      1,
@@ -45,7 +45,7 @@
     "ad": "Şehmus Hazer",
     "no": "2",
     "ilk5": true,
-    "sure": "17:17",
+    "sure": "17:20",
     "sayi": 9,
     "iki": [
      3,
@@ -108,7 +108,7 @@
     "ad": "Chimezie Metu",
     "no": "10",
     "ilk5": true,
-    "sure": "18:53",
+    "sure": "18:56",
     "sayi": 2,
     "iki": [
      1,
@@ -171,7 +171,7 @@
     "ad": "Berkan Durmaz",
     "no": "3",
     "ilk5": false,
-    "sure": "10:45",
+    "sure": "10:48",
     "sayi": 3,
     "iki": [
      1,
@@ -358,7 +358,7 @@
     "ad": "Kj Simpson",
     "no": "25",
     "ilk5": false,
-    "sure": "14:09",
+    "sure": "14:12",
     "sayi": 6,
     "iki": [
      3,
@@ -445,15 +445,14 @@
     "faul": 3,
     "af": 1,
     "pm": "18",
-    "vp": 7,
-    "sahada": true
+    "vp": 7
    },
    {
     "id": "736126",
     "ad": "Jordan Loyd",
     "no": "3",
     "ilk5": true,
-    "sure": "18:51",
+    "sure": "18:54",
     "sayi": 6,
     "iki": [
      0,
@@ -485,7 +484,7 @@
     "ad": "Dario Saric",
     "no": "5",
     "ilk5": true,
-    "sure": "17:12",
+    "sure": "17:15",
     "sayi": 13,
     "iki": [
      3,
@@ -579,7 +578,7 @@
     "ad": "Santi Yusta",
     "no": "4",
     "ilk5": false,
-    "sure": "9:19",
+    "sure": "9:22",
     "sayi": 0,
     "iki": [
      0,
@@ -603,7 +602,8 @@
     "faul": 2,
     "af": 1,
     "pm": "4",
-    "vp": 3
+    "vp": 3,
+    "sahada": true
    },
    {
     "id": "509422",
@@ -734,7 +734,7 @@
     "ad": "Matthew Strazel",
     "no": "32",
     "ilk5": false,
-    "sure": "7:17",
+    "sure": "7:20",
     "sayi": 4,
     "iki": [
      2,
@@ -766,7 +766,7 @@
     "ad": "Erkan Yılmaz",
     "no": "33",
     "ilk5": false,
-    "sure": "8:43",
+    "sure": "8:46",
     "sayi": 4,
     "iki": [
      2,
@@ -814,7 +814,7 @@
    "benc": 10,
    "fark": 24,
    "seri": 13,
-   "lider": 1430,
+   "lider": 1433,
    "degisim": 0,
    "esitlik": 0
   },
@@ -826,7 +826,7 @@
  "yayin": "beINSports",
  "canliDurum": {
   "periyot": 3,
-  "saat": "05:59",
+  "saat": "05:56",
   "uzatma": false,
   "hucum": "dep"
  },
@@ -2454,6 +2454,33 @@
       "af": 0,
       "pm": -2,
       "vp": -1
+     },
+     "4": {
+      "sn": 0,
+      "sayi": 0,
+      "iki": [
+       0,
+       0
+      ],
+      "uc": [
+       0,
+       0
+      ],
+      "sa": [
+       0,
+       0
+      ],
+      "hr": 0,
+      "sr": 0,
+      "rib": 0,
+      "ast": 0,
+      "tc": 0,
+      "blk": 0,
+      "tk": 0,
+      "faul": 0,
+      "af": 0,
+      "pm": 0,
+      "vp": 0
      }
     },
     "takim": {
