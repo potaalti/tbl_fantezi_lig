@@ -9,15 +9,15 @@
    "durum": "canli",
    "ev": "iLab BASKETBOL",
    "dep": "TED ANKARA KOLEJLİLER",
-   "evSkor": "48",
+   "evSkor": "50",
    "depSkor": "47",
    "salon": "Beşiktaş Akatlar Spor Kompleksi",
    "yayin": "Youtube / TBF TV",
    "canliDurum": {
     "periyot": 3,
-    "saat": "02:55",
+    "saat": "02:33",
     "uzatma": false,
-    "hucum": "ev"
+    "hucum": "dep"
    }
   },
   {
@@ -34,9 +34,9 @@
    "yayin": "Youtube / TBF TV",
    "canliDurum": {
     "periyot": 1,
-    "saat": "02:03",
+    "saat": "01:53",
     "uzatma": false,
-    "hucum": null
+    "hucum": "ev"
    }
   },
   {
@@ -123,7 +123,7 @@
    "ad": "Eray Akyüz",
    "takim": "iLab BASKETBOL",
    "vp": 22,
-   "saniye": 1272,
+   "saniye": 1307,
    "maclar": [
     346028
    ],
@@ -150,7 +150,7 @@
    "ad": "Batuhan Acar",
    "takim": "iLab BASKETBOL",
    "vp": 7,
-   "saniye": 823,
+   "saniye": 858,
    "maclar": [
     346028
    ],
@@ -177,7 +177,7 @@
    "ad": "Koralp Türk",
    "takim": "iLab BASKETBOL",
    "vp": 4,
-   "saniye": 1252,
+   "saniye": 1287,
    "maclar": [
     346028
    ],
@@ -203,12 +203,12 @@
   "776565": {
    "ad": "Jeremiah Lamonure Tilmon Jr",
    "takim": "iLab BASKETBOL",
-   "vp": 5,
-   "saniye": 870,
+   "vp": 7,
+   "saniye": 905,
    "maclar": [
     346028
    ],
-   "sayi": 4,
+   "sayi": 6,
    "rib": 3,
    "ast": 1,
    "tc": 0,
@@ -219,8 +219,8 @@
     0
    ],
    "sah": [
-    2,
-    5
+    3,
+    6
    ],
    "sa": [
     0,
@@ -258,7 +258,7 @@
    "ad": "Meriç Kuntker",
    "takim": "iLab BASKETBOL",
    "vp": 1,
-   "saniye": 609,
+   "saniye": 644,
    "maclar": [
     346028
    ],
@@ -447,7 +447,7 @@
    "ad": "Kyle Robert Cardacı",
    "takim": "TED ANKARA KOLEJLİLER",
    "vp": 5,
-   "saniye": 1329,
+   "saniye": 1364,
    "maclar": [
     346028
    ],
@@ -555,7 +555,7 @@
    "ad": "Berkay Genç",
    "takim": "TED ANKARA KOLEJLİLER",
    "vp": 15,
-   "saniye": 1625,
+   "saniye": 1660,
    "maclar": [
     346028
    ],
@@ -609,7 +609,7 @@
    "ad": "Caner Ercan",
    "takim": "TED ANKARA KOLEJLİLER",
    "vp": -3,
-   "saniye": 454,
+   "saniye": 489,
    "maclar": [
     346028
    ],
@@ -690,7 +690,7 @@
    "ad": "Burak Erol",
    "takim": "TED ANKARA KOLEJLİLER",
    "vp": 11,
-   "saniye": 1076,
+   "saniye": 1110,
    "maclar": [
     346028
    ],
@@ -717,7 +717,7 @@
    "ad": "Ege Yaşar",
    "takim": "TED ANKARA KOLEJLİLER",
    "vp": 1,
-   "saniye": 321,
+   "saniye": 356,
    "maclar": [
     346028
    ],
@@ -771,7 +771,7 @@
    "ad": "Deandre Pinckney",
    "takim": "GÖZTEPE ISONEM",
    "vp": 12,
-   "saniye": 476,
+   "saniye": 487,
    "maclar": [
     346024
    ],
@@ -798,7 +798,7 @@
    "ad": "Emir Arda Sivas",
    "takim": "GÖZTEPE ISONEM",
    "vp": 9,
-   "saniye": 476,
+   "saniye": 487,
    "maclar": [
     346024
    ],
@@ -986,8 +986,8 @@
   "132341": {
    "ad": "Kaan Sarıaslan",
    "takim": "GÖZTEPE ISONEM",
-   "vp": -1,
-   "saniye": 145,
+   "vp": -2,
+   "saniye": 156,
    "maclar": [
     346024
    ],
@@ -999,11 +999,11 @@
    "tk": 1,
    "uc": [
     0,
-    0
+    1
    ],
    "sah": [
     0,
-    0
+    1
    ],
    "sa": [
     0,
@@ -1041,7 +1041,7 @@
    "ad": "Deniz Savut",
    "takim": "GÖZTEPE ISONEM",
    "vp": 1,
-   "saniye": 88,
+   "saniye": 99,
    "maclar": [
     346024
    ],
@@ -1067,13 +1067,13 @@
   "287583": {
    "ad": "Eray Büyükcangaz",
    "takim": "GÖZTEPE ISONEM",
-   "vp": 0,
-   "saniye": 88,
+   "vp": 1,
+   "saniye": 99,
    "maclar": [
     346024
    ],
    "sayi": 0,
-   "rib": 0,
+   "rib": 1,
    "ast": 0,
    "tc": 0,
    "blk": 0,
@@ -1095,12 +1095,12 @@
    "ad": "Turan Altunbaş",
    "takim": "MERSİN SPOR",
    "vp": -2,
-   "saniye": 298,
+   "saniye": 309,
    "maclar": [
     346024
    ],
    "sayi": 0,
-   "rib": 0,
+   "rib": 1,
    "ast": 0,
    "tc": 0,
    "blk": 0,
@@ -1111,7 +1111,7 @@
    ],
    "sah": [
     0,
-    1
+    2
    ],
    "sa": [
     0,
@@ -1257,7 +1257,7 @@
    "ad": "Faik Can Kaşıkçı",
    "takim": "MERSİN SPOR",
    "vp": 3,
-   "saniye": 183,
+   "saniye": 194,
    "maclar": [
     346024
    ],
@@ -1311,7 +1311,7 @@
    "ad": "Nihat Atalan",
    "takim": "MERSİN SPOR",
    "vp": 0,
-   "saniye": 88,
+   "saniye": 99,
    "maclar": [
     346024
    ],
@@ -1338,7 +1338,7 @@
    "ad": "Emmanuel Ayok Akot",
    "takim": "MERSİN SPOR",
    "vp": -2,
-   "saniye": 266,
+   "saniye": 277,
    "maclar": [
     346024
    ],
@@ -1392,7 +1392,7 @@
    "ad": "Kutay Odabaşı",
    "takim": "MERSİN SPOR",
    "vp": 4,
-   "saniye": 266,
+   "saniye": 277,
    "maclar": [
     346024
    ],
