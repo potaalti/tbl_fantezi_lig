@@ -10,14 +10,14 @@
    "ev": "iLab BASKETBOL",
    "dep": "TED ANKARA KOLEJLİLER",
    "evSkor": "77",
-   "depSkor": "74",
+   "depSkor": "75",
    "salon": "Beşiktaş Akatlar Spor Kompleksi",
    "yayin": "Youtube / TBF TV",
    "canliDurum": {
     "periyot": 4,
     "saat": "01:20",
     "uzatma": false,
-    "hucum": "dep"
+    "hucum": "ev"
    }
   },
   {
@@ -28,15 +28,15 @@
    "durum": "canli",
    "ev": "GÖZTEPE ISONEM",
    "dep": "MERSİN SPOR",
-   "evSkor": "43",
+   "evSkor": "46",
    "depSkor": "26",
    "salon": "Altındağ Atatürk Spor Kompleksi",
    "yayin": "Youtube / TBF TV",
    "canliDurum": {
     "periyot": 2,
-    "saat": "01:14",
+    "saat": "01:02",
     "uzatma": false,
-    "hucum": "ev"
+    "hucum": "dep"
    }
   },
   {
@@ -48,14 +48,14 @@
    "ev": "GAZİANTEP BASKETBOL",
    "dep": "KİPAŞ K.B.B.",
    "evSkor": "5",
-   "depSkor": "13",
+   "depSkor": "14",
    "salon": "Kamil Ocak Spor Salonu",
    "yayin": "HT SPOR",
    "canliDurum": {
     "periyot": 1,
     "saat": "02:58",
     "uzatma": false,
-    "hucum": "dep"
+    "hucum": "ev"
    }
   },
   {
@@ -560,12 +560,12 @@
   "248386": {
    "ad": "Berkay Genç",
    "takim": "TED ANKARA KOLEJLİLER",
-   "vp": 18,
+   "vp": 19,
    "saniye": 2325,
    "maclar": [
     346028
    ],
-   "sayi": 9,
+   "sayi": 10,
    "rib": 12,
    "ast": 4,
    "tc": 0,
@@ -580,8 +580,8 @@
     7
    ],
    "sa": [
-    3,
-    6
+    4,
+    7
    ]
   },
   "372344": {
@@ -858,7 +858,7 @@
    "ad": "Ahmet Can Duran",
    "takim": "GÖZTEPE ISONEM",
    "vp": 7,
-   "saniye": 780,
+   "saniye": 792,
    "maclar": [
     346024
    ],
@@ -884,24 +884,24 @@
   "790497": {
    "ad": "Tyrese Dy'shawn Hunter",
    "takim": "GÖZTEPE ISONEM",
-   "vp": 7,
-   "saniye": 783,
+   "vp": 10,
+   "saniye": 795,
    "maclar": [
     346024
    ],
-   "sayi": 6,
+   "sayi": 9,
    "rib": 0,
    "ast": 3,
    "tc": 1,
    "blk": 1,
    "tk": 0,
    "uc": [
-    1,
-    2
+    2,
+    3
    ],
    "sah": [
-    1,
-    4
+    2,
+    5
    ],
    "sa": [
     3,
@@ -939,7 +939,7 @@
    "ad": "Murat Can Esen",
    "takim": "GÖZTEPE ISONEM",
    "vp": 2,
-   "saniye": 364,
+   "saniye": 376,
    "maclar": [
     346024
    ],
@@ -993,7 +993,7 @@
    "ad": "Kaan Sarıaslan",
    "takim": "GÖZTEPE ISONEM",
    "vp": 3,
-   "saniye": 667,
+   "saniye": 679,
    "maclar": [
     346024
    ],
@@ -1019,14 +1019,14 @@
   "384273": {
    "ad": "Rijad Aydın",
    "takim": "GÖZTEPE ISONEM",
-   "vp": 1,
-   "saniye": 177,
+   "vp": 2,
+   "saniye": 189,
    "maclar": [
     346024
    ],
    "sayi": 2,
    "rib": 0,
-   "ast": 0,
+   "ast": 1,
    "tc": 0,
    "blk": 0,
    "tk": 0,
@@ -1182,7 +1182,7 @@
    "ad": "Deshon Davion Taylor",
    "takim": "MERSİN SPOR",
    "vp": -3,
-   "saniye": 752,
+   "saniye": 764,
    "maclar": [
     346024
    ],
@@ -1209,7 +1209,7 @@
    "ad": "Gökhan Yazıcıoğlu",
    "takim": "MERSİN SPOR",
    "vp": 3,
-   "saniye": 752,
+   "saniye": 764,
    "maclar": [
     346024
    ],
@@ -1263,7 +1263,7 @@
    "ad": "Faik Can Kaşıkçı",
    "takim": "MERSİN SPOR",
    "vp": 3,
-   "saniye": 531,
+   "saniye": 543,
    "maclar": [
     346024
    ],
@@ -1371,7 +1371,7 @@
    "ad": "Hüseyin Seviğ",
    "takim": "MERSİN SPOR",
    "vp": 1,
-   "saniye": 241,
+   "saniye": 253,
    "maclar": [
     346024
    ],
@@ -1398,7 +1398,7 @@
    "ad": "Kutay Odabaşı",
    "takim": "MERSİN SPOR",
    "vp": 8,
-   "saniye": 539,
+   "saniye": 551,
    "maclar": [
     346024
    ],
@@ -1748,12 +1748,12 @@
   "777125": {
    "ad": "Brandon Jefferson",
    "takim": "KİPAŞ K.B.B.",
-   "vp": 0,
+   "vp": 1,
    "saniye": 422,
    "maclar": [
     346027
    ],
-   "sayi": 0,
+   "sayi": 1,
    "rib": 2,
    "ast": 0,
    "tc": 0,
@@ -1768,8 +1768,8 @@
     1
    ],
    "sa": [
-    0,
-    0
+    1,
+    1
    ]
   },
   "214552": {
