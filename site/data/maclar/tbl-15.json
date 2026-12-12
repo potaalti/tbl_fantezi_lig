@@ -20,19 +20,13 @@
    "lig": "tbl",
    "hafta": 15,
    "tarih": "2026-12-12T16:30:00",
-   "durum": "canli",
+   "durum": "bitti",
    "ev": "GÖZTEPE ISONEM",
    "dep": "MERSİN SPOR",
    "evSkor": "96",
    "depSkor": "70",
    "salon": "Altındağ Atatürk Spor Kompleksi",
-   "yayin": "Youtube / TBF TV",
-   "canliDurum": {
-    "periyot": 4,
-    "saat": "00:00",
-    "uzatma": false,
-    "hucum": null
-   }
+   "yayin": "Youtube / TBF TV"
   },
   {
    "id": 346027,
@@ -43,14 +37,33 @@
    "ev": "GAZİANTEP BASKETBOL",
    "dep": "KİPAŞ K.B.B.",
    "evSkor": "50",
-   "depSkor": "34",
+   "depSkor": "37",
    "salon": "Kamil Ocak Spor Salonu",
    "yayin": "HT SPOR",
    "canliDurum": {
     "periyot": 3,
-    "saat": "04:39",
+    "saat": "04:03",
     "uzatma": false,
     "hucum": "ev"
+   }
+  },
+  {
+   "id": 346025,
+   "lig": "tbl",
+   "hafta": 15,
+   "tarih": "2026-12-12T18:00:00",
+   "durum": "canli",
+   "ev": "BÜYÜKÇEKMECE BASKETBOL",
+   "dep": "YALOVA HAREM SPOR",
+   "evSkor": "26",
+   "depSkor": "22",
+   "salon": "Gazanfer Bilge Spor Salonu",
+   "yayin": "Youtube / TBF TV",
+   "canliDurum": {
+    "periyot": 2,
+    "saat": "08:02",
+    "uzatma": false,
+    "hucum": "dep"
    }
   },
   {
@@ -67,7 +80,7 @@
    "yayin": "Youtube / TBF TV",
    "canliDurum": {
     "periyot": 2,
-    "saat": "09:05",
+    "saat": "08:50",
     "uzatma": false,
     "hucum": "dep"
    }
@@ -80,32 +93,13 @@
    "durum": "canli",
    "ev": "OGM ORMANSPOR",
    "dep": "CEDİ OSMAN BASKETBOL",
-   "evSkor": "30",
+   "evSkor": "32",
    "depSkor": "18",
    "salon": "M. Sait Zarifoğlu Spor Salonu",
    "yayin": "Youtube / TBF TV",
    "canliDurum": {
     "periyot": 2,
-    "saat": "07:53",
-    "uzatma": false,
-    "hucum": "ev"
-   }
-  },
-  {
-   "id": 346025,
-   "lig": "tbl",
-   "hafta": 15,
-   "tarih": "2026-12-12T18:00:00",
-   "durum": "canli",
-   "ev": "BÜYÜKÇEKMECE BASKETBOL",
-   "dep": "YALOVA HAREM SPOR",
-   "evSkor": "23",
-   "depSkor": "20",
-   "salon": "Gazanfer Bilge Spor Salonu",
-   "yayin": "Youtube / TBF TV",
-   "canliDurum": {
-    "periyot": 2,
-    "saat": "08:43",
+    "saat": "07:12",
     "uzatma": false,
     "hucum": "dep"
    }
