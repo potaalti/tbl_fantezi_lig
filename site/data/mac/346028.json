@@ -37,15 +37,14 @@
     "faul": 1,
     "af": 7,
     "pm": "0",
-    "vp": 22,
-    "sahada": true
+    "vp": 22
    },
    {
     "id": "285246",
     "ad": "Batuhan Acar",
     "no": "7",
     "ilk5": true,
-    "sure": "12:53",
+    "sure": "13:10",
     "sayi": 2,
     "iki": [
      1,
@@ -77,7 +76,7 @@
     "ad": "Koralp Türk",
     "no": "21",
     "ilk5": true,
-    "sure": "20:02",
+    "sure": "20:19",
     "sayi": 3,
     "iki": [
      0,
@@ -109,7 +108,7 @@
     "ad": "Jeremiah Lamonure Tilmon Jr",
     "no": "23",
     "ilk5": true,
-    "sure": "13:40",
+    "sure": "13:57",
     "sayi": 4,
     "iki": [
      2,
@@ -141,7 +140,7 @@
     "ad": "Stefan Tyler Moody",
     "no": "42",
     "ilk5": true,
-    "sure": "21:24",
+    "sure": "21:41",
     "sayi": 11,
     "iki": [
      4,
@@ -173,7 +172,7 @@
     "ad": "Meriç Kuntker",
     "no": "0",
     "ilk5": false,
-    "sure": "9:19",
+    "sure": "9:36",
     "sayi": 0,
     "iki": [
      0,
@@ -197,7 +196,8 @@
     "faul": 0,
     "af": 0,
     "pm": "-1",
-    "vp": 1
+    "vp": 1,
+    "sahada": true
    },
    {
     "id": "419692",
@@ -421,7 +421,7 @@
     "ad": "Kyle Robert Cardacı",
     "no": "3",
     "ilk5": true,
-    "sure": "21:19",
+    "sure": "21:36",
     "sayi": 11,
     "iki": [
      2,
@@ -546,7 +546,7 @@
     "ad": "Berkay Genç",
     "no": "18",
     "ilk5": true,
-    "sure": "26:15",
+    "sure": "26:32",
     "sayi": 8,
     "iki": [
      3,
@@ -609,7 +609,7 @@
     "ad": "Caner Ercan",
     "no": "7",
     "ilk5": false,
-    "sure": "6:44",
+    "sure": "7:01",
     "sayi": 0,
     "iki": [
      0,
@@ -641,7 +641,7 @@
     "ad": "Tan Ayyıldız",
     "no": "9",
     "ilk5": false,
-    "sure": "0:35",
+    "sure": "0:52",
     "sayi": 0,
     "iki": [
      0,
@@ -735,7 +735,7 @@
     "ad": "Ege Yaşar",
     "no": "29",
     "ilk5": false,
-    "sure": "4:31",
+    "sure": "4:48",
     "sayi": 0,
     "iki": [
      0,
@@ -814,7 +814,7 @@
    "benc": 14,
    "fark": 7,
    "seri": 8,
-   "lider": 749,
+   "lider": 766,
    "degisim": 15,
    "esitlik": 5
   },
@@ -2397,6 +2397,33 @@
       "faul": 0,
       "af": 0,
       "pm": 2,
+      "vp": 0
+     },
+     "0": {
+      "sn": 0,
+      "sayi": 0,
+      "iki": [
+       0,
+       0
+      ],
+      "uc": [
+       0,
+       0
+      ],
+      "sa": [
+       0,
+       0
+      ],
+      "hr": 0,
+      "sr": 0,
+      "rib": 0,
+      "ast": 0,
+      "tc": 0,
+      "blk": 0,
+      "tk": 0,
+      "faul": 0,
+      "af": 0,
+      "pm": 0,
       "vp": 0
      }
     },
