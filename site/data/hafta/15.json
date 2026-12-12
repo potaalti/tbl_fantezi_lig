@@ -35,15 +35,15 @@
    "durum": "canli",
    "ev": "GAZİANTEP BASKETBOL",
    "dep": "KİPAŞ K.B.B.",
-   "evSkor": "68",
+   "evSkor": "71",
    "depSkor": "59",
    "salon": "Kamil Ocak Spor Salonu",
    "yayin": "HT SPOR",
    "canliDurum": {
     "periyot": 4,
-    "saat": "02:07",
+    "saat": "01:46",
     "uzatma": false,
-    "hucum": "ev"
+    "hucum": "dep"
    }
   },
   {
@@ -54,15 +54,15 @@
    "durum": "canli",
    "ev": "BÜYÜKÇEKMECE BASKETBOL",
    "dep": "YALOVA HAREM SPOR",
-   "evSkor": "30",
+   "evSkor": "32",
    "depSkor": "40",
    "salon": "Gazanfer Bilge Spor Salonu",
    "yayin": "Youtube / TBF TV",
    "canliDurum": {
     "periyot": 3,
-    "saat": "10:00",
+    "saat": "09:37",
     "uzatma": false,
-    "hucum": null
+    "hucum": "dep"
    }
   },
   {
@@ -1457,24 +1457,24 @@
   "153295": {
    "ad": "Ömer Utku Al",
    "takim": "GAZİANTEP BASKETBOL",
-   "vp": 6,
+   "vp": 9,
    "saniye": 1768,
    "maclar": [
     346027
    ],
-   "sayi": 2,
+   "sayi": 5,
    "rib": 3,
    "ast": 5,
    "tc": 1,
    "blk": 0,
    "tk": 0,
    "uc": [
-    0,
-    4
+    1,
+    5
    ],
    "sah": [
-    0,
-    5
+    1,
+    6
    ],
    "sa": [
     2,
@@ -1538,14 +1538,14 @@
   "123649": {
    "ad": "Alp Karahan",
    "takim": "GAZİANTEP BASKETBOL",
-   "vp": 23,
+   "vp": 24,
    "saniye": 2252,
    "maclar": [
     346027
    ],
    "sayi": 18,
    "rib": 4,
-   "ast": 4,
+   "ast": 5,
    "tc": 1,
    "blk": 0,
    "tk": 1,
@@ -1890,7 +1890,7 @@
    "ad": "Ike Nweke",
    "takim": "KİPAŞ K.B.B.",
    "vp": 5,
-   "saniye": 1583,
+   "saniye": 1582,
    "maclar": [
     346027
    ],
@@ -1917,7 +1917,7 @@
    "ad": "Karahan Efeoğlu",
    "takim": "KİPAŞ K.B.B.",
    "vp": 1,
-   "saniye": 900,
+   "saniye": 901,
    "maclar": [
     346027
    ],
@@ -2105,8 +2105,8 @@
   "665900": {
    "ad": "Jordan Barnes",
    "takim": "BÜYÜKÇEKMECE BASKETBOL",
-   "vp": 3,
-   "saniye": 931,
+   "vp": 2,
+   "saniye": 954,
    "maclar": [
     346025
    ],
@@ -2122,7 +2122,7 @@
    ],
    "sah": [
     2,
-    6
+    7
    ],
    "sa": [
     2,
@@ -2160,7 +2160,7 @@
    "ad": "Mustafa Baştürk",
    "takim": "BÜYÜKÇEKMECE BASKETBOL",
    "vp": 1,
-   "saniye": 735,
+   "saniye": 758,
    "maclar": [
     346025
    ],
@@ -2186,14 +2186,14 @@
   "350568": {
    "ad": "Bora Can Işık",
    "takim": "BÜYÜKÇEKMECE BASKETBOL",
-   "vp": 1,
-   "saniye": 701,
+   "vp": 3,
+   "saniye": 724,
    "maclar": [
     346025
    ],
    "sayi": 4,
-   "rib": 2,
-   "ast": 0,
+   "rib": 3,
+   "ast": 1,
    "tc": 0,
    "blk": 0,
    "tk": 2,
@@ -2214,7 +2214,7 @@
    "ad": "Can Uğur Öğüt",
    "takim": "BÜYÜKÇEKMECE BASKETBOL",
    "vp": 6,
-   "saniye": 1016,
+   "saniye": 1039,
    "maclar": [
     346025
    ],
@@ -2294,12 +2294,12 @@
   "229642": {
    "ad": "Gökhan Akkoyun",
    "takim": "BÜYÜKÇEKMECE BASKETBOL",
-   "vp": 4,
-   "saniye": 768,
+   "vp": 6,
+   "saniye": 791,
    "maclar": [
     346025
    ],
-   "sayi": 2,
+   "sayi": 4,
    "rib": 5,
    "ast": 0,
    "tc": 0,
@@ -2310,8 +2310,8 @@
     1
    ],
    "sah": [
-    1,
-    2
+    2,
+    3
    ],
    "sa": [
     0,
@@ -2430,7 +2430,7 @@
    "ad": "Samuel Lee Sessoms",
    "takim": "YALOVA HAREM SPOR",
    "vp": 11,
-   "saniye": 1049,
+   "saniye": 1072,
    "maclar": [
     346025
    ],
@@ -2457,7 +2457,7 @@
    "ad": "Abdoulaye Gueye",
    "takim": "YALOVA HAREM SPOR",
    "vp": 8,
-   "saniye": 729,
+   "saniye": 752,
    "maclar": [
     346025
    ],
@@ -2484,7 +2484,7 @@
    "ad": "Hakan Yapar",
    "takim": "YALOVA HAREM SPOR",
    "vp": 7,
-   "saniye": 811,
+   "saniye": 834,
    "maclar": [
     346025
    ],
@@ -2511,7 +2511,7 @@
    "ad": "Dorukhan Engindeniz",
    "takim": "YALOVA HAREM SPOR",
    "vp": 0,
-   "saniye": 424,
+   "saniye": 446,
    "maclar": [
     346025
    ],
@@ -2538,7 +2538,7 @@
    "ad": "Alihan Deniz Genç",
    "takim": "YALOVA HAREM SPOR",
    "vp": 9,
-   "saniye": 919,
+   "saniye": 941,
    "maclar": [
     346025
    ],
