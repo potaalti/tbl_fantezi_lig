@@ -106,15 +106,15 @@
    "durum": "canli",
    "ev": "FENERBAHÇE GELİŞİM",
    "dep": "DARÜŞŞAFAKA",
-   "evSkor": "21",
+   "evSkor": "24",
    "depSkor": "23",
    "salon": "Fenerbahçe Metro Enerji Spor Salonu",
    "yayin": "HT SPOR",
    "canliDurum": {
     "periyot": 1,
-    "saat": "00:43",
+    "saat": "00:32",
     "uzatma": false,
-    "hucum": null
+    "hucum": "ev"
    }
   }
  ],
@@ -4631,14 +4631,14 @@
   "777243": {
    "ad": "Erik Jamal Pratt",
    "takim": "FENERBAHÇE GELİŞİM",
-   "vp": 4,
-   "saniye": 556,
+   "vp": 5,
+   "saniye": 567,
    "maclar": [
     346026
    ],
    "sayi": 4,
    "rib": 1,
-   "ast": 3,
+   "ast": 4,
    "tc": 0,
    "blk": 0,
    "tk": 2,
@@ -4794,7 +4794,7 @@
    "ad": "Ali Yiğit Yılmaz",
    "takim": "FENERBAHÇE GELİŞİM",
    "vp": 0,
-   "saniye": 61,
+   "saniye": 72,
    "maclar": [
     346026
    ],
@@ -4820,24 +4820,24 @@
   "383785": {
    "ad": "Uğurcan Bulut",
    "takim": "FENERBAHÇE GELİŞİM",
-   "vp": 6,
-   "saniye": 167,
+   "vp": 9,
+   "saniye": 178,
    "maclar": [
     346026
    ],
-   "sayi": 5,
+   "sayi": 8,
    "rib": 0,
    "ast": 0,
    "tc": 0,
    "blk": 1,
    "tk": 0,
    "uc": [
-    1,
-    1
-   ],
-   "sah": [
     2,
     2
+   ],
+   "sah": [
+    3,
+    3
    ],
    "sa": [
     0,
@@ -4875,7 +4875,7 @@
    "ad": "Ata Özbek",
    "takim": "FENERBAHÇE GELİŞİM",
    "vp": 0,
-   "saniye": 250,
+   "saniye": 261,
    "maclar": [
     346026
    ],
@@ -4928,13 +4928,13 @@
   "378297": {
    "ad": "Eren Deniz",
    "takim": "FENERBAHÇE GELİŞİM",
-   "vp": 3,
-   "saniye": 250,
+   "vp": 4,
+   "saniye": 261,
    "maclar": [
     346026
    ],
    "sayi": 0,
-   "rib": 1,
+   "rib": 2,
    "ast": 1,
    "tc": 1,
    "blk": 0,
@@ -4955,8 +4955,8 @@
   "606144": {
    "ad": "Josh Sharkey",
    "takim": "DARÜŞŞAFAKA",
-   "vp": 9,
-   "saniye": 556,
+   "vp": 8,
+   "saniye": 567,
    "maclar": [
     346026
    ],
@@ -4965,7 +4965,7 @@
    "ast": 4,
    "tc": 0,
    "blk": 0,
-   "tk": 1,
+   "tk": 2,
    "uc": [
     1,
     2
@@ -4983,7 +4983,7 @@
    "ad": "Trev Crews",
    "takim": "DARÜŞŞAFAKA",
    "vp": 1,
-   "saniye": 556,
+   "saniye": 567,
    "maclar": [
     346026
    ],
@@ -5117,8 +5117,8 @@
   "286635": {
    "ad": "Ege Eskinazi",
    "takim": "DARÜŞŞAFAKA",
-   "vp": 0,
-   "saniye": 22,
+   "vp": -1,
+   "saniye": 33,
    "maclar": [
     346026
    ],
@@ -5134,7 +5134,7 @@
    ],
    "sah": [
     0,
-    0
+    1
    ],
    "sa": [
     0,
@@ -5172,7 +5172,7 @@
    "ad": "Ahmet Arda Ene",
    "takim": "DARÜŞŞAFAKA",
    "vp": 0,
-   "saniye": 22,
+   "saniye": 33,
    "maclar": [
     346026
    ],
@@ -5199,7 +5199,7 @@
    "ad": "Yiğit Elgün",
    "takim": "DARÜŞŞAFAKA",
    "vp": 0,
-   "saniye": 61,
+   "saniye": 72,
    "maclar": [
     346026
    ],
