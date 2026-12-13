@@ -93,9 +93,9 @@
    "yayin": "Youtube / TBF TV",
    "canliDurum": {
     "periyot": 3,
-    "saat": "01:03",
+    "saat": "00:16",
     "uzatma": false,
-    "hucum": "dep"
+    "hucum": "ev"
    }
   },
   {
@@ -103,13 +103,19 @@
    "lig": "tbl",
    "hafta": 15,
    "tarih": "2026-12-13T16:30:00",
-   "durum": "oynanmadi",
+   "durum": "canli",
    "ev": "FENERBAHÇE GELİŞİM",
    "dep": "DARÜŞŞAFAKA",
-   "evSkor": null,
-   "depSkor": null,
+   "evSkor": "0",
+   "depSkor": "0",
    "salon": "Fenerbahçe Metro Enerji Spor Salonu",
-   "yayin": "HT SPOR"
+   "yayin": "HT SPOR",
+   "canliDurum": {
+    "periyot": 1,
+    "saat": "09:58",
+    "uzatma": false,
+    "hucum": "ev"
+   }
   }
  ],
  "oyuncular": {
@@ -4004,13 +4010,13 @@
   "218578": {
    "ad": "Ömer Yasir Küçük",
    "takim": "KONYA BÜYÜKŞEHİR BELEDİYESİ SPOR",
-   "vp": 27,
-   "saniye": 1682,
+   "vp": 28,
+   "saniye": 1742,
    "maclar": [
     346029
    ],
    "sayi": 15,
-   "rib": 3,
+   "rib": 4,
    "ast": 8,
    "tc": 3,
    "blk": 0,
@@ -4032,7 +4038,7 @@
    "ad": "Yiğit Çoban",
    "takim": "KONYA BÜYÜKŞEHİR BELEDİYESİ SPOR",
    "vp": 12,
-   "saniye": 1354,
+   "saniye": 1414,
    "maclar": [
     346029
    ],
@@ -4059,7 +4065,7 @@
    "ad": "Cengizhan İvedi",
    "takim": "KONYA BÜYÜKŞEHİR BELEDİYESİ SPOR",
    "vp": 12,
-   "saniye": 961,
+   "saniye": 1021,
    "maclar": [
     346029
    ],
@@ -4112,8 +4118,8 @@
   "219716": {
    "ad": "Sedat Ali Karagülle",
    "takim": "KONYA BÜYÜKŞEHİR BELEDİYESİ SPOR",
-   "vp": 0,
-   "saniye": 519,
+   "vp": -1,
+   "saniye": 579,
    "maclar": [
     346029
    ],
@@ -4125,11 +4131,11 @@
    "tk": 0,
    "uc": [
     0,
-    2
+    3
    ],
    "sah": [
     0,
-    2
+    3
    ],
    "sa": [
     0,
@@ -4167,7 +4173,7 @@
    "ad": "Kendall Munson",
    "takim": "KONYA BÜYÜKŞEHİR BELEDİYESİ SPOR",
    "vp": 5,
-   "saniye": 993,
+   "saniye": 1053,
    "maclar": [
     346029
    ],
@@ -4329,7 +4335,7 @@
    "ad": "Tavian Dunn-Martin",
    "takim": "BALIKESİR BÜYÜKŞEHİR BELEDİYE SPOR",
    "vp": 29,
-   "saniye": 1520,
+   "saniye": 1580,
    "maclar": [
     346029
    ],
@@ -4410,7 +4416,7 @@
    "ad": "Jaquan Elijah Scott",
    "takim": "BALIKESİR BÜYÜKŞEHİR BELEDİYE SPOR",
    "vp": 15,
-   "saniye": 1505,
+   "saniye": 1565,
    "maclar": [
     346029
    ],
@@ -4437,7 +4443,7 @@
    "ad": "Cem Küçüközkan",
    "takim": "BALIKESİR BÜYÜKŞEHİR BELEDİYE SPOR",
    "vp": 8,
-   "saniye": 1007,
+   "saniye": 1067,
    "maclar": [
     346029
    ],
@@ -4463,17 +4469,17 @@
   "210913": {
    "ad": "Berkay Bayar",
    "takim": "BALIKESİR BÜYÜKŞEHİR BELEDİYE SPOR",
-   "vp": 7,
-   "saniye": 914,
+   "vp": 8,
+   "saniye": 974,
    "maclar": [
     346029
    ],
    "sayi": 6,
-   "rib": 5,
+   "rib": 7,
    "ast": 2,
    "tc": 0,
    "blk": 0,
-   "tk": 1,
+   "tk": 2,
    "uc": [
     0,
     1
@@ -4544,8 +4550,8 @@
   "153011": {
    "ad": "Harun Can Doğan",
    "takim": "BALIKESİR BÜYÜKŞEHİR BELEDİYE SPOR",
-   "vp": 4,
-   "saniye": 900,
+   "vp": 2,
+   "saniye": 960,
    "maclar": [
     346029
    ],
@@ -4557,11 +4563,11 @@
    "tk": 2,
    "uc": [
     1,
-    1
+    2
    ],
    "sah": [
     1,
-    1
+    3
    ],
    "sa": [
     0,
@@ -4602,6 +4608,654 @@
    "saniye": 0,
    "maclar": [
     346029
+   ],
+   "sayi": 0,
+   "rib": 0,
+   "ast": 0,
+   "tc": 0,
+   "blk": 0,
+   "tk": 0,
+   "uc": [
+    0,
+    0
+   ],
+   "sah": [
+    0,
+    0
+   ],
+   "sa": [
+    0,
+    0
+   ]
+  },
+  "777243": {
+   "ad": "Erik Jamal Pratt",
+   "takim": "FENERBAHÇE GELİŞİM",
+   "vp": 0,
+   "saniye": 1,
+   "maclar": [
+    346026
+   ],
+   "sayi": 0,
+   "rib": 0,
+   "ast": 0,
+   "tc": 0,
+   "blk": 0,
+   "tk": 0,
+   "uc": [
+    0,
+    0
+   ],
+   "sah": [
+    0,
+    0
+   ],
+   "sa": [
+    0,
+    0
+   ]
+  },
+  "318204": {
+   "ad": "Demircan Demir",
+   "takim": "FENERBAHÇE GELİŞİM",
+   "vp": 0,
+   "saniye": 1,
+   "maclar": [
+    346026
+   ],
+   "sayi": 0,
+   "rib": 0,
+   "ast": 0,
+   "tc": 0,
+   "blk": 0,
+   "tk": 0,
+   "uc": [
+    0,
+    0
+   ],
+   "sah": [
+    0,
+    0
+   ],
+   "sa": [
+    0,
+    0
+   ]
+  },
+  "403578": {
+   "ad": "Bartu Encü",
+   "takim": "FENERBAHÇE GELİŞİM",
+   "vp": 0,
+   "saniye": 1,
+   "maclar": [
+    346026
+   ],
+   "sayi": 0,
+   "rib": 0,
+   "ast": 0,
+   "tc": 0,
+   "blk": 0,
+   "tk": 0,
+   "uc": [
+    0,
+    0
+   ],
+   "sah": [
+    0,
+    0
+   ],
+   "sa": [
+    0,
+    0
+   ]
+  },
+  "777244": {
+   "ad": "Justyn Alonzo Hamilton",
+   "takim": "FENERBAHÇE GELİŞİM",
+   "vp": 0,
+   "saniye": 1,
+   "maclar": [
+    346026
+   ],
+   "sayi": 0,
+   "rib": 0,
+   "ast": 0,
+   "tc": 0,
+   "blk": 0,
+   "tk": 0,
+   "uc": [
+    0,
+    0
+   ],
+   "sah": [
+    0,
+    0
+   ],
+   "sa": [
+    0,
+    0
+   ]
+  },
+  "378292": {
+   "ad": "Yiğit Yancı",
+   "takim": "FENERBAHÇE GELİŞİM",
+   "vp": 0,
+   "saniye": 1,
+   "maclar": [
+    346026
+   ],
+   "sayi": 0,
+   "rib": 0,
+   "ast": 0,
+   "tc": 0,
+   "blk": 0,
+   "tk": 0,
+   "uc": [
+    0,
+    0
+   ],
+   "sah": [
+    0,
+    0
+   ],
+   "sa": [
+    0,
+    0
+   ]
+  },
+  "404462": {
+   "ad": "Yağız Cumalıoğlu",
+   "takim": "FENERBAHÇE GELİŞİM",
+   "vp": 0,
+   "saniye": 0,
+   "maclar": [
+    346026
+   ],
+   "sayi": 0,
+   "rib": 0,
+   "ast": 0,
+   "tc": 0,
+   "blk": 0,
+   "tk": 0,
+   "uc": [
+    0,
+    0
+   ],
+   "sah": [
+    0,
+    0
+   ],
+   "sa": [
+    0,
+    0
+   ]
+  },
+  "393217": {
+   "ad": "Ali Yiğit Yılmaz",
+   "takim": "FENERBAHÇE GELİŞİM",
+   "vp": 0,
+   "saniye": 0,
+   "maclar": [
+    346026
+   ],
+   "sayi": 0,
+   "rib": 0,
+   "ast": 0,
+   "tc": 0,
+   "blk": 0,
+   "tk": 0,
+   "uc": [
+    0,
+    0
+   ],
+   "sah": [
+    0,
+    0
+   ],
+   "sa": [
+    0,
+    0
+   ]
+  },
+  "383785": {
+   "ad": "Uğurcan Bulut",
+   "takim": "FENERBAHÇE GELİŞİM",
+   "vp": 0,
+   "saniye": 0,
+   "maclar": [
+    346026
+   ],
+   "sayi": 0,
+   "rib": 0,
+   "ast": 0,
+   "tc": 0,
+   "blk": 0,
+   "tk": 0,
+   "uc": [
+    0,
+    0
+   ],
+   "sah": [
+    0,
+    0
+   ],
+   "sa": [
+    0,
+    0
+   ]
+  },
+  "386404": {
+   "ad": "Deniz Ulaş Urunlu",
+   "takim": "FENERBAHÇE GELİŞİM",
+   "vp": 0,
+   "saniye": 0,
+   "maclar": [
+    346026
+   ],
+   "sayi": 0,
+   "rib": 0,
+   "ast": 0,
+   "tc": 0,
+   "blk": 0,
+   "tk": 0,
+   "uc": [
+    0,
+    0
+   ],
+   "sah": [
+    0,
+    0
+   ],
+   "sa": [
+    0,
+    0
+   ]
+  },
+  "375276": {
+   "ad": "Ata Özbek",
+   "takim": "FENERBAHÇE GELİŞİM",
+   "vp": 0,
+   "saniye": 0,
+   "maclar": [
+    346026
+   ],
+   "sayi": 0,
+   "rib": 0,
+   "ast": 0,
+   "tc": 0,
+   "blk": 0,
+   "tk": 0,
+   "uc": [
+    0,
+    0
+   ],
+   "sah": [
+    0,
+    0
+   ],
+   "sa": [
+    0,
+    0
+   ]
+  },
+  "487707": {
+   "ad": "Ömer Yusuf Şık",
+   "takim": "FENERBAHÇE GELİŞİM",
+   "vp": 0,
+   "saniye": 0,
+   "maclar": [
+    346026
+   ],
+   "sayi": 0,
+   "rib": 0,
+   "ast": 0,
+   "tc": 0,
+   "blk": 0,
+   "tk": 0,
+   "uc": [
+    0,
+    0
+   ],
+   "sah": [
+    0,
+    0
+   ],
+   "sa": [
+    0,
+    0
+   ]
+  },
+  "378297": {
+   "ad": "Eren Deniz",
+   "takim": "FENERBAHÇE GELİŞİM",
+   "vp": 0,
+   "saniye": 0,
+   "maclar": [
+    346026
+   ],
+   "sayi": 0,
+   "rib": 0,
+   "ast": 0,
+   "tc": 0,
+   "blk": 0,
+   "tk": 0,
+   "uc": [
+    0,
+    0
+   ],
+   "sah": [
+    0,
+    0
+   ],
+   "sa": [
+    0,
+    0
+   ]
+  },
+  "606144": {
+   "ad": "Josh Sharkey",
+   "takim": "DARÜŞŞAFAKA",
+   "vp": 0,
+   "saniye": 1,
+   "maclar": [
+    346026
+   ],
+   "sayi": 0,
+   "rib": 0,
+   "ast": 0,
+   "tc": 0,
+   "blk": 0,
+   "tk": 0,
+   "uc": [
+    0,
+    0
+   ],
+   "sah": [
+    0,
+    0
+   ],
+   "sa": [
+    0,
+    0
+   ]
+  },
+  "734741": {
+   "ad": "Trev Crews",
+   "takim": "DARÜŞŞAFAKA",
+   "vp": 0,
+   "saniye": 1,
+   "maclar": [
+    346026
+   ],
+   "sayi": 0,
+   "rib": 0,
+   "ast": 0,
+   "tc": 0,
+   "blk": 0,
+   "tk": 0,
+   "uc": [
+    0,
+    0
+   ],
+   "sah": [
+    0,
+    0
+   ],
+   "sa": [
+    0,
+    0
+   ]
+  },
+  "252757": {
+   "ad": "İsmail Karabilen",
+   "takim": "DARÜŞŞAFAKA",
+   "vp": 0,
+   "saniye": 1,
+   "maclar": [
+    346026
+   ],
+   "sayi": 0,
+   "rib": 0,
+   "ast": 0,
+   "tc": 0,
+   "blk": 0,
+   "tk": 0,
+   "uc": [
+    0,
+    0
+   ],
+   "sah": [
+    0,
+    0
+   ],
+   "sa": [
+    0,
+    0
+   ]
+  },
+  "205923": {
+   "ad": "Mert Ali Sert",
+   "takim": "DARÜŞŞAFAKA",
+   "vp": 0,
+   "saniye": 1,
+   "maclar": [
+    346026
+   ],
+   "sayi": 0,
+   "rib": 0,
+   "ast": 0,
+   "tc": 0,
+   "blk": 0,
+   "tk": 0,
+   "uc": [
+    0,
+    0
+   ],
+   "sah": [
+    0,
+    0
+   ],
+   "sa": [
+    0,
+    0
+   ]
+  },
+  "386417": {
+   "ad": "Ege Akçay",
+   "takim": "DARÜŞŞAFAKA",
+   "vp": 0,
+   "saniye": 1,
+   "maclar": [
+    346026
+   ],
+   "sayi": 0,
+   "rib": 0,
+   "ast": 0,
+   "tc": 0,
+   "blk": 0,
+   "tk": 0,
+   "uc": [
+    0,
+    0
+   ],
+   "sah": [
+    0,
+    0
+   ],
+   "sa": [
+    0,
+    0
+   ]
+  },
+  "447523": {
+   "ad": "Arda Çelik",
+   "takim": "DARÜŞŞAFAKA",
+   "vp": 0,
+   "saniye": 0,
+   "maclar": [
+    346026
+   ],
+   "sayi": 0,
+   "rib": 0,
+   "ast": 0,
+   "tc": 0,
+   "blk": 0,
+   "tk": 0,
+   "uc": [
+    0,
+    0
+   ],
+   "sah": [
+    0,
+    0
+   ],
+   "sa": [
+    0,
+    0
+   ]
+  },
+  "286635": {
+   "ad": "Ege Eskinazi",
+   "takim": "DARÜŞŞAFAKA",
+   "vp": 0,
+   "saniye": 0,
+   "maclar": [
+    346026
+   ],
+   "sayi": 0,
+   "rib": 0,
+   "ast": 0,
+   "tc": 0,
+   "blk": 0,
+   "tk": 0,
+   "uc": [
+    0,
+    0
+   ],
+   "sah": [
+    0,
+    0
+   ],
+   "sa": [
+    0,
+    0
+   ]
+  },
+  "427081": {
+   "ad": "Reşit Kemal Tanrıver",
+   "takim": "DARÜŞŞAFAKA",
+   "vp": 0,
+   "saniye": 0,
+   "maclar": [
+    346026
+   ],
+   "sayi": 0,
+   "rib": 0,
+   "ast": 0,
+   "tc": 0,
+   "blk": 0,
+   "tk": 0,
+   "uc": [
+    0,
+    0
+   ],
+   "sah": [
+    0,
+    0
+   ],
+   "sa": [
+    0,
+    0
+   ]
+  },
+  "447497": {
+   "ad": "Ahmet Arda Ene",
+   "takim": "DARÜŞŞAFAKA",
+   "vp": 0,
+   "saniye": 0,
+   "maclar": [
+    346026
+   ],
+   "sayi": 0,
+   "rib": 0,
+   "ast": 0,
+   "tc": 0,
+   "blk": 0,
+   "tk": 0,
+   "uc": [
+    0,
+    0
+   ],
+   "sah": [
+    0,
+    0
+   ],
+   "sa": [
+    0,
+    0
+   ]
+  },
+  "248403": {
+   "ad": "Yiğit Elgün",
+   "takim": "DARÜŞŞAFAKA",
+   "vp": 0,
+   "saniye": 0,
+   "maclar": [
+    346026
+   ],
+   "sayi": 0,
+   "rib": 0,
+   "ast": 0,
+   "tc": 0,
+   "blk": 0,
+   "tk": 0,
+   "uc": [
+    0,
+    0
+   ],
+   "sah": [
+    0,
+    0
+   ],
+   "sa": [
+    0,
+    0
+   ]
+  },
+  "393345": {
+   "ad": "Eren İlyem",
+   "takim": "DARÜŞŞAFAKA",
+   "vp": 0,
+   "saniye": 0,
+   "maclar": [
+    346026
+   ],
+   "sayi": 0,
+   "rib": 0,
+   "ast": 0,
+   "tc": 0,
+   "blk": 0,
+   "tk": 0,
+   "uc": [
+    0,
+    0
+   ],
+   "sah": [
+    0,
+    0
+   ],
+   "sa": [
+    0,
+    0
+   ]
+  },
+  "489789": {
+   "ad": "Eren Ertaş",
+   "takim": "DARÜŞŞAFAKA",
+   "vp": 0,
+   "saniye": 0,
+   "maclar": [
+    346026
    ],
    "sayi": 0,
    "rib": 0,
