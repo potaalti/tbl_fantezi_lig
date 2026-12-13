@@ -277,7 +277,7 @@
     ],
     "sa": [
      0,
-     0
+     1
     ],
     "hr": 1,
     "sr": 0,
@@ -289,7 +289,7 @@
     "faul": 1,
     "af": 3,
     "pm": "-3",
-    "vp": 0,
+    "vp": -1,
     "sahada": true
    },
    {
@@ -483,7 +483,7 @@
     "ad": "Yiğit Arslan",
     "no": "7",
     "ilk5": true,
-    "sure": "14:01",
+    "sure": "13:59",
     "sayi": 4,
     "iki": [
      2,
@@ -507,8 +507,7 @@
     "faul": 0,
     "af": 2,
     "pm": "-10",
-    "vp": 3,
-    "sahada": true
+    "vp": 3
    },
    {
     "id": "fiba-tyler-cook",
@@ -702,7 +701,7 @@
     "ad": "Akwasi Yeboah",
     "no": "15",
     "ilk5": false,
-    "sure": "8:12",
+    "sure": "8:14",
     "sayi": 2,
     "iki": [
      1,
@@ -726,7 +725,8 @@
     "faul": 1,
     "af": 1,
     "pm": "1",
-    "vp": 1
+    "vp": 1,
+    "sahada": true
    },
    {
     "id": "741031",
@@ -826,7 +826,7 @@
   "periyot": 2,
   "saat": "01:14",
   "uzatma": false,
-  "hucum": "ev"
+  "hucum": null
  },
  "fark": {
   "sure": 2400,
@@ -1662,7 +1662,7 @@
       ],
       "sa": [
        0,
-       0
+       1
       ],
       "hr": 1,
       "sr": 0,
@@ -1674,7 +1674,7 @@
       "faul": 1,
       "af": 0,
       "pm": -1,
-      "vp": 0
+      "vp": -1
      },
      "10": {
       "sn": 345,
