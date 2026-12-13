@@ -85,13 +85,19 @@
    "lig": "bsl",
    "hafta": 11,
    "tarih": "2026-12-13T15:30:00",
-   "durum": "oynanmadi",
+   "durum": "canli",
    "ev": "BURSASPOR BASKETBOL",
    "dep": "ESENLER EROKSPOR",
-   "evSkor": null,
-   "depSkor": null,
+   "evSkor": "2",
+   "depSkor": "0",
    "salon": "Tofaş Spor Salonu",
-   "yayin": "beINSports"
+   "yayin": "beINSports",
+   "canliDurum": {
+    "periyot": 1,
+    "saat": "09:30",
+    "uzatma": false,
+    "hucum": "dep"
+   }
   },
   {
    "id": 346360,
