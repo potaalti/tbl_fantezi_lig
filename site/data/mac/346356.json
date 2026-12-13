@@ -37,8 +37,7 @@
     "faul": 0,
     "af": 0,
     "pm": "6",
-    "vp": 4,
-    "sahada": true
+    "vp": 4
    },
    {
     "id": "129216",
@@ -69,7 +68,8 @@
     "faul": 0,
     "af": 1,
     "pm": "8",
-    "vp": 10
+    "vp": 10,
+    "sahada": true
    },
    {
     "id": "778726",
@@ -100,7 +100,8 @@
     "faul": 1,
     "af": 0,
     "pm": "8",
-    "vp": 2
+    "vp": 2,
+    "sahada": true
    },
    {
     "id": "668012",
@@ -162,7 +163,8 @@
     "faul": 0,
     "af": 0,
     "pm": "8",
-    "vp": 5
+    "vp": 5,
+    "sahada": true
    },
    {
     "id": "384165",
@@ -256,8 +258,7 @@
     "faul": 0,
     "af": 0,
     "pm": "-2",
-    "vp": -2,
-    "sahada": true
+    "vp": -2
    },
    {
     "id": "410568",
@@ -382,8 +383,7 @@
     "faul": 0,
     "af": 0,
     "pm": "0",
-    "vp": -1,
-    "sahada": true
+    "vp": -1
    }
   ],
   "ceyrekler": [
@@ -506,7 +506,8 @@
     "faul": 0,
     "af": 1,
     "pm": "-8",
-    "vp": 1
+    "vp": 1,
+    "sahada": true
    },
    {
     "id": "fiba-tyler-cook",
@@ -537,7 +538,8 @@
     "faul": 1,
     "af": 2,
     "pm": "-8",
-    "vp": 3
+    "vp": 3,
+    "sahada": true
    },
    {
     "id": "590409",
@@ -724,8 +726,7 @@
     "faul": 1,
     "af": 1,
     "pm": "2",
-    "vp": 0,
-    "sahada": true
+    "vp": 0
    },
    {
     "id": "741031",
@@ -788,8 +789,7 @@
     "faul": 2,
     "af": 0,
     "pm": "2",
-    "vp": 0,
-    "sahada": true
+    "vp": 0
    }
   ],
   "ceyrekler": [
@@ -821,8 +821,8 @@
  "salon": "Ankara Spor Salonu",
  "yayin": "beINSports",
  "canliDurum": {
-  "periyot": 1,
-  "saat": "00:00",
+  "periyot": 2,
+  "saat": "10:00",
   "uzatma": false,
   "hucum": null
  },
