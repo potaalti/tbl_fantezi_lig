@@ -44,7 +44,7 @@
     "ad": "Doğuş Özdemiroğlu",
     "no": "18",
     "ilk5": true,
-    "sure": "19:03",
+    "sure": "19:24",
     "sayi": 10,
     "iki": [
      3,
@@ -107,7 +107,7 @@
     "ad": "Kris Bankston",
     "no": "30",
     "ilk5": true,
-    "sure": "14:27",
+    "sure": "14:48",
     "sayi": 10,
     "iki": [
      4,
@@ -126,12 +126,12 @@
     "rib": 1,
     "ast": 0,
     "tc": 0,
-    "blk": 1,
+    "blk": 2,
     "tk": 0,
     "faul": 2,
     "af": 2,
     "pm": "-2",
-    "vp": 10,
+    "vp": 11,
     "sahada": true
    },
    {
@@ -139,7 +139,7 @@
     "ad": "Shaquille Mckissic",
     "no": "77",
     "ilk5": true,
-    "sure": "16:34",
+    "sure": "16:55",
     "sayi": 3,
     "iki": [
      0,
@@ -233,7 +233,7 @@
     "ad": "Uros Trifunovic",
     "no": "10",
     "ilk5": false,
-    "sure": "15:35",
+    "sure": "15:56",
     "sayi": 5,
     "iki": [
      0,
@@ -265,7 +265,7 @@
     "ad": "Tony Taylor",
     "no": "21",
     "ilk5": false,
-    "sure": "14:12",
+    "sure": "14:33",
     "sayi": 4,
     "iki": [
      1,
@@ -421,7 +421,7 @@
     "ad": "Marcus Keene",
     "no": "1",
     "ilk5": true,
-    "sure": "16:29",
+    "sure": "16:50",
     "sayi": 15,
     "iki": [
      0,
@@ -453,7 +453,7 @@
     "ad": "Brandon Boston Jr.",
     "no": "5",
     "ilk5": true,
-    "sure": "23:18",
+    "sure": "23:39",
     "sayi": 8,
     "iki": [
      4,
@@ -547,7 +547,7 @@
     "ad": "Brady Manek",
     "no": "45",
     "ilk5": true,
-    "sure": "12:27",
+    "sure": "12:48",
     "sayi": 7,
     "iki": [
      2,
@@ -579,11 +579,11 @@
     "ad": "Shaquılle Harrison",
     "no": "3",
     "ilk5": false,
-    "sure": "13:29",
+    "sure": "13:50",
     "sayi": 0,
     "iki": [
      0,
-     2
+     3
     ],
     "uc": [
      0,
@@ -603,7 +603,7 @@
     "faul": 2,
     "af": 1,
     "pm": "5",
-    "vp": -3,
+    "vp": -4,
     "sahada": true
    },
    {
@@ -766,7 +766,7 @@
     "ad": "Ege Arar",
     "no": "19",
     "ilk5": false,
-    "sure": "7:14",
+    "sure": "7:35",
     "sayi": 2,
     "iki": [
      1,
@@ -800,9 +800,9 @@
    24
   ],
   "takim": {
-   "hr": 2,
+   "hr": 3,
    "sr": 1,
-   "rib": 3,
+   "rib": 4,
    "tk": 0,
    "faul": 0
   },
@@ -826,13 +826,13 @@
  "yayin": "beINSports",
  "canliDurum": {
   "periyot": 3,
-  "saat": "02:15",
+  "saat": "01:54",
   "uzatma": false,
   "hucum": "dep"
  },
  "fark": {
   "sure": 2400,
-  "simdi": 1665,
+  "simdi": 1686,
   "d": [
    [
     0,
@@ -2182,7 +2182,7 @@
    "ev": {
     "oyuncular": {
      "18": {
-      "sn": 299,
+      "sn": 320,
       "sayi": 0,
       "iki": [
        0,
@@ -2209,7 +2209,7 @@
       "vp": -1
      },
      "30": {
-      "sn": 290,
+      "sn": 311,
       "sayi": 4,
       "iki": [
        2,
@@ -2228,15 +2228,15 @@
       "rib": 0,
       "ast": 0,
       "tc": 0,
-      "blk": 0,
+      "blk": 1,
       "tk": 0,
       "faul": 0,
       "af": 1,
       "pm": -9,
-      "vp": 4
+      "vp": 5
      },
      "77": {
-      "sn": 163,
+      "sn": 184,
       "sayi": 0,
       "iki": [
        0,
@@ -2317,7 +2317,7 @@
       "vp": 2
      },
      "10": {
-      "sn": 302,
+      "sn": 323,
       "sayi": 2,
       "iki": [
        0,
@@ -2344,7 +2344,7 @@
       "vp": 0
      },
      "21": {
-      "sn": 302,
+      "sn": 323,
       "sayi": 2,
       "iki": [
        0,
@@ -2409,7 +2409,7 @@
    "dep": {
     "oyuncular": {
      "1": {
-      "sn": 337,
+      "sn": 358,
       "sayi": 9,
       "iki": [
        0,
@@ -2517,7 +2517,7 @@
       "vp": 8
      },
      "5": {
-      "sn": 465,
+      "sn": 486,
       "sayi": 4,
       "iki": [
        2,
@@ -2544,11 +2544,11 @@
       "vp": 4
      },
      "3": {
-      "sn": 199,
+      "sn": 220,
       "sayi": 0,
       "iki": [
        0,
-       0
+       1
       ],
       "uc": [
        0,
@@ -2568,10 +2568,10 @@
       "faul": 1,
       "af": 0,
       "pm": 5,
-      "vp": -1
+      "vp": -2
      },
      "19": {
-      "sn": 71,
+      "sn": 92,
       "sayi": 0,
       "iki": [
        0,
@@ -2598,7 +2598,7 @@
       "vp": 0
      },
      "45": {
-      "sn": 37,
+      "sn": 58,
       "sayi": 0,
       "iki": [
        0,
@@ -2626,9 +2626,9 @@
      }
     },
     "takim": {
-     "hr": 0,
+     "hr": 1,
      "sr": 1,
-     "rib": 1,
+     "rib": 2,
      "tk": 0,
      "faul": 0
     }
