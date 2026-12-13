@@ -87,7 +87,7 @@
    "durum": "canli",
    "ev": "KONYA BÜYÜKŞEHİR BELEDİYESİ SPOR",
    "dep": "BALIKESİR BÜYÜKŞEHİR BELEDİYE SPOR",
-   "evSkor": "85",
+   "evSkor": "87",
    "depSkor": "90",
    "salon": "Selçuklu Belediyesi Spor Salonu",
    "yayin": "Youtube / TBF TV",
@@ -95,7 +95,7 @@
     "periyot": 4,
     "saat": "02:51",
     "uzatma": false,
-    "hucum": "ev"
+    "hucum": "dep"
    }
   },
   {
@@ -107,12 +107,12 @@
    "ev": "FENERBAHÇE GELİŞİM",
    "dep": "DARÜŞŞAFAKA",
    "evSkor": "29",
-   "depSkor": "28",
+   "depSkor": "30",
    "salon": "Fenerbahçe Metro Enerji Spor Salonu",
    "yayin": "HT SPOR",
    "canliDurum": {
     "periyot": 2,
-    "saat": "08:11",
+    "saat": "07:27",
     "uzatma": false,
     "hucum": "dep"
    }
@@ -3983,12 +3983,12 @@
   "782891": {
    "ad": "Robert Smith",
    "takim": "KONYA BÜYÜKŞEHİR BELEDİYESİ SPOR",
-   "vp": 6,
-   "saniye": 1653,
+   "vp": 8,
+   "saniye": 1675,
    "maclar": [
     346029
    ],
-   "sayi": 13,
+   "sayi": 15,
    "rib": 4,
    "ast": 2,
    "tc": 0,
@@ -4003,15 +4003,15 @@
     11
    ],
    "sa": [
-    4,
-    6
+    6,
+    8
    ]
   },
   "218578": {
    "ad": "Ömer Yasir Küçük",
    "takim": "KONYA BÜYÜKŞEHİR BELEDİYESİ SPOR",
    "vp": 40,
-   "saniye": 2174,
+   "saniye": 2196,
    "maclar": [
     346029
    ],
@@ -4038,7 +4038,7 @@
    "ad": "Yiğit Çoban",
    "takim": "KONYA BÜYÜKŞEHİR BELEDİYESİ SPOR",
    "vp": 13,
-   "saniye": 1846,
+   "saniye": 1868,
    "maclar": [
     346029
    ],
@@ -4092,7 +4092,7 @@
    "ad": "Doğan Şenli",
    "takim": "KONYA BÜYÜKŞEHİR BELEDİYESİ SPOR",
    "vp": 8,
-   "saniye": 1008,
+   "saniye": 1030,
    "maclar": [
     346029
    ],
@@ -4146,7 +4146,7 @@
    "ad": "Serkan Menteşe",
    "takim": "KONYA BÜYÜKŞEHİR BELEDİYESİ SPOR",
    "vp": 6,
-   "saniye": 1091,
+   "saniye": 1113,
    "maclar": [
     346029
    ],
@@ -4308,7 +4308,7 @@
    "ad": "Ahmet Kutay Güneş",
    "takim": "BALIKESİR BÜYÜKŞEHİR BELEDİYE SPOR",
    "vp": 3,
-   "saniye": 1111,
+   "saniye": 1133,
    "maclar": [
     346029
    ],
@@ -4335,7 +4335,7 @@
    "ad": "Tavian Dunn-Martin",
    "takim": "BALIKESİR BÜYÜKŞEHİR BELEDİYE SPOR",
    "vp": 37,
-   "saniye": 2012,
+   "saniye": 2034,
    "maclar": [
     346029
    ],
@@ -4362,7 +4362,7 @@
    "ad": "Muhammet Engin Kalkan",
    "takim": "BALIKESİR BÜYÜKŞEHİR BELEDİYE SPOR",
    "vp": 30,
-   "saniye": 1929,
+   "saniye": 1951,
    "maclar": [
     346029
    ],
@@ -4443,7 +4443,7 @@
    "ad": "Cem Küçüközkan",
    "takim": "BALIKESİR BÜYÜKŞEHİR BELEDİYE SPOR",
    "vp": 10,
-   "saniye": 1499,
+   "saniye": 1521,
    "maclar": [
     346029
    ],
@@ -4470,7 +4470,7 @@
    "ad": "Berkay Bayar",
    "takim": "BALIKESİR BÜYÜKŞEHİR BELEDİYE SPOR",
    "vp": 12,
-   "saniye": 1405,
+   "saniye": 1427,
    "maclar": [
     346029
    ],
@@ -4659,7 +4659,7 @@
    "ad": "Demircan Demir",
    "takim": "FENERBAHÇE GELİŞİM",
    "vp": 6,
-   "saniye": 558,
+   "saniye": 602,
    "maclar": [
     346026
    ],
@@ -4685,8 +4685,8 @@
   "403578": {
    "ad": "Bartu Encü",
    "takim": "FENERBAHÇE GELİŞİM",
-   "vp": 5,
-   "saniye": 415,
+   "vp": 4,
+   "saniye": 459,
    "maclar": [
     346026
    ],
@@ -4695,7 +4695,7 @@
    "ast": 0,
    "tc": 1,
    "blk": 0,
-   "tk": 0,
+   "tk": 1,
    "uc": [
     2,
     3
@@ -4794,7 +4794,7 @@
    "ad": "Ali Yiğit Yılmaz",
    "takim": "FENERBAHÇE GELİŞİM",
    "vp": 4,
-   "saniye": 214,
+   "saniye": 258,
    "maclar": [
     346026
    ],
@@ -4821,7 +4821,7 @@
    "ad": "Uğurcan Bulut",
    "takim": "FENERBAHÇE GELİŞİM",
    "vp": 11,
-   "saniye": 320,
+   "saniye": 364,
    "maclar": [
     346026
    ],
@@ -4929,7 +4929,7 @@
    "ad": "Eren Deniz",
    "takim": "FENERBAHÇE GELİŞİM",
    "vp": 5,
-   "saniye": 403,
+   "saniye": 447,
    "maclar": [
     346026
    ],
@@ -4955,15 +4955,15 @@
   "606144": {
    "ad": "Josh Sharkey",
    "takim": "DARÜŞŞAFAKA",
-   "vp": 8,
-   "saniye": 709,
+   "vp": 9,
+   "saniye": 753,
    "maclar": [
     346026
    ],
    "sayi": 5,
    "rib": 2,
    "ast": 6,
-   "tc": 0,
+   "tc": 1,
    "blk": 0,
    "tk": 2,
    "uc": [
@@ -4983,7 +4983,7 @@
    "ad": "Trev Crews",
    "takim": "DARÜŞŞAFAKA",
    "vp": 3,
-   "saniye": 709,
+   "saniye": 753,
    "maclar": [
     346026
    ],
@@ -5117,8 +5117,8 @@
   "286635": {
    "ad": "Ege Eskinazi",
    "takim": "DARÜŞŞAFAKA",
-   "vp": 2,
-   "saniye": 175,
+   "vp": 1,
+   "saniye": 219,
    "maclar": [
     346026
    ],
@@ -5130,11 +5130,11 @@
    "tk": 0,
    "uc": [
     0,
-    0
+    1
    ],
    "sah": [
     1,
-    2
+    3
    ],
    "sa": [
     0,
@@ -5172,7 +5172,7 @@
    "ad": "Ahmet Arda Ene",
    "takim": "DARÜŞŞAFAKA",
    "vp": 0,
-   "saniye": 175,
+   "saniye": 219,
    "maclar": [
     346026
    ],
@@ -5198,13 +5198,13 @@
   "248403": {
    "ad": "Yiğit Elgün",
    "takim": "DARÜŞŞAFAKA",
-   "vp": 2,
-   "saniye": 214,
+   "vp": 5,
+   "saniye": 258,
    "maclar": [
     346026
    ],
-   "sayi": 0,
-   "rib": 2,
+   "sayi": 2,
+   "rib": 3,
    "ast": 0,
    "tc": 1,
    "blk": 0,
@@ -5214,8 +5214,8 @@
     0
    ],
    "sah": [
-    0,
-    1
+    1,
+    2
    ],
    "sa": [
     0,
