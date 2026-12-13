@@ -101,7 +101,8 @@
     "faul": 0,
     "af": 0,
     "pm": "2",
-    "vp": 4
+    "vp": 4,
+    "sahada": true
    },
    {
     "id": "211415",
@@ -132,8 +133,7 @@
     "faul": 1,
     "af": 1,
     "pm": "4",
-    "vp": 6,
-    "sahada": true
+    "vp": 6
    },
    {
     "id": "14106",
@@ -387,7 +387,8 @@
    }
   ],
   "ceyrekler": [
-   27
+   27,
+   0
   ],
   "takim": {
    "hr": 2,
@@ -474,7 +475,8 @@
     "faul": 1,
     "af": 1,
     "pm": "-1",
-    "vp": 14
+    "vp": 14,
+    "sahada": true
    },
    {
     "id": "245190",
@@ -536,8 +538,7 @@
     "faul": 0,
     "af": 1,
     "pm": "-3",
-    "vp": -2,
-    "sahada": true
+    "vp": -2
    },
    {
     "id": "777505",
@@ -793,7 +794,8 @@
    }
   ],
   "ceyrekler": [
-   26
+   26,
+   0
   ],
   "takim": {
    "hr": 0,
@@ -821,8 +823,8 @@
  "salon": "Selçuklu Belediyesi Spor Salonu",
  "yayin": "Youtube / TBF TV",
  "canliDurum": {
-  "periyot": 1,
-  "saat": "00:00",
+  "periyot": 2,
+  "saat": "10:00",
   "uzatma": false,
   "hucum": null
  },
@@ -1412,10 +1414,141 @@
      "faul": 0
     }
    }
+  },
+  {
+   "ad": "2",
+   "ev": {
+    "oyuncular": {
+     "15": {
+      "sn": 0,
+      "sayi": 0,
+      "iki": [
+       0,
+       0
+      ],
+      "uc": [
+       0,
+       0
+      ],
+      "sa": [
+       0,
+       0
+      ],
+      "hr": 0,
+      "sr": 0,
+      "rib": 0,
+      "ast": 0,
+      "tc": 0,
+      "blk": 0,
+      "tk": 0,
+      "faul": 0,
+      "af": 0,
+      "pm": 0,
+      "vp": 0
+     }
+    },
+    "takim": {
+     "hr": 0,
+     "sr": 0,
+     "rib": 0,
+     "tk": 0,
+     "faul": 0
+    }
+   },
+   "dep": {
+    "oyuncular": {
+     "7": {
+      "sn": 0,
+      "sayi": 0,
+      "iki": [
+       0,
+       0
+      ],
+      "uc": [
+       0,
+       0
+      ],
+      "sa": [
+       0,
+       0
+      ],
+      "hr": 0,
+      "sr": 0,
+      "rib": 0,
+      "ast": 0,
+      "tc": 0,
+      "blk": 0,
+      "tk": 0,
+      "faul": 0,
+      "af": 0,
+      "pm": 0,
+      "vp": 0
+     }
+    },
+    "takim": {
+     "hr": 0,
+     "sr": 0,
+     "rib": 0,
+     "tk": 0,
+     "faul": 0
+    }
+   }
   }
  ],
  "donemIleri": {
   "1": {
+   "ev": {
+    "tks": 8,
+    "hh": 3,
+    "is": 6,
+    "ba": 10,
+    "benc": 4,
+    "fark": 7,
+    "seri": 6,
+    "lider": 379,
+    "degisim": 4,
+    "esitlik": 3
+   },
+   "dep": {
+    "tks": 0,
+    "hh": 6,
+    "is": 0,
+    "ba": 6,
+    "benc": 4,
+    "fark": 2,
+    "seri": 8,
+    "lider": 48,
+    "degisim": 4,
+    "esitlik": 3
+   }
+  },
+  "2": {
+   "ev": {
+    "tks": 0,
+    "hh": 0,
+    "is": 0,
+    "ba": 0,
+    "benc": 0,
+    "fark": 0,
+    "seri": 0,
+    "lider": 0,
+    "degisim": 0,
+    "esitlik": 0
+   },
+   "dep": {
+    "tks": 0,
+    "hh": 0,
+    "is": 0,
+    "ba": 0,
+    "benc": 0,
+    "fark": 0,
+    "seri": 0,
+    "lider": 0,
+    "degisim": 0,
+    "esitlik": 0
+   }
+  },
+  "Y1": {
    "ev": {
     "tks": 8,
     "hh": 3,
