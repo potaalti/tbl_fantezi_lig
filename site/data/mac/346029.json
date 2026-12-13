@@ -13,7 +13,7 @@
     "ad": "Robert Smith",
     "no": "2",
     "ilk5": true,
-    "sure": "20:01",
+    "sure": "20:09",
     "sayi": 12,
     "iki": [
      3,
@@ -69,8 +69,7 @@
     "faul": 2,
     "af": 2,
     "pm": "-3",
-    "vp": 21,
-    "sahada": true
+    "vp": 21
    },
    {
     "id": "488870",
@@ -101,8 +100,7 @@
     "faul": 2,
     "af": 2,
     "pm": "-8",
-    "vp": 11,
-    "sahada": true
+    "vp": 11
    },
    {
     "id": "211415",
@@ -202,7 +200,7 @@
     "ad": "Serkan Menteşe",
     "no": "7",
     "ilk5": false,
-    "sure": "10:10",
+    "sure": "10:18",
     "sayi": 0,
     "iki": [
      0,
@@ -226,14 +224,15 @@
     "faul": 0,
     "af": 1,
     "pm": "-13",
-    "vp": 0
+    "vp": 0,
+    "sahada": true
    },
    {
     "id": "779069",
     "ad": "Kendall Munson",
     "no": "9",
     "ilk5": false,
-    "sure": "16:31",
+    "sure": "16:39",
     "sayi": 6,
     "iki": [
      3,
@@ -320,15 +319,14 @@
     "faul": 0,
     "af": 0,
     "pm": "-8",
-    "vp": -3,
-    "sahada": true
+    "vp": -3
    },
    {
     "id": "330206",
     "ad": "Arda Midye",
     "no": "22",
     "ilk5": false,
-    "sure": "0:00",
+    "sure": "0:08",
     "sayi": 0,
     "iki": [
      0,
@@ -352,14 +350,15 @@
     "faul": 0,
     "af": 0,
     "pm": "0",
-    "vp": 0
+    "vp": 0,
+    "sahada": true
    },
    {
     "id": "640045",
     "ad": "Okay Camgöz",
     "no": "55",
     "ilk5": false,
-    "sure": "0:00",
+    "sure": "0:08",
     "sayi": 0,
     "iki": [
      0,
@@ -383,7 +382,8 @@
     "faul": 0,
     "af": 0,
     "pm": "0",
-    "vp": 0
+    "vp": 0,
+    "sahada": true
    }
   ],
   "ceyrekler": [
@@ -452,7 +452,7 @@
     "ad": "Tavian Dunn-Martin",
     "no": "7",
     "ilk5": true,
-    "sure": "19:01",
+    "sure": "19:09",
     "sayi": 19,
     "iki": [
      2,
@@ -484,7 +484,7 @@
     "ad": "Muhammet Engin Kalkan",
     "no": "12",
     "ilk5": true,
-    "sure": "19:03",
+    "sure": "19:11",
     "sayi": 17,
     "iki": [
      3,
@@ -547,7 +547,7 @@
     "ad": "Jaquan Elijah Scott",
     "no": "55",
     "ilk5": true,
-    "sure": "20:09",
+    "sure": "20:17",
     "sayi": 13,
     "iki": [
      3,
@@ -579,7 +579,7 @@
     "ad": "Cem Küçüközkan",
     "no": "2",
     "ilk5": false,
-    "sure": "12:04",
+    "sure": "12:12",
     "sayi": 6,
     "iki": [
      2,
@@ -611,7 +611,7 @@
     "ad": "Berkay Bayar",
     "no": "9",
     "ilk5": false,
-    "sure": "12:13",
+    "sure": "12:21",
     "sayi": 4,
     "iki": [
      1,
@@ -814,7 +814,7 @@
    "benc": 13,
    "fark": 10,
    "seri": 9,
-   "lider": 443,
+   "lider": 451,
    "degisim": 11,
    "esitlik": 7
   },
@@ -826,7 +826,7 @@
  "yayin": "Youtube / TBF TV",
  "canliDurum": {
   "periyot": 3,
-  "saat": "07:22",
+  "saat": "07:14",
   "uzatma": false,
   "hucum": "ev"
  },
@@ -2167,6 +2167,87 @@
       "af": 0,
       "pm": -6,
       "vp": 1
+     },
+     "7": {
+      "sn": 0,
+      "sayi": 0,
+      "iki": [
+       0,
+       0
+      ],
+      "uc": [
+       0,
+       0
+      ],
+      "sa": [
+       0,
+       0
+      ],
+      "hr": 0,
+      "sr": 0,
+      "rib": 0,
+      "ast": 0,
+      "tc": 0,
+      "blk": 0,
+      "tk": 0,
+      "faul": 0,
+      "af": 0,
+      "pm": 0,
+      "vp": 0
+     },
+     "55": {
+      "sn": 0,
+      "sayi": 0,
+      "iki": [
+       0,
+       0
+      ],
+      "uc": [
+       0,
+       0
+      ],
+      "sa": [
+       0,
+       0
+      ],
+      "hr": 0,
+      "sr": 0,
+      "rib": 0,
+      "ast": 0,
+      "tc": 0,
+      "blk": 0,
+      "tk": 0,
+      "faul": 0,
+      "af": 0,
+      "pm": 0,
+      "vp": 0
+     },
+     "22": {
+      "sn": 0,
+      "sayi": 0,
+      "iki": [
+       0,
+       0
+      ],
+      "uc": [
+       0,
+       0
+      ],
+      "sa": [
+       0,
+       0
+      ],
+      "hr": 0,
+      "sr": 0,
+      "rib": 0,
+      "ast": 0,
+      "tc": 0,
+      "blk": 0,
+      "tk": 0,
+      "faul": 0,
+      "af": 0,
+      "pm": 0,
+      "vp": 0
      }
     },
     "takim": {
