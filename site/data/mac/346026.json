@@ -36,7 +36,7 @@
     "tk": 1,
     "faul": 0,
     "af": 0,
-    "pm": "1",
+    "pm": "0",
     "vp": -1,
     "sahada": true
    },
@@ -68,7 +68,7 @@
     "tk": 0,
     "faul": 0,
     "af": 0,
-    "pm": "1",
+    "pm": "0",
     "vp": 0,
     "sahada": true
    },
@@ -100,7 +100,7 @@
     "tk": 0,
     "faul": 0,
     "af": 1,
-    "pm": "1",
+    "pm": "0",
     "vp": 3,
     "sahada": true
    },
@@ -132,7 +132,7 @@
     "tk": 0,
     "faul": 1,
     "af": 0,
-    "pm": "1",
+    "pm": "0",
     "vp": 0,
     "sahada": true
    },
@@ -164,7 +164,7 @@
     "tk": 0,
     "faul": 1,
     "af": 0,
-    "pm": "1",
+    "pm": "0",
     "vp": 0,
     "sahada": true
    },
@@ -406,13 +406,13 @@
    "seri": 3,
    "lider": 34,
    "degisim": 1,
-   "esitlik": 0
+   "esitlik": 1
   },
   "koc": "ÖMER UĞURATA"
  },
  "dep": {
   "ad": "DARÜŞŞAFAKA",
-  "skor": "2",
+  "skor": "3",
   "oyuncular": [
    {
     "id": "606144",
@@ -442,7 +442,7 @@
     "tk": 0,
     "faul": 1,
     "af": 0,
-    "pm": "-1",
+    "pm": "0",
     "vp": 0,
     "sahada": true
    },
@@ -474,7 +474,7 @@
     "tk": 0,
     "faul": 0,
     "af": 0,
-    "pm": "-1",
+    "pm": "0",
     "vp": -1,
     "sahada": true
    },
@@ -484,7 +484,7 @@
     "no": "13",
     "ilk5": true,
     "sure": "1:32",
-    "sayi": 2,
+    "sayi": 3,
     "iki": [
      1,
      2
@@ -494,8 +494,8 @@
      0
     ],
     "sa": [
-     0,
-     0
+     1,
+     2
     ],
     "hr": 2,
     "sr": 1,
@@ -506,7 +506,7 @@
     "tk": 0,
     "faul": 0,
     "af": 1,
-    "pm": "-1",
+    "pm": "0",
     "vp": 4,
     "sahada": true
    },
@@ -538,7 +538,7 @@
     "tk": 0,
     "faul": 0,
     "af": 1,
-    "pm": "-1",
+    "pm": "0",
     "vp": 0,
     "sahada": true
    },
@@ -570,7 +570,7 @@
     "tk": 1,
     "faul": 0,
     "af": 0,
-    "pm": "-1",
+    "pm": "0",
     "vp": 0,
     "sahada": true
    },
@@ -793,7 +793,7 @@
    }
   ],
   "ceyrekler": [
-   2
+   3
   ],
   "takim": {
    "hr": 1,
@@ -803,28 +803,28 @@
    "faul": 0
   },
   "ileri": {
-   "tks": 0,
+   "tks": 1,
    "hh": 0,
-   "is": 2,
+   "is": 3,
    "ba": 2,
    "benc": 0,
    "fark": 2,
    "seri": 2,
    "lider": 15,
    "degisim": 1,
-   "esitlik": 0
+   "esitlik": 1
   },
   "koc": "HÜSNÜ  ESER"
  },
  "evSkor": "3",
- "depSkor": "2",
+ "depSkor": "3",
  "salon": "Fenerbahçe Metro Enerji Spor Salonu",
  "yayin": "HT SPOR",
  "canliDurum": {
   "periyot": 1,
   "saat": "08:28",
   "uzatma": false,
-  "hucum": "dep"
+  "hucum": "ev"
  },
  "fark": {
   "sure": 2400,
@@ -841,6 +841,10 @@
    [
     58,
     1
+   ],
+   [
+    92,
+    0
    ]
   ]
  },
@@ -873,7 +877,7 @@
       "tk": 0,
       "faul": 1,
       "af": 0,
-      "pm": 1,
+      "pm": 0,
       "vp": 0
      },
      "7": {
@@ -900,7 +904,7 @@
       "tk": 0,
       "faul": 0,
       "af": 0,
-      "pm": 1,
+      "pm": 0,
       "vp": 0
      },
      "1": {
@@ -927,7 +931,7 @@
       "tk": 1,
       "faul": 0,
       "af": 0,
-      "pm": 1,
+      "pm": 0,
       "vp": -1
      },
      "21": {
@@ -954,7 +958,7 @@
       "tk": 0,
       "faul": 1,
       "af": 0,
-      "pm": 1,
+      "pm": 0,
       "vp": 0
      },
      "8": {
@@ -981,7 +985,7 @@
       "tk": 0,
       "faul": 0,
       "af": 1,
-      "pm": 1,
+      "pm": 0,
       "vp": 3
      }
     },
@@ -1019,12 +1023,12 @@
       "tk": 0,
       "faul": 0,
       "af": 0,
-      "pm": -1,
+      "pm": 0,
       "vp": -1
      },
      "13": {
       "sn": 92,
-      "sayi": 2,
+      "sayi": 3,
       "iki": [
        1,
        2
@@ -1034,8 +1038,8 @@
        0
       ],
       "sa": [
-       0,
-       0
+       1,
+       2
       ],
       "hr": 2,
       "sr": 1,
@@ -1046,7 +1050,7 @@
       "tk": 0,
       "faul": 0,
       "af": 1,
-      "pm": -1,
+      "pm": 0,
       "vp": 4
      },
      "14": {
@@ -1073,7 +1077,7 @@
       "tk": 0,
       "faul": 0,
       "af": 1,
-      "pm": -1,
+      "pm": 0,
       "vp": 0
      },
      "20": {
@@ -1100,7 +1104,7 @@
       "tk": 1,
       "faul": 0,
       "af": 0,
-      "pm": -1,
+      "pm": 0,
       "vp": 0
      },
      "0": {
@@ -1127,7 +1131,7 @@
       "tk": 0,
       "faul": 1,
       "af": 0,
-      "pm": -1,
+      "pm": 0,
       "vp": 0
      }
     },
@@ -1153,19 +1157,19 @@
     "seri": 3,
     "lider": 34,
     "degisim": 1,
-    "esitlik": 0
+    "esitlik": 1
    },
    "dep": {
-    "tks": 0,
+    "tks": 1,
     "hh": 0,
-    "is": 2,
+    "is": 3,
     "ba": 2,
     "benc": 0,
     "fark": 2,
     "seri": 2,
     "lider": 15,
     "degisim": 1,
-    "esitlik": 0
+    "esitlik": 1
    }
   }
  }
