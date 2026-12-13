@@ -37,8 +37,7 @@
     "faul": 1,
     "af": 0,
     "pm": "2",
-    "vp": 5,
-    "sahada": true
+    "vp": 5
    },
    {
     "id": "777634",
@@ -164,8 +163,7 @@
     "faul": 1,
     "af": 2,
     "pm": "-2",
-    "vp": 15,
-    "sahada": true
+    "vp": 15
    },
    {
     "id": "697020",
@@ -196,7 +194,8 @@
     "faul": 0,
     "af": 1,
     "pm": "-2",
-    "vp": 2
+    "vp": 2,
+    "sahada": true
    },
    {
     "id": "114257",
@@ -289,7 +288,8 @@
     "faul": 2,
     "af": 1,
     "pm": "-1",
-    "vp": 5
+    "vp": 5,
+    "sahada": true
    },
    {
     "id": "381972",
@@ -388,7 +388,8 @@
   ],
   "ceyrekler": [
    21,
-   16
+   16,
+   0
   ],
   "takim": {
    "hr": 0,
@@ -571,7 +572,8 @@
     "faul": 1,
     "af": 0,
     "pm": "-10",
-    "vp": 6
+    "vp": 6,
+    "sahada": true
    },
    {
     "id": "779011",
@@ -789,13 +791,13 @@
     "faul": 0,
     "af": 0,
     "pm": "10",
-    "vp": 1,
-    "sahada": true
+    "vp": 1
    }
   ],
   "ceyrekler": [
    22,
-   15
+   15,
+   0
   ],
   "takim": {
    "hr": 1,
@@ -823,8 +825,8 @@
  "salon": "Beşiktaş Akatlar Spor Kompleksi",
  "yayin": "beINSports",
  "canliDurum": {
-  "periyot": 2,
-  "saat": "00:00",
+  "periyot": 3,
+  "saat": "10:00",
   "uzatma": false,
   "hucum": null
  },
@@ -1919,6 +1921,112 @@
      "faul": 0
     }
    }
+  },
+  {
+   "ad": "3",
+   "ev": {
+    "oyuncular": {
+     "5": {
+      "sn": 0,
+      "sayi": 0,
+      "iki": [
+       0,
+       0
+      ],
+      "uc": [
+       0,
+       0
+      ],
+      "sa": [
+       0,
+       0
+      ],
+      "hr": 0,
+      "sr": 0,
+      "rib": 0,
+      "ast": 0,
+      "tc": 0,
+      "blk": 0,
+      "tk": 0,
+      "faul": 0,
+      "af": 0,
+      "pm": 0,
+      "vp": 0
+     },
+     "9": {
+      "sn": 0,
+      "sayi": 0,
+      "iki": [
+       0,
+       0
+      ],
+      "uc": [
+       0,
+       0
+      ],
+      "sa": [
+       0,
+       0
+      ],
+      "hr": 0,
+      "sr": 0,
+      "rib": 0,
+      "ast": 0,
+      "tc": 0,
+      "blk": 0,
+      "tk": 0,
+      "faul": 0,
+      "af": 0,
+      "pm": 0,
+      "vp": 0
+     }
+    },
+    "takim": {
+     "hr": 0,
+     "sr": 0,
+     "rib": 0,
+     "tk": 0,
+     "faul": 0
+    }
+   },
+   "dep": {
+    "oyuncular": {
+     "46": {
+      "sn": 0,
+      "sayi": 0,
+      "iki": [
+       0,
+       0
+      ],
+      "uc": [
+       0,
+       0
+      ],
+      "sa": [
+       0,
+       0
+      ],
+      "hr": 0,
+      "sr": 0,
+      "rib": 0,
+      "ast": 0,
+      "tc": 0,
+      "blk": 0,
+      "tk": 0,
+      "faul": 0,
+      "af": 0,
+      "pm": 0,
+      "vp": 0
+     }
+    },
+    "takim": {
+     "hr": 0,
+     "sr": 0,
+     "rib": 0,
+     "tk": 0,
+     "faul": 0
+    }
+   }
   }
  ],
  "donemIleri": {
@@ -1972,6 +2080,32 @@
     "lider": 364,
     "degisim": 1,
     "esitlik": 2
+   }
+  },
+  "3": {
+   "ev": {
+    "tks": 0,
+    "hh": 0,
+    "is": 0,
+    "ba": 0,
+    "benc": 0,
+    "fark": 0,
+    "seri": 0,
+    "lider": 0,
+    "degisim": 0,
+    "esitlik": 0
+   },
+   "dep": {
+    "tks": 0,
+    "hh": 0,
+    "is": 0,
+    "ba": 0,
+    "benc": 0,
+    "fark": 0,
+    "seri": 0,
+    "lider": 0,
+    "degisim": 0,
+    "esitlik": 0
    }
   },
   "Y1": {
