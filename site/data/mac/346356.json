@@ -13,7 +13,7 @@
     "ad": "Ata Kahraman",
     "no": "6",
     "ilk5": true,
-    "sure": "17:51",
+    "sure": "17:52",
     "sayi": 8,
     "iki": [
      1,
@@ -37,14 +37,15 @@
     "faul": 2,
     "af": 0,
     "pm": "-2",
-    "vp": 5
+    "vp": 5,
+    "sahada": true
    },
    {
     "id": "129216",
     "ad": "Doğuş Özdemiroğlu",
     "no": "18",
     "ilk5": true,
-    "sure": "19:24",
+    "sure": "19:25",
     "sayi": 10,
     "iki": [
      3,
@@ -107,7 +108,7 @@
     "ad": "Kris Bankston",
     "no": "30",
     "ilk5": true,
-    "sure": "14:48",
+    "sure": "14:49",
     "sayi": 10,
     "iki": [
      4,
@@ -139,7 +140,7 @@
     "ad": "Shaquille Mckissic",
     "no": "77",
     "ilk5": true,
-    "sure": "16:55",
+    "sure": "16:56",
     "sayi": 3,
     "iki": [
      0,
@@ -233,7 +234,7 @@
     "ad": "Uros Trifunovic",
     "no": "10",
     "ilk5": false,
-    "sure": "15:56",
+    "sure": "15:57",
     "sayi": 5,
     "iki": [
      0,
@@ -289,8 +290,7 @@
     "faul": 2,
     "af": 4,
     "pm": "-2",
-    "vp": 3,
-    "sahada": true
+    "vp": 3
    },
    {
     "id": "778727",
@@ -421,7 +421,7 @@
     "ad": "Marcus Keene",
     "no": "1",
     "ilk5": true,
-    "sure": "16:50",
+    "sure": "16:51",
     "sayi": 15,
     "iki": [
      0,
@@ -477,8 +477,7 @@
     "faul": 1,
     "af": 0,
     "pm": "1",
-    "vp": 9,
-    "sahada": true
+    "vp": 9
    },
    {
     "id": "105532",
@@ -547,7 +546,7 @@
     "ad": "Brady Manek",
     "no": "45",
     "ilk5": true,
-    "sure": "12:48",
+    "sure": "12:49",
     "sayi": 7,
     "iki": [
      2,
@@ -579,7 +578,7 @@
     "ad": "Shaquılle Harrison",
     "no": "3",
     "ilk5": false,
-    "sure": "13:50",
+    "sure": "13:51",
     "sayi": 0,
     "iki": [
      0,
@@ -704,7 +703,7 @@
     "ad": "Akwasi Yeboah",
     "no": "15",
     "ilk5": false,
-    "sure": "9:26",
+    "sure": "9:27",
     "sayi": 2,
     "iki": [
      1,
@@ -728,7 +727,8 @@
     "faul": 1,
     "af": 1,
     "pm": "-2",
-    "vp": 0
+    "vp": 0,
+    "sahada": true
    },
    {
     "id": "741031",
@@ -766,7 +766,7 @@
     "ad": "Ege Arar",
     "no": "19",
     "ilk5": false,
-    "sure": "7:35",
+    "sure": "7:36",
     "sayi": 2,
     "iki": [
      1,
@@ -826,7 +826,7 @@
  "yayin": "beINSports",
  "canliDurum": {
   "periyot": 3,
-  "saat": "01:54",
+  "saat": "01:53",
   "uzatma": false,
   "hucum": "dep"
  },
@@ -2623,6 +2623,33 @@
       "af": 0,
       "pm": 2,
       "vp": 1
+     },
+     "15": {
+      "sn": 0,
+      "sayi": 0,
+      "iki": [
+       0,
+       0
+      ],
+      "uc": [
+       0,
+       0
+      ],
+      "sa": [
+       0,
+       0
+      ],
+      "hr": 0,
+      "sr": 0,
+      "rib": 0,
+      "ast": 0,
+      "tc": 0,
+      "blk": 0,
+      "tk": 0,
+      "faul": 0,
+      "af": 0,
+      "pm": 0,
+      "vp": 0
      }
     },
     "takim": {
