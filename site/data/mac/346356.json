@@ -451,7 +451,7 @@
     "ad": "Brandon Boston Jr.",
     "no": "5",
     "ilk5": true,
-    "sure": "4:52",
+    "sure": "4:51",
     "sayi": 0,
     "iki": [
      0,
@@ -475,8 +475,7 @@
     "faul": 0,
     "af": 0,
     "pm": "-8",
-    "vp": -1,
-    "sahada": true
+    "vp": -1
    },
    {
     "id": "105532",
@@ -547,7 +546,7 @@
     "ad": "Brady Manek",
     "no": "45",
     "ilk5": true,
-    "sure": "4:52",
+    "sure": "4:51",
     "sayi": 0,
     "iki": [
      0,
@@ -571,8 +570,7 @@
     "faul": 1,
     "af": 0,
     "pm": "-8",
-    "vp": 0,
-    "sahada": true
+    "vp": 0
    },
    {
     "id": "fiba-shaquille-harrison",
@@ -703,7 +701,7 @@
     "ad": "Akwasi Yeboah",
     "no": "15",
     "ilk5": false,
-    "sure": "0:00",
+    "sure": "0:01",
     "sayi": 0,
     "iki": [
      0,
@@ -727,14 +725,15 @@
     "faul": 0,
     "af": 0,
     "pm": "0",
-    "vp": 0
+    "vp": 0,
+    "sahada": true
    },
    {
     "id": "741031",
     "ad": "Royce Hamm Jr.",
     "no": "17",
     "ilk5": false,
-    "sure": "0:00",
+    "sure": "0:01",
     "sayi": 0,
     "iki": [
      0,
@@ -758,7 +757,8 @@
     "faul": 0,
     "af": 0,
     "pm": "0",
-    "vp": 0
+    "vp": 0,
+    "sahada": true
    },
    {
     "id": "129295",
@@ -1203,6 +1203,60 @@
       "faul": 1,
       "af": 0,
       "pm": -8,
+      "vp": 0
+     },
+     "15": {
+      "sn": 0,
+      "sayi": 0,
+      "iki": [
+       0,
+       0
+      ],
+      "uc": [
+       0,
+       0
+      ],
+      "sa": [
+       0,
+       0
+      ],
+      "hr": 0,
+      "sr": 0,
+      "rib": 0,
+      "ast": 0,
+      "tc": 0,
+      "blk": 0,
+      "tk": 0,
+      "faul": 0,
+      "af": 0,
+      "pm": 0,
+      "vp": 0
+     },
+     "17": {
+      "sn": 0,
+      "sayi": 0,
+      "iki": [
+       0,
+       0
+      ],
+      "uc": [
+       0,
+       0
+      ],
+      "sa": [
+       0,
+       0
+      ],
+      "hr": 0,
+      "sr": 0,
+      "rib": 0,
+      "ast": 0,
+      "tc": 0,
+      "blk": 0,
+      "tk": 0,
+      "faul": 0,
+      "af": 0,
+      "pm": 0,
       "vp": 0
      }
     },
