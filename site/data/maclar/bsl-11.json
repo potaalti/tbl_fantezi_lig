@@ -72,13 +72,19 @@
    "lig": "bsl",
    "hafta": 11,
    "tarih": "2026-12-13T13:00:00",
-   "durum": "oynanmadi",
+   "durum": "canli",
    "ev": "TÜRK TELEKOM",
    "dep": "TRABZONSPOR",
-   "evSkor": null,
-   "depSkor": null,
+   "evSkor": "0",
+   "depSkor": "0",
    "salon": "Ankara Spor Salonu",
-   "yayin": "beINSports"
+   "yayin": "beINSports",
+   "canliDurum": {
+    "periyot": 1,
+    "saat": "09:58",
+    "uzatma": false,
+    "hucum": "ev"
+   }
   },
   {
    "id": 346359,
