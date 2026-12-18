@@ -1,43 +1,5 @@
 [
  {
-  "matchId": 346386,
-  "activityName": "BSL 2026-2027",
-  "activityId": 22214,
-  "activityDisplayName": "Türkiye Sigorta Basketbol Süper Ligi",
-  "activityCode": "bsl",
-  "seasonId": 174,
-  "season": "2026-2027",
-  "matchDate": "2027-01-09T00:00:00",
-  "matchDateOnly": "2027-01-09",
-  "matchTime": "00:00",
-  "week": "15. Hafta",
-  "halfValue": "1",
-  "homeTeam": {
-   "id": 265991,
-   "name": "BAHÇEŞEHİR KOLEJİ",
-   "logoUrl": "https://tbf.org.tr/res/53344392-b4e7-4ad5-a6f3-84a49b083a7c_BaheehirKoleji.png",
-   "score": "",
-   "isHome": true
-  },
-  "awayTeam": {
-   "id": 266026,
-   "name": "GALATASARAY MCT TECHNIC",
-   "logoUrl": "https://tbf.org.tr/res/27c5991a-e2b8-4699-977f-94ff7a3db973_GalatasarayMCTTechnic.png",
-   "score": "",
-   "isHome": false
-  },
-  "youtubeLink": "",
-  "broadcastChannel": "",
-  "isFavorite": false,
-  "cinsiyet": "Erkek",
-  "matchStatusId": 19,
-  "salonAdi": "Sinan Erdem Spor Salonu",
-  "matchCode": "1EA5024",
-  "genuisId": "",
-  "hasUzatma": false,
-  "il": "İSTANBUL"
- },
- {
   "matchId": 346388,
   "activityName": "BSL 2026-2027",
   "activityId": 22214,
@@ -264,6 +226,44 @@
   "genuisId": "",
   "hasUzatma": false,
   "il": "DENİZLİ"
+ },
+ {
+  "matchId": 346386,
+  "activityName": "BSL 2026-2027",
+  "activityId": 22214,
+  "activityDisplayName": "Türkiye Sigorta Basketbol Süper Ligi",
+  "activityCode": "bsl",
+  "seasonId": 174,
+  "season": "2026-2027",
+  "matchDate": "2027-01-10T18:00:00",
+  "matchDateOnly": "2027-01-10",
+  "matchTime": "18:00",
+  "week": "15. Hafta",
+  "halfValue": "1",
+  "homeTeam": {
+   "id": 265991,
+   "name": "BAHÇEŞEHİR KOLEJİ",
+   "logoUrl": "https://tbf.org.tr/res/53344392-b4e7-4ad5-a6f3-84a49b083a7c_BaheehirKoleji.png",
+   "score": "",
+   "isHome": true
+  },
+  "awayTeam": {
+   "id": 266026,
+   "name": "GALATASARAY MCT TECHNIC",
+   "logoUrl": "https://tbf.org.tr/res/27c5991a-e2b8-4699-977f-94ff7a3db973_GalatasarayMCTTechnic.png",
+   "score": "",
+   "isHome": false
+  },
+  "youtubeLink": "",
+  "broadcastChannel": "beINSports",
+  "isFavorite": false,
+  "cinsiyet": "Erkek",
+  "matchStatusId": 4,
+  "salonAdi": "Sinan Erdem Spor Salonu",
+  "matchCode": "1EA5024",
+  "genuisId": "",
+  "hasUzatma": false,
+  "il": "İSTANBUL"
  },
  {
   "matchId": 346391,
