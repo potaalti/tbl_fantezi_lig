@@ -16434,7 +16434,7 @@
     "id": "791041",
     "ad": "Shaquille Marshawn Harrison",
     "takim": "TRABZONSPOR",
-    "pm": 6,
+    "pm": 5,
     "fark": 9,
     "mac": 1,
     "ulke": "ABD"
@@ -16443,28 +16443,28 @@
     "id": "779255",
     "ad": "Marcus Keene",
     "takim": "TRABZONSPOR",
-    "pm": 5,
+    "pm": 4,
     "fark": 9,
     "mac": 1,
     "ulke": "ABD"
+   },
+   {
+    "id": "779274",
+    "ad": "Oumar Ballo",
+    "takim": "GALATASARAY MCT TECHNIC",
+    "pm": 3,
+    "fark": -9,
+    "mac": 1,
+    "ulke": "MALİ"
    },
    {
     "id": "735812",
     "ad": "Brandon Boston Jr.",
     "takim": "TRABZONSPOR",
-    "pm": 4,
+    "pm": 3,
     "fark": 9,
     "mac": 1,
     "ulke": "ABD"
-   },
-   {
-    "id": "fiba-troy-sav",
-    "ad": "Troy Şav",
-    "takim": "TRABZONSPOR",
-    "pm": 4,
-    "fark": 9,
-    "mac": 1,
-    "ulke": ""
    },
    {
     "id": "192987",
@@ -16476,13 +16476,13 @@
     "ulke": "TÜRKİYE"
    },
    {
-    "id": "779274",
-    "ad": "Oumar Ballo",
-    "takim": "GALATASARAY MCT TECHNIC",
-    "pm": 2,
-    "fark": -9,
+    "id": "fiba-troy-sav",
+    "ad": "Troy Şav",
+    "takim": "TRABZONSPOR",
+    "pm": 3,
+    "fark": 9,
     "mac": 1,
-    "ulke": "MALİ"
+    "ulke": ""
    },
    {
     "id": "250129",
@@ -16506,7 +16506,7 @@
     "id": "779275",
     "ad": "Chimezie Metu",
     "takim": "GALATASARAY MCT TECHNIC",
-    "pm": -1,
+    "pm": 0,
     "fark": -9,
     "mac": 1,
     "ulke": "ABD"
@@ -16515,7 +16515,7 @@
     "id": "500054",
     "ad": "Dyshawn Pierre",
     "takim": "GALATASARAY MCT TECHNIC",
-    "pm": -1,
+    "pm": 0,
     "fark": -9,
     "mac": 1,
     "ulke": "KANADA"
@@ -16530,6 +16530,15 @@
     "ulke": "ABD"
    },
    {
+    "id": "779277",
+    "ad": "Nikola Ivanovic",
+    "takim": "GALATASARAY MCT TECHNIC",
+    "pm": -2,
+    "fark": -9,
+    "mac": 1,
+    "ulke": "KARADAĞ"
+   },
+   {
     "id": "781548",
     "ad": "Kj Simpson",
     "takim": "GALATASARAY MCT TECHNIC",
@@ -16539,19 +16548,10 @@
     "ulke": "ABD"
    },
    {
-    "id": "779277",
-    "ad": "Nikola Ivanovic",
-    "takim": "GALATASARAY MCT TECHNIC",
-    "pm": -3,
-    "fark": -9,
-    "mac": 1,
-    "ulke": "KARADAĞ"
-   },
-   {
     "id": "668986",
     "ad": "Tyler Cook",
     "takim": "TRABZONSPOR",
-    "pm": -7,
+    "pm": -8,
     "fark": 9,
     "mac": 1,
     "ulke": "ABD"
@@ -16561,6 +16561,15 @@
     "ad": "Berkan Durmaz",
     "takim": "GALATASARAY MCT TECHNIC",
     "pm": -9,
+    "fark": -9,
+    "mac": 1,
+    "ulke": "TÜRKİYE"
+   },
+   {
+    "id": "54128",
+    "ad": "Buğrahan Tuncer",
+    "takim": "GALATASARAY MCT TECHNIC",
+    "pm": -11,
     "fark": -9,
     "mac": 1,
     "ulke": "TÜRKİYE"
@@ -16582,15 +16591,6 @@
     "fark": -9,
     "mac": 1,
     "ulke": "SIRBİSTAN"
-   },
-   {
-    "id": "54128",
-    "ad": "Buğrahan Tuncer",
-    "takim": "GALATASARAY MCT TECHNIC",
-    "pm": -12,
-    "fark": -9,
-    "mac": 1,
-    "ulke": "TÜRKİYE"
    }
   ]
  },
@@ -16824,7 +16824,7 @@
    "id": "54128",
    "ad": "Buğrahan Tuncer",
    "takim": "GALATASARAY MCT TECHNIC",
-   "pm": 39,
+   "pm": 40,
    "fark": 36,
    "mac": 11,
    "ulke": "TÜRKİYE"
@@ -16884,6 +16884,15 @@
    "ulke": "ABD"
   },
   {
+   "id": "779275",
+   "ad": "Chimezie Metu",
+   "takim": "GALATASARAY MCT TECHNIC",
+   "pm": 35,
+   "fark": 59,
+   "mac": 12,
+   "ulke": "ABD"
+  },
+  {
    "id": "735850",
    "ad": "Kai Jones",
    "takim": "ANADOLU EFES",
@@ -16900,15 +16909,6 @@
    "fark": 78,
    "mac": 10,
    "ulke": "TÜRKİYE"
-  },
-  {
-   "id": "779275",
-   "ad": "Chimezie Metu",
-   "takim": "GALATASARAY MCT TECHNIC",
-   "pm": 34,
-   "fark": 59,
-   "mac": 12,
-   "ulke": "ABD"
   },
   {
    "id": "157002",
@@ -17253,6 +17253,24 @@
    "ulke": "ABD"
   },
   {
+   "id": "779277",
+   "ad": "Nikola Ivanovic",
+   "takim": "GALATASARAY MCT TECHNIC",
+   "pm": 7,
+   "fark": 15,
+   "mac": 6,
+   "ulke": "KARADAĞ"
+  },
+  {
+   "id": "500054",
+   "ad": "Dyshawn Pierre",
+   "takim": "GALATASARAY MCT TECHNIC",
+   "pm": 7,
+   "fark": 26,
+   "mac": 10,
+   "ulke": "KANADA"
+  },
+  {
    "id": "386832",
    "ad": "Will Clyburn",
    "takim": "FENERBAHÇE TARFİN",
@@ -17278,24 +17296,6 @@
    "fark": -3,
    "mac": 4,
    "ulke": "ABD"
-  },
-  {
-   "id": "779277",
-   "ad": "Nikola Ivanovic",
-   "takim": "GALATASARAY MCT TECHNIC",
-   "pm": 6,
-   "fark": 15,
-   "mac": 6,
-   "ulke": "KARADAĞ"
-  },
-  {
-   "id": "500054",
-   "ad": "Dyshawn Pierre",
-   "takim": "GALATASARAY MCT TECHNIC",
-   "pm": 6,
-   "fark": 26,
-   "mac": 10,
-   "ulke": "KANADA"
   },
   {
    "id": "776570",
@@ -17352,15 +17352,6 @@
    "ulke": "ABD"
   },
   {
-   "id": "fiba-troy-sav",
-   "ad": "Troy Şav",
-   "takim": "TRABZONSPOR",
-   "pm": 4,
-   "fark": 9,
-   "mac": 1,
-   "ulke": ""
-  },
-  {
    "id": "509422",
    "ad": "Erdinç Alex Koyun",
    "takim": "ANADOLU EFES",
@@ -17395,6 +17386,15 @@
    "fark": -4,
    "mac": 4,
    "ulke": "ABD"
+  },
+  {
+   "id": "fiba-troy-sav",
+   "ad": "Troy Şav",
+   "takim": "TRABZONSPOR",
+   "pm": 3,
+   "fark": 9,
+   "mac": 1,
+   "ulke": ""
   },
   {
    "id": "753775",
@@ -17541,15 +17541,6 @@
    "ulke": "TÜRKİYE"
   },
   {
-   "id": "791041",
-   "ad": "Shaquille Marshawn Harrison",
-   "takim": "TRABZONSPOR",
-   "pm": 0,
-   "fark": -8,
-   "mac": 2,
-   "ulke": "ABD"
-  },
-  {
    "id": "447092",
    "ad": "Mustafa Yiğit Açar",
    "takim": "BAHÇEŞEHİR KOLEJİ",
@@ -17631,6 +17622,15 @@
    "ulke": "TÜRKİYE"
   },
   {
+   "id": "791041",
+   "ad": "Shaquille Marshawn Harrison",
+   "takim": "TRABZONSPOR",
+   "pm": -1,
+   "fark": -8,
+   "mac": 2,
+   "ulke": "ABD"
+  },
+  {
    "id": "444994",
    "ad": "Ata Vatansever",
    "takim": "TÜRK TELEKOM",
@@ -17667,6 +17667,15 @@
    "ulke": "TÜRKİYE"
   },
   {
+   "id": "779274",
+   "ad": "Oumar Ballo",
+   "takim": "GALATASARAY MCT TECHNIC",
+   "pm": -2,
+   "fark": 59,
+   "mac": 12,
+   "ulke": "MALİ"
+  },
+  {
    "id": "508583",
    "ad": "Darius Karutasu",
    "takim": "ANADOLU EFES",
@@ -17692,15 +17701,6 @@
    "fark": 2,
    "mac": 2,
    "ulke": "TÜRKİYE"
-  },
-  {
-   "id": "779274",
-   "ad": "Oumar Ballo",
-   "takim": "GALATASARAY MCT TECHNIC",
-   "pm": -3,
-   "fark": 59,
-   "mac": 12,
-   "ulke": "MALİ"
   },
   {
    "id": "778310",
@@ -18516,7 +18516,7 @@
    "id": "668986",
    "ad": "Tyler Cook",
    "takim": "TRABZONSPOR",
-   "pm": -39,
+   "pm": -40,
    "fark": -39,
    "mac": 3,
    "ulke": "ABD"
@@ -18525,7 +18525,7 @@
    "id": "735812",
    "ad": "Brandon Boston Jr.",
    "takim": "TRABZONSPOR",
-   "pm": -41,
+   "pm": -42,
    "fark": -64,
    "mac": 7,
    "ulke": "ABD"
@@ -18606,7 +18606,7 @@
    "id": "779255",
    "ad": "Marcus Keene",
    "takim": "TRABZONSPOR",
-   "pm": -54,
+   "pm": -55,
    "fark": -62,
    "mac": 12,
    "ulke": "ABD"
