@@ -15,7 +15,7 @@
    "yayin": "Youtube / TBF TV",
    "canliDurum": {
     "periyot": 4,
-    "saat": "08:46",
+    "saat": "07:54",
     "uzatma": false,
     "hucum": "dep"
    }
@@ -28,13 +28,13 @@
    "durum": "canli",
    "ev": "FİNALSPOR",
    "dep": "MKE ANKARAGÜCÜ",
-   "evSkor": "35",
+   "evSkor": "37",
    "depSkor": "31",
    "salon": "Tofaş Spor Salonu",
    "yayin": "Youtube / TBF TV",
    "canliDurum": {
     "periyot": 2,
-    "saat": "06:08",
+    "saat": "05:22",
     "uzatma": false,
     "hucum": "ev"
    }
@@ -44,13 +44,19 @@
    "lig": "tbl",
    "hafta": 16,
    "tarih": "2026-12-19T16:30:00",
-   "durum": "oynanmadi",
+   "durum": "canli",
    "ev": "KEÇİÖREN BELEDİYESİ BAĞLUM",
    "dep": "KONYA BÜYÜKŞEHİR BELEDİYESİ SPOR",
-   "evSkor": null,
-   "depSkor": null,
+   "evSkor": "0",
+   "depSkor": "0",
    "salon": "TOBB ETÜ Spor Salonu",
-   "yayin": "HT SPOR"
+   "yayin": "HT SPOR",
+   "canliDurum": {
+    "periyot": 1,
+    "saat": "09:27",
+    "uzatma": false,
+    "hucum": null
+   }
   },
   {
    "id": 346032,
@@ -123,7 +129,7 @@
    "ad": "Kyle Robert Cardaci",
    "takim": "TED ANKARA KOLEJLİLER",
    "vp": 1,
-   "saniye": 1424,
+   "saniye": 1476,
    "maclar": [
     346039
    ],
@@ -285,7 +291,7 @@
    "ad": "Can Sayın",
    "takim": "TED ANKARA KOLEJLİLER",
    "vp": 2,
-   "saniye": 288,
+   "saniye": 340,
    "maclar": [
     346039
    ],
@@ -338,8 +344,8 @@
   "380030": {
    "ad": "Tan Ayyıldız",
    "takim": "TED ANKARA KOLEJLİLER",
-   "vp": 1,
-   "saniye": 201,
+   "vp": 0,
+   "saniye": 253,
    "maclar": [
     346039
    ],
@@ -355,7 +361,7 @@
    ],
    "sah": [
     0,
-    1
+    2
    ],
    "sa": [
     0,
@@ -365,15 +371,15 @@
   "408965": {
    "ad": "Eren Karakaya",
    "takim": "TED ANKARA KOLEJLİLER",
-   "vp": 3,
-   "saniye": 853,
+   "vp": 5,
+   "saniye": 905,
    "maclar": [
     346039
    ],
    "sayi": 1,
-   "rib": 2,
+   "rib": 3,
    "ast": 1,
-   "tc": 1,
+   "tc": 2,
    "blk": 1,
    "tk": 2,
    "uc": [
@@ -419,8 +425,8 @@
   "363336": {
    "ad": "Doğukan Seyhan",
    "takim": "TED ANKARA KOLEJLİLER",
-   "vp": 0,
-   "saniye": 74,
+   "vp": -1,
+   "saniye": 126,
    "maclar": [
     346039
    ],
@@ -429,7 +435,7 @@
    "ast": 0,
    "tc": 0,
    "blk": 0,
-   "tk": 0,
+   "tk": 1,
    "uc": [
     0,
     0
@@ -501,7 +507,7 @@
    "ad": "Utku Yücedağ",
    "takim": "GAZİANTEP BASKETBOL",
    "vp": 5,
-   "saniye": 637,
+   "saniye": 689,
    "maclar": [
     346039
    ],
@@ -582,7 +588,7 @@
    "ad": "Sarp Coşkun",
    "takim": "GAZİANTEP BASKETBOL",
    "vp": 9,
-   "saniye": 1067,
+   "saniye": 1119,
    "maclar": [
     346039
    ],
@@ -609,7 +615,7 @@
    "ad": "Erdem İlter",
    "takim": "GAZİANTEP BASKETBOL",
    "vp": 3,
-   "saniye": 587,
+   "saniye": 639,
    "maclar": [
     346039
    ],
@@ -716,13 +722,13 @@
   "132328": {
    "ad": "Mehmet Fırat Alemdaroğlu",
    "takim": "GAZİANTEP BASKETBOL",
-   "vp": 1,
-   "saniye": 271,
+   "vp": 2,
+   "saniye": 323,
    "maclar": [
     346039
    ],
    "sayi": 2,
-   "rib": 1,
+   "rib": 2,
    "ast": 0,
    "tc": 0,
    "blk": 0,
@@ -743,24 +749,24 @@
   "210255": {
    "ad": "Emre Tanışan",
    "takim": "GAZİANTEP BASKETBOL",
-   "vp": 4,
-   "saniye": 625,
+   "vp": 3,
+   "saniye": 677,
    "maclar": [
     346039
    ],
    "sayi": 4,
    "rib": 2,
    "ast": 0,
-   "tc": 0,
+   "tc": 1,
    "blk": 0,
-   "tk": 1,
+   "tk": 2,
    "uc": [
     0,
-    0
+    1
    ],
    "sah": [
     2,
-    3
+    4
    ],
    "sa": [
     0,
@@ -771,7 +777,7 @@
    "ad": "Fredrick Earl Cleveland",
    "takim": "FİNALSPOR",
    "vp": 2,
-   "saniye": 443,
+   "saniye": 490,
    "maclar": [
     346036
    ],
@@ -852,7 +858,7 @@
    "ad": "Arda Berk Kaya",
    "takim": "FİNALSPOR",
    "vp": 8,
-   "saniye": 399,
+   "saniye": 446,
    "maclar": [
     346036
    ],
@@ -879,7 +885,7 @@
    "ad": "Eric Buckner",
    "takim": "FİNALSPOR",
    "vp": 9,
-   "saniye": 621,
+   "saniye": 668,
    "maclar": [
     346036
    ],
@@ -906,7 +912,7 @@
    "ad": "Can Özcan",
    "takim": "FİNALSPOR",
    "vp": 2,
-   "saniye": 115,
+   "saniye": 162,
    "maclar": [
     346036
    ],
@@ -986,12 +992,12 @@
   "98663": {
    "ad": "Tayfun Erülkü",
    "takim": "FİNALSPOR",
-   "vp": 6,
-   "saniye": 510,
+   "vp": 8,
+   "saniye": 557,
    "maclar": [
     346036
    ],
-   "sayi": 2,
+   "sayi": 4,
    "rib": 3,
    "ast": 2,
    "tc": 0,
@@ -1002,8 +1008,8 @@
     0
    ],
    "sah": [
-    1,
-    1
+    2,
+    2
    ],
    "sa": [
     0,
@@ -1094,8 +1100,8 @@
   "430940": {
    "ad": "Jacob Pullen",
    "takim": "MKE ANKARAGÜCÜ",
-   "vp": 14,
-   "saniye": 831,
+   "vp": 13,
+   "saniye": 878,
    "maclar": [
     346036
    ],
@@ -1111,7 +1117,7 @@
    ],
    "sah": [
     5,
-    9
+    10
    ],
    "sa": [
     1,
@@ -1122,7 +1128,7 @@
    "ad": "Tyler Harris",
    "takim": "MKE ANKARAGÜCÜ",
    "vp": 0,
-   "saniye": 831,
+   "saniye": 863,
    "maclar": [
     346036
    ],
@@ -1257,7 +1263,7 @@
    "ad": "Bora Satır",
    "takim": "MKE ANKARAGÜCÜ",
    "vp": 4,
-   "saniye": 493,
+   "saniye": 540,
    "maclar": [
     346036
    ],
@@ -1284,7 +1290,7 @@
    "ad": "Erbey Kemal Paltacı",
    "takim": "MKE ANKARAGÜCÜ",
    "vp": 0,
-   "saniye": 0,
+   "saniye": 15,
    "maclar": [
     346036
    ],
@@ -1311,7 +1317,7 @@
    "ad": "Mevlüt Melih Doğan",
    "takim": "MKE ANKARAGÜCÜ",
    "vp": 10,
-   "saniye": 406,
+   "saniye": 453,
    "maclar": [
     346036
    ],
@@ -1392,7 +1398,7 @@
    "ad": "Emirali Göktürk",
    "takim": "MKE ANKARAGÜCÜ",
    "vp": 2,
-   "saniye": 406,
+   "saniye": 453,
    "maclar": [
     346036
    ],
@@ -1413,6 +1419,654 @@
    "sa": [
     0,
     1
+   ]
+  },
+  "332037": {
+   "ad": "Emir Apaydın",
+   "takim": "KEÇİÖREN BELEDİYESİ BAĞLUM",
+   "vp": 0,
+   "saniye": 39,
+   "maclar": [
+    346037
+   ],
+   "sayi": 0,
+   "rib": 0,
+   "ast": 0,
+   "tc": 0,
+   "blk": 0,
+   "tk": 0,
+   "uc": [
+    0,
+    0
+   ],
+   "sah": [
+    0,
+    0
+   ],
+   "sa": [
+    0,
+    0
+   ]
+  },
+  "500173": {
+   "ad": "Kahlil Dukes",
+   "takim": "KEÇİÖREN BELEDİYESİ BAĞLUM",
+   "vp": 0,
+   "saniye": 39,
+   "maclar": [
+    346037
+   ],
+   "sayi": 0,
+   "rib": 0,
+   "ast": 0,
+   "tc": 0,
+   "blk": 0,
+   "tk": 0,
+   "uc": [
+    0,
+    0
+   ],
+   "sah": [
+    0,
+    0
+   ],
+   "sa": [
+    0,
+    0
+   ]
+  },
+  "623478": {
+   "ad": "Jamari Traylor",
+   "takim": "KEÇİÖREN BELEDİYESİ BAĞLUM",
+   "vp": 1,
+   "saniye": 39,
+   "maclar": [
+    346037
+   ],
+   "sayi": 0,
+   "rib": 1,
+   "ast": 0,
+   "tc": 0,
+   "blk": 0,
+   "tk": 0,
+   "uc": [
+    0,
+    0
+   ],
+   "sah": [
+    0,
+    0
+   ],
+   "sa": [
+    0,
+    0
+   ]
+  },
+  "109425": {
+   "ad": "Oğuzhan Tosun",
+   "takim": "KEÇİÖREN BELEDİYESİ BAĞLUM",
+   "vp": 0,
+   "saniye": 39,
+   "maclar": [
+    346037
+   ],
+   "sayi": 0,
+   "rib": 0,
+   "ast": 0,
+   "tc": 0,
+   "blk": 0,
+   "tk": 0,
+   "uc": [
+    0,
+    0
+   ],
+   "sah": [
+    0,
+    0
+   ],
+   "sa": [
+    0,
+    0
+   ]
+  },
+  "261226": {
+   "ad": "Efe Sert",
+   "takim": "KEÇİÖREN BELEDİYESİ BAĞLUM",
+   "vp": -1,
+   "saniye": 39,
+   "maclar": [
+    346037
+   ],
+   "sayi": 0,
+   "rib": 0,
+   "ast": 0,
+   "tc": 0,
+   "blk": 0,
+   "tk": 0,
+   "uc": [
+    0,
+    0
+   ],
+   "sah": [
+    0,
+    1
+   ],
+   "sa": [
+    0,
+    0
+   ]
+  },
+  "460265": {
+   "ad": "Efe Kemal Akayın",
+   "takim": "KEÇİÖREN BELEDİYESİ BAĞLUM",
+   "vp": 0,
+   "saniye": 0,
+   "maclar": [
+    346037
+   ],
+   "sayi": 0,
+   "rib": 0,
+   "ast": 0,
+   "tc": 0,
+   "blk": 0,
+   "tk": 0,
+   "uc": [
+    0,
+    0
+   ],
+   "sah": [
+    0,
+    0
+   ],
+   "sa": [
+    0,
+    0
+   ]
+  },
+  "257055": {
+   "ad": "Zahid İsaoğlu",
+   "takim": "KEÇİÖREN BELEDİYESİ BAĞLUM",
+   "vp": 0,
+   "saniye": 0,
+   "maclar": [
+    346037
+   ],
+   "sayi": 0,
+   "rib": 0,
+   "ast": 0,
+   "tc": 0,
+   "blk": 0,
+   "tk": 0,
+   "uc": [
+    0,
+    0
+   ],
+   "sah": [
+    0,
+    0
+   ],
+   "sa": [
+    0,
+    0
+   ]
+  },
+  "247538": {
+   "ad": "Ayberk Olmaz",
+   "takim": "KEÇİÖREN BELEDİYESİ BAĞLUM",
+   "vp": 0,
+   "saniye": 0,
+   "maclar": [
+    346037
+   ],
+   "sayi": 0,
+   "rib": 0,
+   "ast": 0,
+   "tc": 0,
+   "blk": 0,
+   "tk": 0,
+   "uc": [
+    0,
+    0
+   ],
+   "sah": [
+    0,
+    0
+   ],
+   "sa": [
+    0,
+    0
+   ]
+  },
+  "230701": {
+   "ad": "Eray Aydoğan",
+   "takim": "KEÇİÖREN BELEDİYESİ BAĞLUM",
+   "vp": 0,
+   "saniye": 0,
+   "maclar": [
+    346037
+   ],
+   "sayi": 0,
+   "rib": 0,
+   "ast": 0,
+   "tc": 0,
+   "blk": 0,
+   "tk": 0,
+   "uc": [
+    0,
+    0
+   ],
+   "sah": [
+    0,
+    0
+   ],
+   "sa": [
+    0,
+    0
+   ]
+  },
+  "380032": {
+   "ad": "Arda Birkeser",
+   "takim": "KEÇİÖREN BELEDİYESİ BAĞLUM",
+   "vp": 0,
+   "saniye": 0,
+   "maclar": [
+    346037
+   ],
+   "sayi": 0,
+   "rib": 0,
+   "ast": 0,
+   "tc": 0,
+   "blk": 0,
+   "tk": 0,
+   "uc": [
+    0,
+    0
+   ],
+   "sah": [
+    0,
+    0
+   ],
+   "sa": [
+    0,
+    0
+   ]
+  },
+  "53706": {
+   "ad": "Uğur Can Aksoy",
+   "takim": "KEÇİÖREN BELEDİYESİ BAĞLUM",
+   "vp": 0,
+   "saniye": 0,
+   "maclar": [
+    346037
+   ],
+   "sayi": 0,
+   "rib": 0,
+   "ast": 0,
+   "tc": 0,
+   "blk": 0,
+   "tk": 0,
+   "uc": [
+    0,
+    0
+   ],
+   "sah": [
+    0,
+    0
+   ],
+   "sa": [
+    0,
+    0
+   ]
+  },
+  "401353": {
+   "ad": "Mert Can Yılmam",
+   "takim": "KEÇİÖREN BELEDİYESİ BAĞLUM",
+   "vp": 0,
+   "saniye": 0,
+   "maclar": [
+    346037
+   ],
+   "sayi": 0,
+   "rib": 0,
+   "ast": 0,
+   "tc": 0,
+   "blk": 0,
+   "tk": 0,
+   "uc": [
+    0,
+    0
+   ],
+   "sah": [
+    0,
+    0
+   ],
+   "sa": [
+    0,
+    0
+   ]
+  },
+  "218578": {
+   "ad": "Ömer Yasir Küçük",
+   "takim": "KONYA BÜYÜKŞEHİR BELEDİYESİ SPOR",
+   "vp": 1,
+   "saniye": 39,
+   "maclar": [
+    346037
+   ],
+   "sayi": 0,
+   "rib": 0,
+   "ast": 0,
+   "tc": 0,
+   "blk": 1,
+   "tk": 0,
+   "uc": [
+    0,
+    0
+   ],
+   "sah": [
+    0,
+    0
+   ],
+   "sa": [
+    0,
+    0
+   ]
+  },
+  "223164": {
+   "ad": "Serkan Menteşe",
+   "takim": "KONYA BÜYÜKŞEHİR BELEDİYESİ SPOR",
+   "vp": 0,
+   "saniye": 39,
+   "maclar": [
+    346037
+   ],
+   "sayi": 0,
+   "rib": 0,
+   "ast": 0,
+   "tc": 0,
+   "blk": 0,
+   "tk": 0,
+   "uc": [
+    0,
+    0
+   ],
+   "sah": [
+    0,
+    0
+   ],
+   "sa": [
+    0,
+    0
+   ]
+  },
+  "779069": {
+   "ad": "Kendall Munson",
+   "takim": "KONYA BÜYÜKŞEHİR BELEDİYESİ SPOR",
+   "vp": -1,
+   "saniye": 39,
+   "maclar": [
+    346037
+   ],
+   "sayi": 0,
+   "rib": 0,
+   "ast": 0,
+   "tc": 0,
+   "blk": 0,
+   "tk": 0,
+   "uc": [
+    0,
+    0
+   ],
+   "sah": [
+    0,
+    1
+   ],
+   "sa": [
+    0,
+    0
+   ]
+  },
+  "211415": {
+   "ad": "Cengizhan İvedi",
+   "takim": "KONYA BÜYÜKŞEHİR BELEDİYESİ SPOR",
+   "vp": 0,
+   "saniye": 39,
+   "maclar": [
+    346037
+   ],
+   "sayi": 0,
+   "rib": 0,
+   "ast": 0,
+   "tc": 0,
+   "blk": 0,
+   "tk": 0,
+   "uc": [
+    0,
+    0
+   ],
+   "sah": [
+    0,
+    0
+   ],
+   "sa": [
+    0,
+    0
+   ]
+  },
+  "14106": {
+   "ad": "Doğan Şenli",
+   "takim": "KONYA BÜYÜKŞEHİR BELEDİYESİ SPOR",
+   "vp": 1,
+   "saniye": 39,
+   "maclar": [
+    346037
+   ],
+   "sayi": 0,
+   "rib": 1,
+   "ast": 0,
+   "tc": 0,
+   "blk": 0,
+   "tk": 0,
+   "uc": [
+    0,
+    0
+   ],
+   "sah": [
+    0,
+    0
+   ],
+   "sa": [
+    0,
+    0
+   ]
+  },
+  "219716": {
+   "ad": "Sedat Ali Karagülle",
+   "takim": "KONYA BÜYÜKŞEHİR BELEDİYESİ SPOR",
+   "vp": 0,
+   "saniye": 0,
+   "maclar": [
+    346037
+   ],
+   "sayi": 0,
+   "rib": 0,
+   "ast": 0,
+   "tc": 0,
+   "blk": 0,
+   "tk": 0,
+   "uc": [
+    0,
+    0
+   ],
+   "sah": [
+    0,
+    0
+   ],
+   "sa": [
+    0,
+    0
+   ]
+  },
+  "782891": {
+   "ad": "Robert Smith",
+   "takim": "KONYA BÜYÜKŞEHİR BELEDİYESİ SPOR",
+   "vp": 0,
+   "saniye": 0,
+   "maclar": [
+    346037
+   ],
+   "sayi": 0,
+   "rib": 0,
+   "ast": 0,
+   "tc": 0,
+   "blk": 0,
+   "tk": 0,
+   "uc": [
+    0,
+    0
+   ],
+   "sah": [
+    0,
+    0
+   ],
+   "sa": [
+    0,
+    0
+   ]
+  },
+  "357281": {
+   "ad": "Yiğit Karalar",
+   "takim": "KONYA BÜYÜKŞEHİR BELEDİYESİ SPOR",
+   "vp": 0,
+   "saniye": 0,
+   "maclar": [
+    346037
+   ],
+   "sayi": 0,
+   "rib": 0,
+   "ast": 0,
+   "tc": 0,
+   "blk": 0,
+   "tk": 0,
+   "uc": [
+    0,
+    0
+   ],
+   "sah": [
+    0,
+    0
+   ],
+   "sa": [
+    0,
+    0
+   ]
+  },
+  "488870": {
+   "ad": "Yiğit Çoban",
+   "takim": "KONYA BÜYÜKŞEHİR BELEDİYESİ SPOR",
+   "vp": 0,
+   "saniye": 0,
+   "maclar": [
+    346037
+   ],
+   "sayi": 0,
+   "rib": 0,
+   "ast": 0,
+   "tc": 0,
+   "blk": 0,
+   "tk": 0,
+   "uc": [
+    0,
+    0
+   ],
+   "sah": [
+    0,
+    0
+   ],
+   "sa": [
+    0,
+    0
+   ]
+  },
+  "362839": {
+   "ad": "Mustafa Faruk Yerkazanoğlu",
+   "takim": "KONYA BÜYÜKŞEHİR BELEDİYESİ SPOR",
+   "vp": 0,
+   "saniye": 0,
+   "maclar": [
+    346037
+   ],
+   "sayi": 0,
+   "rib": 0,
+   "ast": 0,
+   "tc": 0,
+   "blk": 0,
+   "tk": 0,
+   "uc": [
+    0,
+    0
+   ],
+   "sah": [
+    0,
+    0
+   ],
+   "sa": [
+    0,
+    0
+   ]
+  },
+  "330206": {
+   "ad": "Arda Midye",
+   "takim": "KONYA BÜYÜKŞEHİR BELEDİYESİ SPOR",
+   "vp": 0,
+   "saniye": 0,
+   "maclar": [
+    346037
+   ],
+   "sayi": 0,
+   "rib": 0,
+   "ast": 0,
+   "tc": 0,
+   "blk": 0,
+   "tk": 0,
+   "uc": [
+    0,
+    0
+   ],
+   "sah": [
+    0,
+    0
+   ],
+   "sa": [
+    0,
+    0
+   ]
+  },
+  "640045": {
+   "ad": "Okay Camgöz",
+   "takim": "KONYA BÜYÜKŞEHİR BELEDİYESİ SPOR",
+   "vp": 0,
+   "saniye": 0,
+   "maclar": [
+    346037
+   ],
+   "sayi": 0,
+   "rib": 0,
+   "ast": 0,
+   "tc": 0,
+   "blk": 0,
+   "tk": 0,
+   "uc": [
+    0,
+    0
+   ],
+   "sah": [
+    0,
+    0
+   ],
+   "sa": [
+    0,
+    0
    ]
   }
  }
