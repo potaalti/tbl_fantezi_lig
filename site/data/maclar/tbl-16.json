@@ -7,13 +7,19 @@
    "lig": "tbl",
    "hafta": 16,
    "tarih": "2026-12-19T15:00:00",
-   "durum": "oynanmadi",
+   "durum": "canli",
    "ev": "TED ANKARA KOLEJLİLER",
    "dep": "GAZİANTEP BASKETBOL",
-   "evSkor": null,
-   "depSkor": null,
+   "evSkor": "50",
+   "depSkor": "89",
    "salon": "Gölbaşı Spor Salonu",
-   "yayin": "Youtube / TBF TV"
+   "yayin": "Youtube / TBF TV",
+   "canliDurum": {
+    "periyot": 4,
+    "saat": "02:21",
+    "uzatma": false,
+    "hucum": "ev"
+   }
   },
   {
    "id": 346036,
@@ -33,19 +39,13 @@
    "lig": "tbl",
    "hafta": 16,
    "tarih": "2026-12-19T16:30:00",
-   "durum": "canli",
+   "durum": "oynanmadi",
    "ev": "KEÇİÖREN BELEDİYESİ BAĞLUM",
    "dep": "KONYA BÜYÜKŞEHİR BELEDİYESİ SPOR",
-   "evSkor": "5",
-   "depSkor": "17",
+   "evSkor": null,
+   "depSkor": null,
    "salon": "TOBB ETÜ Spor Salonu",
-   "yayin": "HT SPOR",
-   "canliDurum": {
-    "periyot": 1,
-    "saat": "04:50",
-    "uzatma": false,
-    "hucum": "dep"
-   }
+   "yayin": "HT SPOR"
   },
   {
    "id": 346032,
