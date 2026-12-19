@@ -13,7 +13,7 @@
     "ad": "Boo Buie",
     "no": "0",
     "ilk5": true,
-    "sure": "7:15",
+    "sure": "7:33",
     "sayi": 5,
     "iki": [
      2,
@@ -45,7 +45,7 @@
     "ad": "Johnny Davis",
     "no": "1",
     "ilk5": true,
-    "sure": "3:52",
+    "sure": "4:10",
     "sayi": 0,
     "iki": [
      0,
@@ -69,7 +69,8 @@
     "faul": 0,
     "af": 0,
     "pm": "-11",
-    "vp": 0
+    "vp": 0,
+    "sahada": true
    },
    {
     "id": "419874",
@@ -162,15 +163,14 @@
     "faul": 0,
     "af": 1,
     "pm": "-5",
-    "vp": 5,
-    "sahada": true
+    "vp": 5
    },
    {
     "id": "254785",
     "ad": "Mert Akay",
     "no": "4",
     "ilk5": false,
-    "sure": "4:39",
+    "sure": "4:57",
     "sayi": 0,
     "iki": [
      0,
@@ -295,7 +295,7 @@
     "ad": "Alex Reese",
     "no": "65",
     "ilk5": false,
-    "sure": "3:23",
+    "sure": "3:41",
     "sayi": 0,
     "iki": [
      0,
@@ -358,7 +358,7 @@
     "ad": "Filip Barna",
     "no": "88",
     "ilk5": false,
-    "sure": "3:23",
+    "sure": "3:41",
     "sayi": 4,
     "iki": [
      2,
@@ -443,15 +443,14 @@
     "faul": 1,
     "af": 0,
     "pm": "5",
-    "vp": 8,
-    "sahada": true
+    "vp": 8
    },
    {
     "id": "778460",
     "ad": "Brandon Taylor",
     "no": "11",
     "ilk5": true,
-    "sure": "4:35",
+    "sure": "4:53",
     "sayi": 0,
     "iki": [
      0,
@@ -475,7 +474,8 @@
     "faul": 0,
     "af": 1,
     "pm": "9",
-    "vp": 4
+    "vp": 4,
+    "sahada": true
    },
    {
     "id": "411169",
@@ -506,8 +506,7 @@
     "faul": 1,
     "af": 2,
     "pm": "5",
-    "vp": 2,
-    "sahada": true
+    "vp": 2
    },
    {
     "id": "303549",
@@ -538,8 +537,7 @@
     "faul": 0,
     "af": 0,
     "pm": "5",
-    "vp": 6,
-    "sahada": true
+    "vp": 6
    },
    {
     "id": "358242",
@@ -570,15 +568,14 @@
     "faul": 0,
     "af": 1,
     "pm": "5",
-    "vp": 0,
-    "sahada": true
+    "vp": 0
    },
    {
     "id": "736260",
     "ad": "Micheal Moore",
     "no": "1",
     "ilk5": false,
-    "sure": "0:00",
+    "sure": "0:18",
     "sayi": 0,
     "iki": [
      0,
@@ -602,7 +599,8 @@
     "faul": 0,
     "af": 0,
     "pm": "0",
-    "vp": 0
+    "vp": 0,
+    "sahada": true
    },
    {
     "id": "402930",
@@ -671,7 +669,7 @@
     "ad": "Ergi Tırpancı",
     "no": "10",
     "ilk5": false,
-    "sure": "0:00",
+    "sure": "0:18",
     "sayi": 0,
     "iki": [
      0,
@@ -695,7 +693,8 @@
     "faul": 0,
     "af": 0,
     "pm": "0",
-    "vp": 0
+    "vp": 0,
+    "sahada": true
    },
    {
     "id": "227653",
@@ -733,7 +732,7 @@
     "ad": "Warren Washington",
     "no": "22",
     "ilk5": false,
-    "sure": "0:00",
+    "sure": "0:18",
     "sayi": 0,
     "iki": [
      0,
@@ -757,14 +756,15 @@
     "faul": 0,
     "af": 0,
     "pm": "0",
-    "vp": 0
+    "vp": 0,
+    "sahada": true
    },
    {
     "id": "502519",
     "ad": "Bryce Brown",
     "no": "31",
     "ilk5": false,
-    "sure": "2:40",
+    "sure": "2:58",
     "sayi": 0,
     "iki": [
      0,
@@ -810,7 +810,7 @@
    "benc": 0,
    "fark": 11,
    "seri": 13,
-   "lider": 357,
+   "lider": 375,
    "degisim": 1,
    "esitlik": 1
   },
@@ -822,7 +822,7 @@
  "yayin": "beINSports",
  "canliDurum": {
   "periyot": 1,
-  "saat": "02:45",
+  "saat": "02:42",
   "uzatma": false,
   "hucum": "dep"
  },
@@ -1288,6 +1288,87 @@
       "faul": 1,
       "af": 0,
       "pm": -4,
+      "vp": 0
+     },
+     "1": {
+      "sn": 0,
+      "sayi": 0,
+      "iki": [
+       0,
+       0
+      ],
+      "uc": [
+       0,
+       0
+      ],
+      "sa": [
+       0,
+       0
+      ],
+      "hr": 0,
+      "sr": 0,
+      "rib": 0,
+      "ast": 0,
+      "tc": 0,
+      "blk": 0,
+      "tk": 0,
+      "faul": 0,
+      "af": 0,
+      "pm": 0,
+      "vp": 0
+     },
+     "10": {
+      "sn": 0,
+      "sayi": 0,
+      "iki": [
+       0,
+       0
+      ],
+      "uc": [
+       0,
+       0
+      ],
+      "sa": [
+       0,
+       0
+      ],
+      "hr": 0,
+      "sr": 0,
+      "rib": 0,
+      "ast": 0,
+      "tc": 0,
+      "blk": 0,
+      "tk": 0,
+      "faul": 0,
+      "af": 0,
+      "pm": 0,
+      "vp": 0
+     },
+     "22": {
+      "sn": 0,
+      "sayi": 0,
+      "iki": [
+       0,
+       0
+      ],
+      "uc": [
+       0,
+       0
+      ],
+      "sa": [
+       0,
+       0
+      ],
+      "hr": 0,
+      "sr": 0,
+      "rib": 0,
+      "ast": 0,
+      "tc": 0,
+      "blk": 0,
+      "tk": 0,
+      "faul": 0,
+      "af": 0,
+      "pm": 0,
       "vp": 0
      }
     },
