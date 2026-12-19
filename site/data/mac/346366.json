@@ -13,7 +13,7 @@
     "ad": "Khyri Thomas",
     "no": "0",
     "ilk5": true,
-    "sure": "8:44",
+    "sure": "9:07",
     "sayi": 9,
     "iki": [
      4,
@@ -76,7 +76,7 @@
     "ad": "Vrenz Bleijenbergh",
     "no": "10",
     "ilk5": true,
-    "sure": "8:44",
+    "sure": "9:07",
     "sayi": 0,
     "iki": [
      0,
@@ -201,7 +201,7 @@
     "ad": "Chris Horton",
     "no": "2",
     "ilk5": false,
-    "sure": "5:02",
+    "sure": "5:25",
     "sayi": 2,
     "iki": [
      1,
@@ -222,7 +222,7 @@
     "tc": 0,
     "blk": 0,
     "tk": 0,
-    "faul": 0,
+    "faul": 1,
     "af": 1,
     "pm": "-6",
     "vp": 5,
@@ -233,7 +233,7 @@
     "ad": "Tibet Görener",
     "no": "5",
     "ilk5": false,
-    "sure": "0:00",
+    "sure": "0:23",
     "sayi": 0,
     "iki": [
      0,
@@ -257,7 +257,8 @@
     "faul": 0,
     "af": 0,
     "pm": "0",
-    "vp": 0
+    "vp": 0,
+    "sahada": true
    },
    {
     "id": "284983",
@@ -319,15 +320,14 @@
     "faul": 0,
     "af": 0,
     "pm": "-6",
-    "vp": -3,
-    "sahada": true
+    "vp": -3
    },
    {
     "id": "572386",
     "ad": "Olivier Hanlan",
     "no": "21",
     "ilk5": false,
-    "sure": "5:10",
+    "sure": "5:33",
     "sayi": 0,
     "iki": [
      0,
@@ -420,7 +420,7 @@
     "ad": "Briante Weber",
     "no": "2",
     "ilk5": true,
-    "sure": "9:10",
+    "sure": "9:33",
     "sayi": 4,
     "iki": [
      2,
@@ -442,7 +442,7 @@
     "blk": 0,
     "tk": 0,
     "faul": 0,
-    "af": 0,
+    "af": 1,
     "pm": "9",
     "vp": 10,
     "sahada": true
@@ -576,7 +576,7 @@
     "ad": "Muhaymin Mustafa",
     "no": "1",
     "ilk5": false,
-    "sure": "3:20",
+    "sure": "3:43",
     "sayi": 0,
     "iki": [
      0,
@@ -608,7 +608,7 @@
     "ad": "Xavier Munford",
     "no": "3",
     "ilk5": false,
-    "sure": "2:42",
+    "sure": "3:05",
     "sayi": 2,
     "iki": [
      1,
@@ -640,7 +640,7 @@
     "ad": "Hakan Sayılı",
     "no": "8",
     "ilk5": false,
-    "sure": "2:10",
+    "sure": "2:33",
     "sayi": 0,
     "iki": [
      0,
@@ -765,7 +765,7 @@
     "ad": "Cyril Langevine",
     "no": "55",
     "ilk5": false,
-    "sure": "3:20",
+    "sure": "3:43",
     "sayi": 0,
     "iki": [
      0,
@@ -812,7 +812,7 @@
    "benc": 2,
    "fark": 11,
    "seri": 6,
-   "lider": 525,
+   "lider": 548,
    "degisim": 1,
    "esitlik": 1
   },
@@ -1421,7 +1421,7 @@
       "tc": 0,
       "blk": 0,
       "tk": 0,
-      "faul": 0,
+      "faul": 1,
       "af": 0,
       "pm": 0,
       "vp": 1
@@ -1533,6 +1533,33 @@
       "af": 0,
       "pm": 0,
       "vp": -1
+     },
+     "5": {
+      "sn": 0,
+      "sayi": 0,
+      "iki": [
+       0,
+       0
+      ],
+      "uc": [
+       0,
+       0
+      ],
+      "sa": [
+       0,
+       0
+      ],
+      "hr": 0,
+      "sr": 0,
+      "rib": 0,
+      "ast": 0,
+      "tc": 0,
+      "blk": 0,
+      "tk": 0,
+      "faul": 0,
+      "af": 0,
+      "pm": 0,
+      "vp": 0
      }
     },
     "takim": {
@@ -1540,7 +1567,7 @@
      "sr": 0,
      "rib": 0,
      "tk": 0,
-     "faul": 1
+     "faul": 0
     }
    },
    "dep": {
@@ -1568,7 +1595,7 @@
       "blk": 0,
       "tk": 0,
       "faul": 0,
-      "af": 0,
+      "af": 1,
       "pm": 0,
       "vp": 0
      },
