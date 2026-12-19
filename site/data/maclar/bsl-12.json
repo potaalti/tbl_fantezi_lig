@@ -46,13 +46,19 @@
    "lig": "bsl",
    "hafta": 12,
    "tarih": "2026-12-19T18:00:00",
-   "durum": "oynanmadi",
+   "durum": "canli",
    "ev": "YUKATEL DENİZLİ BASKET",
    "dep": "PİZZABULLS BORDO BANDIRMA",
-   "evSkor": null,
-   "depSkor": null,
+   "evSkor": "20",
+   "depSkor": "29",
    "salon": "Pamukkale Üniversitesi Spor Salonu",
-   "yayin": "beINSports"
+   "yayin": "beINSports",
+   "canliDurum": {
+    "periyot": 2,
+    "saat": "05:22",
+    "uzatma": false,
+    "hucum": "dep"
+   }
   },
   {
    "id": 346365,
