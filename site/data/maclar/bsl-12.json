@@ -33,13 +33,19 @@
    "lig": "bsl",
    "hafta": 12,
    "tarih": "2026-12-19T15:30:00",
-   "durum": "oynanmadi",
+   "durum": "canli",
    "ev": "ALİAĞA PETKİM SPOR",
    "dep": "KARŞIYAKA",
-   "evSkor": null,
-   "depSkor": null,
+   "evSkor": "37",
+   "depSkor": "39",
    "salon": "Enka Spor Salonu",
-   "yayin": "beINSports"
+   "yayin": "beINSports",
+   "canliDurum": {
+    "periyot": 3,
+    "saat": "10:00",
+    "uzatma": false,
+    "hucum": null
+   }
   },
   {
    "id": 346369,
