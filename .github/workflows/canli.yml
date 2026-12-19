@@ -2,13 +2,17 @@
 # ("Connection reset by peer") TBL maçları canlı güncellenmiyordu. Maç saatinde 5 dakikada bir GitHub'ın sunucusu FIBA
 # LiveStats'ten canlı veriyi çeker. TBF GitHub'ı engellediği için maç listeleri depodaki cache/tbf-yedek'ten okunur
 # (fetch_tbf.py'nin "TBF kapalı" kipi); maç bitince kesin veriyi telefon/bilgisayar TBF'den alır.
-# Telefon ya da bilgisayar son 4 dakikada gönderdiyse (onlar çalışıyorsa) ya da TBL maç saati değilse hiçbir şey yapmaz.
+# Telefon ya da bilgisayar son 4 dakikada gönderdiyse (onlar çalışıyorsa) ya da maç saati değilse hiçbir şey yapmaz.
+# BSL maçlarının skorları da (Maçlar sekmesi) aynı betikle gelir; BSL fantezi puanı Pota Altı App'in kendi işinde.
 name: Canlı skor yedeği
 
 on:
   schedule:
     - cron: "*/5 9-21 * * *"   # Türkiye saatiyle 12:00–00:55
   workflow_dispatch:
+  push:                        # iş dosyası değişince bir kez denenir
+    branches: [main]
+    paths: [".github/workflows/canli.yml"]
 
 concurrency:
   group: canli
@@ -39,9 +43,9 @@ jobs:
           from datetime import datetime, timedelta, timezone
           simdi = datetime.now(timezone(timedelta(hours=3))).replace(tzinfo=None)
           ms = json.load(open("site/data/hafta/index.json", encoding="utf-8")).get("macSaatleri", [])
-          acik = [m for m in ms if m.get("lig", "tbl") != "bsl" and not m.get("bitti") and not m["tarih"].endswith("T00:00:00")
+          acik = [m for m in ms if not m.get("bitti") and not m["tarih"].endswith("T00:00:00")
                   and datetime.fromisoformat(m["tarih"]) - timedelta(minutes=10) <= simdi <= datetime.fromisoformat(m["tarih"]) + timedelta(hours=3)]
-          print("Canlı penceredeki TBL maçları:", [m["tarih"] for m in acik] or "yok")
+          print("Canlı penceredeki maçlar:", [m["tarih"] for m in acik] or "yok")
           sys.exit(0 if acik else 1)
           PY
 
