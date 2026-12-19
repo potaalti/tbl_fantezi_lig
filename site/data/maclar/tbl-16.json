@@ -20,13 +20,19 @@
    "lig": "tbl",
    "hafta": 16,
    "tarih": "2026-12-19T16:00:00",
-   "durum": "oynanmadi",
+   "durum": "canli",
    "ev": "FİNALSPOR",
    "dep": "MKE ANKARAGÜCÜ",
-   "evSkor": null,
-   "depSkor": null,
+   "evSkor": "83",
+   "depSkor": "85",
    "salon": "Tofaş Spor Salonu",
-   "yayin": "Youtube / TBF TV"
+   "yayin": "Youtube / TBF TV",
+   "canliDurum": {
+    "periyot": 4,
+    "saat": "00:26",
+    "uzatma": false,
+    "hucum": "ev"
+   }
   },
   {
    "id": 346037,
