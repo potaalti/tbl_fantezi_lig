@@ -1,0 +1,95 @@
+# Canlı skor yedeği (kullanıcı 2026-12-19): bilgisayar uykudayken ve telefonun mobil interneti FIBA'ya ulaşamadığında
+# ("Connection reset by peer") TBL maçları canlı güncellenmiyordu. Maç saatinde 5 dakikada bir GitHub'ın sunucusu FIBA
+# LiveStats'ten canlı veriyi çeker. TBF GitHub'ı engellediği için maç listeleri depodaki cache/tbf-yedek'ten okunur
+# (fetch_tbf.py'nin "TBF kapalı" kipi); maç bitince kesin veriyi telefon/bilgisayar TBF'den alır.
+# Telefon ya da bilgisayar son 4 dakikada gönderdiyse (onlar çalışıyorsa) ya da TBL maç saati değilse hiçbir şey yapmaz.
+name: Canlı skor yedeği
+
+on:
+  schedule:
+    - cron: "*/5 9-21 * * *"   # Türkiye saatiyle 12:00–00:55
+  workflow_dispatch:
+
+concurrency:
+  group: canli
+  cancel-in-progress: false
+
+jobs:
+  canli:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    outputs:
+      gonderildi: ${{ steps.gonder.outputs.gonderildi }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 30
+
+      - name: Maç saati mi, telefon/bilgisayar çalışıyor mu
+        id: kontrol
+        run: |
+          son=$(git log -1 --format=%ct -E --grep='\((telefon|pc)\)$' || true)
+          if [ -n "$son" ] && [ $(( $(date +%s) - son )) -lt 240 ]; then
+            echo "Telefon ya da bilgisayar son 4 dakikada gönderdi: atlandı"; echo "calis=0" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          python3 - <<'PY' && echo "calis=1" >> "$GITHUB_OUTPUT" || echo "calis=0" >> "$GITHUB_OUTPUT"
+          import json, sys
+          from datetime import datetime, timedelta, timezone
+          simdi = datetime.now(timezone(timedelta(hours=3))).replace(tzinfo=None)
+          ms = json.load(open("site/data/hafta/index.json", encoding="utf-8")).get("macSaatleri", [])
+          acik = [m for m in ms if m.get("lig", "tbl") != "bsl" and not m.get("bitti") and not m["tarih"].endswith("T00:00:00")
+                  and datetime.fromisoformat(m["tarih"]) - timedelta(minutes=10) <= simdi <= datetime.fromisoformat(m["tarih"]) + timedelta(hours=3)]
+          print("Canlı penceredeki TBL maçları:", [m["tarih"] for m in acik] or "yok")
+          sys.exit(0 if acik else 1)
+          PY
+
+      - uses: actions/setup-python@v5
+        if: steps.kontrol.outputs.calis == '1'
+        with:
+          python-version: "3.12"
+
+      - name: Canlı veriyi çek ve gönder
+        id: gonder
+        if: steps.kontrol.outputs.calis == '1'
+        run: |
+          git config user.name "tbl-fantezi-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for deneme in 1 2 3; do
+            timeout 420 python fetch_tbf.py --akilli || echo "fetch_tbf.py hata verdi"
+            git add -A site cache
+            if git diff --cached --quiet; then echo "Değişiklik yok"; exit 0; fi
+            git commit -q -m "Veriler güncellendi (github)"
+            if git push -q origin HEAD:main; then echo "gonderildi=1" >> "$GITHUB_OUTPUT"; exit 0; fi
+            echo "Gönderilemedi ($deneme/3): son hal alınıp yeniden üretiliyor"
+            git fetch -q origin && git reset -q --hard origin/main
+          done
+
+  # GitHub'ın kendi gönderimi öteki işleri (guncelle.yml) tetiklemediği için site burada yayınlanır
+  yayinla:
+    needs: canli
+    if: needs.canli.outputs.gonderildi == '1'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.yayin.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+      - id: yayin
+        uses: actions/deploy-pages@v4
+        with:
+          timeout: 180000
