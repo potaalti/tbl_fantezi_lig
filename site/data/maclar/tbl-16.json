@@ -33,13 +33,19 @@
    "lig": "tbl",
    "hafta": 16,
    "tarih": "2026-12-19T16:30:00",
-   "durum": "oynanmadi",
+   "durum": "canli",
    "ev": "KEÇİÖREN BELEDİYESİ BAĞLUM",
    "dep": "KONYA BÜYÜKŞEHİR BELEDİYESİ SPOR",
-   "evSkor": null,
-   "depSkor": null,
+   "evSkor": "5",
+   "depSkor": "17",
    "salon": "TOBB ETÜ Spor Salonu",
-   "yayin": "HT SPOR"
+   "yayin": "HT SPOR",
+   "canliDurum": {
+    "periyot": 1,
+    "saat": "04:50",
+    "uzatma": false,
+    "hucum": "dep"
+   }
   },
   {
    "id": 346032,
