@@ -13,7 +13,7 @@
     "ad": "Deshon Davion Taylor",
     "no": "23",
     "ilk5": true,
-    "sure": "37:51",
+    "sure": "37:56",
     "sayi": 20,
     "iki": [
      3,
@@ -76,7 +76,7 @@
     "ad": "Emmanuel Ayok Akot",
     "no": "35",
     "ilk5": true,
-    "sure": "37:34",
+    "sure": "37:39",
     "sayi": 18,
     "iki": [
      6,
@@ -139,7 +139,7 @@
     "ad": "Kutay Odabaşı",
     "no": "91",
     "ilk5": true,
-    "sure": "25:09",
+    "sure": "25:14",
     "sayi": 7,
     "iki": [
      2,
@@ -171,7 +171,7 @@
     "ad": "Turan Altunbaş",
     "no": "2",
     "ilk5": false,
-    "sure": "13:34",
+    "sure": "13:39",
     "sayi": 6,
     "iki": [
      3,
@@ -195,7 +195,8 @@
     "faul": 2,
     "af": 0,
     "pm": "-4",
-    "vp": 8
+    "vp": 8,
+    "sahada": true
    },
    {
     "id": "431495",
@@ -295,7 +296,7 @@
     "ad": "Berkay Gönül",
     "no": "9",
     "ilk5": false,
-    "sure": "12:12",
+    "sure": "12:17",
     "sayi": 3,
     "iki": [
      0,
@@ -382,8 +383,7 @@
     "faul": 3,
     "af": 2,
     "pm": "-9",
-    "vp": 2,
-    "sahada": true
+    "vp": 2
    }
   ],
   "ceyrekler": [
@@ -422,7 +422,7 @@
     "ad": "Jordan Barnes",
     "no": "2",
     "ilk5": true,
-    "sure": "37:41",
+    "sure": "37:46",
     "sayi": 12,
     "iki": [
      1,
@@ -478,15 +478,14 @@
     "faul": 3,
     "af": 2,
     "pm": "3",
-    "vp": 8,
-    "sahada": true
+    "vp": 8
    },
    {
     "id": "116084",
     "ad": "Mustafa Baştürk",
     "no": "12",
     "ilk5": true,
-    "sure": "20:25",
+    "sure": "20:30",
     "sayi": 4,
     "iki": [
      1,
@@ -510,7 +509,8 @@
     "faul": 4,
     "af": 2,
     "pm": "-2",
-    "vp": 3
+    "vp": 3,
+    "sahada": true
    },
    {
     "id": "350568",
@@ -548,7 +548,7 @@
     "ad": "Can Uğur Öğüt",
     "no": "44",
     "ilk5": true,
-    "sure": "32:42",
+    "sure": "32:47",
     "sayi": 23,
     "iki": [
      2,
@@ -642,7 +642,7 @@
     "ad": "Gökhan Akkoyun",
     "no": "6",
     "ilk5": false,
-    "sure": "28:47",
+    "sure": "28:52",
     "sayi": 7,
     "iki": [
      3,
@@ -674,7 +674,7 @@
     "ad": "Oğulcan Baykan",
     "no": "9",
     "ilk5": false,
-    "sure": "31:00",
+    "sure": "31:06",
     "sayi": 25,
     "iki": [
      2,
@@ -816,7 +816,7 @@
    "benc": 34,
    "fark": 13,
    "seri": 12,
-   "lider": 559,
+   "lider": 564,
    "degisim": 9,
    "esitlik": 5
   },
@@ -828,7 +828,7 @@
  "yayin": "Youtube / TBF TV",
  "canliDurum": {
   "periyot": 4,
-  "saat": "01:17",
+  "saat": "01:12",
   "uzatma": false,
   "hucum": "ev"
  },
@@ -2863,6 +2863,33 @@
       "af": 1,
       "pm": 15,
       "vp": 6
+     },
+     "12": {
+      "sn": 0,
+      "sayi": 0,
+      "iki": [
+       0,
+       0
+      ],
+      "uc": [
+       0,
+       0
+      ],
+      "sa": [
+       0,
+       0
+      ],
+      "hr": 0,
+      "sr": 0,
+      "rib": 0,
+      "ast": 0,
+      "tc": 0,
+      "blk": 0,
+      "tk": 0,
+      "faul": 0,
+      "af": 0,
+      "pm": 0,
+      "vp": 0
      }
     },
     "takim": {
