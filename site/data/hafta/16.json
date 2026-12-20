@@ -92,9 +92,9 @@
    "salon": "Şehit Turgut Solak Spor Salonu",
    "yayin": "HT SPOR",
    "canliDurum": {
-    "periyot": 4,
-    "saat": "00:00",
-    "uzatma": false,
+    "periyot": 1,
+    "saat": "05:00",
+    "uzatma": true,
     "hucum": null
    }
   },
@@ -112,9 +112,9 @@
    "yayin": "Youtube / TBF TV",
    "canliDurum": {
     "periyot": 2,
-    "saat": "01:47",
+    "saat": "01:13",
     "uzatma": false,
-    "hucum": "dep"
+    "hucum": "ev"
    }
   }
  ],
@@ -4659,7 +4659,7 @@
    "ad": "Josh Sharkey",
    "takim": "DARÜŞŞAFAKA",
    "vp": 8,
-   "saniye": 874,
+   "saniye": 908,
    "maclar": [
     346033
    ],
@@ -4686,7 +4686,7 @@
    "ad": "Trev Crews",
    "takim": "DARÜŞŞAFAKA",
    "vp": 5,
-   "saniye": 955,
+   "saniye": 989,
    "maclar": [
     346033
    ],
@@ -4713,12 +4713,12 @@
    "ad": "İsmail Karabilen",
    "takim": "DARÜŞŞAFAKA",
    "vp": 11,
-   "saniye": 846,
+   "saniye": 880,
    "maclar": [
     346033
    ],
    "sayi": 12,
-   "rib": 4,
+   "rib": 5,
    "ast": 0,
    "tc": 0,
    "blk": 0,
@@ -4729,7 +4729,7 @@
    ],
    "sah": [
     6,
-    8
+    9
    ],
    "sa": [
     0,
@@ -4739,8 +4739,8 @@
   "205923": {
    "ad": "Mert Ali Sert",
    "takim": "DARÜŞŞAFAKA",
-   "vp": 15,
-   "saniye": 895,
+   "vp": 14,
+   "saniye": 929,
    "maclar": [
     346033
    ],
@@ -4760,7 +4760,7 @@
    ],
    "sa": [
     1,
-    2
+    3
    ]
   },
   "386417": {
@@ -4929,7 +4929,7 @@
    "ad": "Eren İlyem",
    "takim": "DARÜŞŞAFAKA",
    "vp": -3,
-   "saniye": 386,
+   "saniye": 420,
    "maclar": [
     346033
    ],
@@ -4983,7 +4983,7 @@
    "ad": "Deandre Pinckney",
    "takim": "GÖZTEPE ISONEM",
    "vp": 10,
-   "saniye": 874,
+   "saniye": 908,
    "maclar": [
     346033
    ],
@@ -5037,7 +5037,7 @@
    "ad": "Fatih Cantitiz",
    "takim": "GÖZTEPE ISONEM",
    "vp": 3,
-   "saniye": 704,
+   "saniye": 738,
    "maclar": [
     346033
    ],
@@ -5091,7 +5091,7 @@
    "ad": "Tyrese Dy'shawn Hunter",
    "takim": "GÖZTEPE ISONEM",
    "vp": 3,
-   "saniye": 798,
+   "saniye": 832,
    "maclar": [
     346033
    ],
@@ -5117,8 +5117,8 @@
   "163820": {
    "ad": "Berke Atar",
    "takim": "GÖZTEPE ISONEM",
-   "vp": 0,
-   "saniye": 429,
+   "vp": -1,
+   "saniye": 463,
    "maclar": [
     346033
    ],
@@ -5134,7 +5134,7 @@
    ],
    "sah": [
     0,
-    3
+    4
    ],
    "sa": [
     0,
@@ -5199,7 +5199,7 @@
    "ad": "Kaan Sarıaslan",
    "takim": "GÖZTEPE ISONEM",
    "vp": 0,
-   "saniye": 552,
+   "saniye": 586,
    "maclar": [
     346033
    ],
