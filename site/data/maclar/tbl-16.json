@@ -72,19 +72,13 @@
    "lig": "tbl",
    "hafta": 16,
    "tarih": "2026-12-20T16:00:00",
-   "durum": "canli",
+   "durum": "bitti",
    "ev": "MERSİN SPOR",
    "dep": "BÜYÜKÇEKMECE BASKETBOL",
    "evSkor": "70",
    "depSkor": "82",
    "salon": "Servet Tazegül Spor Salonu",
-   "yayin": "Youtube / TBF TV",
-   "canliDurum": {
-    "periyot": 4,
-    "saat": "00:00",
-    "uzatma": false,
-    "hucum": null
-   }
+   "yayin": "Youtube / TBF TV"
   },
   {
    "id": 346038,
@@ -94,15 +88,15 @@
    "durum": "canli",
    "ev": "BALIKESİR BÜYÜKŞEHİR BELEDİYE SPOR",
    "dep": "iLab BASKETBOL",
-   "evSkor": "53",
-   "depSkor": "59",
+   "evSkor": "56",
+   "depSkor": "60",
    "salon": "Şehit Turgut Solak Spor Salonu",
    "yayin": "HT SPOR",
    "canliDurum": {
     "periyot": 3,
-    "saat": "04:13",
+    "saat": "03:10",
     "uzatma": false,
-    "hucum": "ev"
+    "hucum": "dep"
    }
   },
   {

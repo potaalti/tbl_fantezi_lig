@@ -71,19 +71,13 @@
    "lig": "tbl",
    "hafta": 16,
    "tarih": "2026-12-20T16:00:00",
-   "durum": "canli",
+   "durum": "bitti",
    "ev": "MERSİN SPOR",
    "dep": "BÜYÜKÇEKMECE BASKETBOL",
    "evSkor": "70",
    "depSkor": "82",
    "salon": "Servet Tazegül Spor Salonu",
-   "yayin": "Youtube / TBF TV",
-   "canliDurum": {
-    "periyot": 4,
-    "saat": "00:00",
-    "uzatma": false,
-    "hucum": null
-   }
+   "yayin": "Youtube / TBF TV"
   },
   {
    "id": 346038,
@@ -93,15 +87,15 @@
    "durum": "canli",
    "ev": "BALIKESİR BÜYÜKŞEHİR BELEDİYE SPOR",
    "dep": "iLab BASKETBOL",
-   "evSkor": "53",
-   "depSkor": "59",
+   "evSkor": "56",
+   "depSkor": "60",
    "salon": "Şehit Turgut Solak Spor Salonu",
    "yayin": "HT SPOR",
    "canliDurum": {
     "periyot": 3,
-    "saat": "04:13",
+    "saat": "03:10",
     "uzatma": false,
-    "hucum": "ev"
+    "hucum": "dep"
    }
   },
   {
@@ -3360,7 +3354,7 @@
    ]
   },
   "606308": {
-   "ad": "Deshon Davion Taylor",
+   "ad": "Deshon Taylor",
    "takim": "MERSİN SPOR",
    "vp": 13,
    "saniye": 2348,
@@ -3414,7 +3408,7 @@
    ]
   },
   "791000": {
-   "ad": "Emmanuel Ayok Akot",
+   "ad": "Emmanuel Akot",
    "takim": "MERSİN SPOR",
    "vp": 22,
    "saniye": 2331,
@@ -3903,7 +3897,7 @@
    "ad": "Oğulcan Baykan",
    "takim": "BÜYÜKÇEKMECE BASKETBOL",
    "vp": 20,
-   "saniye": 1937,
+   "saniye": 1938,
    "maclar": [
     346034
    ],
@@ -4037,14 +4031,14 @@
   "758770": {
    "ad": "Tavian Dunn-Martin",
    "takim": "BALIKESİR BÜYÜKŞEHİR BELEDİYE SPOR",
-   "vp": 14,
-   "saniye": 1368,
+   "vp": 15,
+   "saniye": 1431,
    "maclar": [
     346038
    ],
    "sayi": 16,
    "rib": 3,
-   "ast": 6,
+   "ast": 7,
    "tc": 1,
    "blk": 0,
    "tk": 5,
@@ -4065,12 +4059,12 @@
    "ad": "Berkay Bayar",
    "takim": "BALIKESİR BÜYÜKŞEHİR BELEDİYE SPOR",
    "vp": 3,
-   "saniye": 936,
+   "saniye": 965,
    "maclar": [
     346038
    ],
    "sayi": 4,
-   "rib": 3,
+   "rib": 4,
    "ast": 2,
    "tc": 3,
    "blk": 0,
@@ -4081,7 +4075,7 @@
    ],
    "sah": [
     1,
-    7
+    8
    ],
    "sa": [
     1,
@@ -4091,8 +4085,8 @@
   "245190": {
    "ad": "Muhammet Engin Kalkan",
    "takim": "BALIKESİR BÜYÜKŞEHİR BELEDİYE SPOR",
-   "vp": 2,
-   "saniye": 1294,
+   "vp": 1,
+   "saniye": 1357,
    "maclar": [
     346038
    ],
@@ -4104,11 +4098,11 @@
    "tk": 1,
    "uc": [
     1,
-    4
+    5
    ],
    "sah": [
     1,
-    6
+    7
    ],
    "sa": [
     0,
@@ -4199,24 +4193,24 @@
   "241322": {
    "ad": "Önder Atun",
    "takim": "BALIKESİR BÜYÜKŞEHİR BELEDİYE SPOR",
-   "vp": 2,
-   "saniye": 595,
+   "vp": 6,
+   "saniye": 658,
    "maclar": [
     346038
    ],
-   "sayi": 2,
-   "rib": 0,
+   "sayi": 5,
+   "rib": 1,
    "ast": 0,
    "tc": 1,
    "blk": 0,
    "tk": 0,
    "uc": [
-    0,
-    0
+    1,
+    1
    ],
    "sah": [
-    1,
-    2
+    2,
+    3
    ],
    "sa": [
     0,
@@ -4227,7 +4221,7 @@
    "ad": "Harun Can Doğan",
    "takim": "BALIKESİR BÜYÜKŞEHİR BELEDİYE SPOR",
    "vp": 0,
-   "saniye": 717,
+   "saniye": 751,
    "maclar": [
     346038
    ],
@@ -4281,7 +4275,7 @@
    "ad": "Berat Berke Tunç",
    "takim": "BALIKESİR BÜYÜKŞEHİR BELEDİYE SPOR",
    "vp": 4,
-   "saniye": 330,
+   "saniye": 393,
    "maclar": [
     346038
    ],
@@ -4335,7 +4329,7 @@
    "ad": "Eray Akyüz",
    "takim": "iLab BASKETBOL",
    "vp": 10,
-   "saniye": 1330,
+   "saniye": 1382,
    "maclar": [
     346038
    ],
@@ -4415,8 +4409,8 @@
   "776565": {
    "ad": "Jeremiah Lamonure Tilmon Jr",
    "takim": "iLab BASKETBOL",
-   "vp": 22,
-   "saniye": 1439,
+   "vp": 23,
+   "saniye": 1502,
    "maclar": [
     346038
    ],
@@ -4424,7 +4418,7 @@
    "rib": 9,
    "ast": 1,
    "tc": 0,
-   "blk": 1,
+   "blk": 2,
    "tk": 1,
    "uc": [
     0,
@@ -4443,7 +4437,7 @@
    "ad": "Stefan Tyler Moody",
    "takim": "iLab BASKETBOL",
    "vp": 8,
-   "saniye": 1149,
+   "saniye": 1160,
    "maclar": [
     346038
    ],
@@ -4470,11 +4464,11 @@
    "ad": "Meriç Kuntker",
    "takim": "iLab BASKETBOL",
    "vp": 10,
-   "saniye": 700,
+   "saniye": 763,
    "maclar": [
     346038
    ],
-   "sayi": 8,
+   "sayi": 9,
    "rib": 0,
    "ast": 2,
    "tc": 2,
@@ -4489,8 +4483,8 @@
     5
    ],
    "sa": [
-    0,
-    0
+    1,
+    2
    ]
   },
   "419692": {
@@ -4524,7 +4518,7 @@
    "ad": "Batuhan Acar",
    "takim": "iLab BASKETBOL",
    "vp": 9,
-   "saniye": 1120,
+   "saniye": 1183,
    "maclar": [
     346038
    ],
@@ -4551,7 +4545,7 @@
    "ad": "Yesukan Onar",
    "takim": "iLab BASKETBOL",
    "vp": 12,
-   "saniye": 874,
+   "saniye": 937,
    "maclar": [
     346038
    ],
