@@ -85,13 +85,19 @@
    "lig": "bsl",
    "hafta": 12,
    "tarih": "2026-12-20T18:00:00",
-   "durum": "oynanmadi",
+   "durum": "canli",
    "ev": "ANADOLU EFES",
    "dep": "BAHÇEŞEHİR KOLEJİ",
-   "evSkor": null,
-   "depSkor": null,
+   "evSkor": "61",
+   "depSkor": "71",
    "salon": "Turkcell Basketbol Gelişim Merkezi",
-   "yayin": "beINSports"
+   "yayin": "beINSports",
+   "canliDurum": {
+    "periyot": 4,
+    "saat": "07:45",
+    "uzatma": false,
+    "hucum": "ev"
+   }
   },
   {
    "id": 346368,

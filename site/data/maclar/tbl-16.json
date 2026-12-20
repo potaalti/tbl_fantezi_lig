@@ -98,13 +98,19 @@
    "lig": "tbl",
    "hafta": 16,
    "tarih": "2026-12-20T18:00:00",
-   "durum": "oynanmadi",
+   "durum": "canli",
    "ev": "DARÜŞŞAFAKA",
    "dep": "GÖZTEPE ISONEM",
-   "evSkor": null,
-   "depSkor": null,
+   "evSkor": "67",
+   "depSkor": "58",
    "salon": "Darüşşafaka Ayhan Şahenk Spor Salonu",
-   "yayin": "Youtube / TBF TV"
+   "yayin": "Youtube / TBF TV",
+   "canliDurum": {
+    "periyot": 4,
+    "saat": "05:23",
+    "uzatma": false,
+    "hucum": "dep"
+   }
   }
  ]
 }
