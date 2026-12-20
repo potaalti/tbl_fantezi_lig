@@ -88,14 +88,14 @@
    "ev": "BALIKESİR BÜYÜKŞEHİR BELEDİYE SPOR",
    "dep": "iLab BASKETBOL",
    "evSkor": "61",
-   "depSkor": "64",
+   "depSkor": "65",
    "salon": "Şehit Turgut Solak Spor Salonu",
    "yayin": "HT SPOR",
    "canliDurum": {
     "periyot": 3,
-    "saat": "00:37",
+    "saat": "00:38",
     "uzatma": false,
-    "hucum": null
+    "hucum": "dep"
    }
   },
   {
@@ -106,15 +106,15 @@
    "durum": "canli",
    "ev": "DARÜŞŞAFAKA",
    "dep": "GÖZTEPE ISONEM",
-   "evSkor": "2",
-   "depSkor": "2",
+   "evSkor": "7",
+   "depSkor": "4",
    "salon": "Darüşşafaka Ayhan Şahenk Spor Salonu",
    "yayin": "Youtube / TBF TV",
    "canliDurum": {
     "periyot": 1,
-    "saat": "08:56",
+    "saat": "08:06",
     "uzatma": false,
-    "hucum": "ev"
+    "hucum": "dep"
    }
   }
  ],
@@ -4038,7 +4038,7 @@
    "ad": "Tavian Dunn-Martin",
    "takim": "BALIKESİR BÜYÜKŞEHİR BELEDİYE SPOR",
    "vp": 13,
-   "saniye": 1584,
+   "saniye": 1583,
    "maclar": [
     346038
    ],
@@ -4092,7 +4092,7 @@
    "ad": "Muhammet Engin Kalkan",
    "takim": "BALIKESİR BÜYÜKŞEHİR BELEDİYE SPOR",
    "vp": 1,
-   "saniye": 1510,
+   "saniye": 1508,
    "maclar": [
     346038
    ],
@@ -4227,7 +4227,7 @@
    "ad": "Harun Can Doğan",
    "takim": "BALIKESİR BÜYÜKŞEHİR BELEDİYE SPOR",
    "vp": 0,
-   "saniye": 751,
+   "saniye": 752,
    "maclar": [
     346038
    ],
@@ -4281,7 +4281,7 @@
    "ad": "Berat Berke Tunç",
    "takim": "BALIKESİR BÜYÜKŞEHİR BELEDİYE SPOR",
    "vp": 4,
-   "saniye": 409,
+   "saniye": 410,
    "maclar": [
     346038
    ],
@@ -4389,7 +4389,7 @@
    "ad": "Koralp Türk",
    "takim": "iLab BASKETBOL",
    "vp": 9,
-   "saniye": 704,
+   "saniye": 705,
    "maclar": [
     346038
    ],
@@ -4416,7 +4416,7 @@
    "ad": "Jeremiah Lamonure Tilmon Jr",
    "takim": "iLab BASKETBOL",
    "vp": 25,
-   "saniye": 1655,
+   "saniye": 1653,
    "maclar": [
     346038
    ],
@@ -4550,12 +4550,12 @@
   "214924": {
    "ad": "Yesukan Onar",
    "takim": "iLab BASKETBOL",
-   "vp": 16,
+   "vp": 17,
    "saniye": 1090,
    "maclar": [
     346038
    ],
-   "sayi": 12,
+   "sayi": 13,
    "rib": 5,
    "ast": 1,
    "tc": 1,
@@ -4570,8 +4570,8 @@
     6
    ],
    "sa": [
-    2,
-    3
+    3,
+    4
    ]
   },
   "433761": {
@@ -4658,14 +4658,14 @@
   "606144": {
    "ad": "Josh Sharkey",
    "takim": "DARÜŞŞAFAKA",
-   "vp": 0,
-   "saniye": 75,
+   "vp": 1,
+   "saniye": 127,
    "maclar": [
     346033
    ],
    "sayi": 0,
    "rib": 0,
-   "ast": 0,
+   "ast": 1,
    "tc": 0,
    "blk": 0,
    "tk": 0,
@@ -4685,12 +4685,12 @@
   "734741": {
    "ad": "Trev Crews",
    "takim": "DARÜŞŞAFAKA",
-   "vp": -1,
-   "saniye": 75,
+   "vp": 1,
+   "saniye": 127,
    "maclar": [
     346033
    ],
-   "sayi": 0,
+   "sayi": 2,
    "rib": 0,
    "ast": 0,
    "tc": 0,
@@ -4701,8 +4701,8 @@
     1
    ],
    "sah": [
-    0,
-    1
+    1,
+    2
    ],
    "sa": [
     0,
@@ -4713,7 +4713,7 @@
    "ad": "İsmail Karabilen",
    "takim": "DARÜŞŞAFAKA",
    "vp": 2,
-   "saniye": 75,
+   "saniye": 127,
    "maclar": [
     346033
    ],
@@ -4739,24 +4739,24 @@
   "205923": {
    "ad": "Mert Ali Sert",
    "takim": "DARÜŞŞAFAKA",
-   "vp": 1,
-   "saniye": 75,
+   "vp": 4,
+   "saniye": 127,
    "maclar": [
     346033
    ],
-   "sayi": 0,
+   "sayi": 3,
    "rib": 0,
    "ast": 0,
    "tc": 1,
    "blk": 0,
    "tk": 0,
    "uc": [
-    0,
-    0
+    1,
+    1
    ],
    "sah": [
-    0,
-    0
+    1,
+    1
    ],
    "sa": [
     0,
@@ -4767,7 +4767,7 @@
    "ad": "Ege Akçay",
    "takim": "DARÜŞŞAFAKA",
    "vp": 1,
-   "saniye": 75,
+   "saniye": 127,
    "maclar": [
     346033
    ],
@@ -4983,7 +4983,7 @@
    "ad": "Deandre Pinckney",
    "takim": "GÖZTEPE ISONEM",
    "vp": 1,
-   "saniye": 75,
+   "saniye": 127,
    "maclar": [
     346033
    ],
@@ -5010,7 +5010,7 @@
    "ad": "Emir Arda Sivas",
    "takim": "GÖZTEPE ISONEM",
    "vp": -1,
-   "saniye": 75,
+   "saniye": 127,
    "maclar": [
     346033
    ],
@@ -5037,7 +5037,7 @@
    "ad": "Fatih Cantitiz",
    "takim": "GÖZTEPE ISONEM",
    "vp": 0,
-   "saniye": 75,
+   "saniye": 127,
    "maclar": [
     346033
    ],
@@ -5064,7 +5064,7 @@
    "ad": "Ahmet Can Duran",
    "takim": "GÖZTEPE ISONEM",
    "vp": 2,
-   "saniye": 75,
+   "saniye": 127,
    "maclar": [
     346033
    ],
@@ -5090,12 +5090,12 @@
   "790497": {
    "ad": "Tyrese Dy'shawn Hunter",
    "takim": "GÖZTEPE ISONEM",
-   "vp": 0,
-   "saniye": 75,
+   "vp": 2,
+   "saniye": 127,
    "maclar": [
     346033
    ],
-   "sayi": 0,
+   "sayi": 2,
    "rib": 0,
    "ast": 0,
    "tc": 0,
@@ -5106,8 +5106,8 @@
     0
    ],
    "sah": [
-    0,
-    0
+    1,
+    1
    ],
    "sa": [
     0,
