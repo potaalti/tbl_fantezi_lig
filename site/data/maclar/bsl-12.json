@@ -98,13 +98,19 @@
    "lig": "bsl",
    "hafta": 12,
    "tarih": "2026-12-20T20:30:00",
-   "durum": "oynanmadi",
+   "durum": "canli",
    "ev": "ESENLER EROKSPOR",
    "dep": "BEŞİKTAŞ FUZUL",
-   "evSkor": null,
-   "depSkor": null,
+   "evSkor": "3",
+   "depSkor": "0",
    "salon": "Beşiktaş Akatlar Spor Kompleksi",
-   "yayin": "beINSports"
+   "yayin": "beINSports",
+   "canliDurum": {
+    "periyot": 1,
+    "saat": "09:46",
+    "uzatma": false,
+    "hucum": "dep"
+   }
   }
  ]
 }
