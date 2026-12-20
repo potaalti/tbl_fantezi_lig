@@ -59,13 +59,19 @@
    "lig": "bsl",
    "hafta": 12,
    "tarih": "2026-12-20T13:00:00",
-   "durum": "oynanmadi",
+   "durum": "canli",
    "ev": "TOFAŞ",
    "dep": "GLİNT ÇAYIROVA BELEDİYESİ",
-   "evSkor": null,
-   "depSkor": null,
+   "evSkor": "17",
+   "depSkor": "12",
    "salon": "Tofaş Spor Salonu",
-   "yayin": "beINSports"
+   "yayin": "beINSports",
+   "canliDurum": {
+    "periyot": 1,
+    "saat": "01:46",
+    "uzatma": false,
+    "hucum": "ev"
+   }
   },
   {
    "id": 346364,
