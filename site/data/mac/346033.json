@@ -13,7 +13,7 @@
     "ad": "Josh Sharkey",
     "no": "0",
     "ilk5": true,
-    "sure": "15:58",
+    "sure": "16:04",
     "sayi": 4,
     "iki": [
      0,
@@ -45,7 +45,7 @@
     "ad": "Trev Crews",
     "no": "3",
     "ilk5": true,
-    "sure": "17:19",
+    "sure": "17:25",
     "sayi": 3,
     "iki": [
      1,
@@ -77,7 +77,7 @@
     "ad": "İsmail Karabilen",
     "no": "13",
     "ilk5": true,
-    "sure": "15:30",
+    "sure": "15:35",
     "sayi": 14,
     "iki": [
      7,
@@ -264,7 +264,7 @@
     "ad": "Ahmet Arda Ene",
     "no": "11",
     "ilk5": false,
-    "sure": "3:53",
+    "sure": "3:58",
     "sayi": 3,
     "iki": [
      0,
@@ -276,7 +276,7 @@
     ],
     "sa": [
      0,
-     0
+     2
     ],
     "hr": 0,
     "sr": 0,
@@ -288,7 +288,7 @@
     "faul": 1,
     "af": 1,
     "pm": "2",
-    "vp": 2,
+    "vp": 0,
     "sahada": true
    },
    {
@@ -327,7 +327,7 @@
     "ad": "Eren İlyem",
     "no": "19",
     "ilk5": false,
-    "sure": "7:50",
+    "sure": "7:56",
     "sayi": 0,
     "iki": [
      0,
@@ -405,7 +405,7 @@
    "benc": 5,
    "fark": 9,
    "seri": 8,
-   "lider": 870,
+   "lider": 876,
    "degisim": 2,
    "esitlik": 8
   },
@@ -420,7 +420,7 @@
     "ad": "Deandre Pinckney",
     "no": "2",
     "ilk5": true,
-    "sure": "15:09",
+    "sure": "15:15",
     "sayi": 7,
     "iki": [
      2,
@@ -444,7 +444,8 @@
     "faul": 2,
     "af": 2,
     "pm": "-6",
-    "vp": 10
+    "vp": 10,
+    "sahada": true
    },
    {
     "id": "316467",
@@ -482,7 +483,7 @@
     "ad": "Fatih Cantitiz",
     "no": "9",
     "ilk5": true,
-    "sure": "13:08",
+    "sure": "13:14",
     "sayi": 4,
     "iki": [
      0,
@@ -497,8 +498,8 @@
      2
     ],
     "hr": 0,
-    "sr": 1,
-    "rib": 1,
+    "sr": 2,
+    "rib": 2,
     "ast": 1,
     "tc": 0,
     "blk": 0,
@@ -506,7 +507,7 @@
     "faul": 1,
     "af": 2,
     "pm": "-3",
-    "vp": 3,
+    "vp": 4,
     "sahada": true
    },
    {
@@ -545,7 +546,7 @@
     "ad": "Tyrese Dy'shawn Hunter",
     "no": "11",
     "ilk5": true,
-    "sure": "14:42",
+    "sure": "14:48",
     "sayi": 4,
     "iki": [
      2,
@@ -601,8 +602,7 @@
     "faul": 0,
     "af": 2,
     "pm": "-8",
-    "vp": 0,
-    "sahada": true
+    "vp": 0
    },
    {
     "id": "375553",
@@ -671,7 +671,7 @@
     "ad": "Kaan Sarıaslan",
     "no": "13",
     "ilk5": false,
-    "sure": "10:36",
+    "sure": "10:42",
     "sayi": 4,
     "iki": [
      2,
@@ -703,7 +703,7 @@
     "ad": "Rijad Aydın",
     "no": "14",
     "ilk5": false,
-    "sure": "4:08",
+    "sure": "4:14",
     "sayi": 3,
     "iki": [
      0,
@@ -826,7 +826,7 @@
   "periyot": 2,
   "saat": "00:23",
   "uzatma": false,
-  "hucum": "ev"
+  "hucum": "dep"
  },
  "fark": {
   "sure": 2400,
@@ -1620,7 +1620,7 @@
       ],
       "sa": [
        0,
-       0
+       2
       ],
       "hr": 0,
       "sr": 0,
@@ -1632,7 +1632,7 @@
       "faul": 1,
       "af": 1,
       "pm": 2,
-      "vp": 2
+      "vp": 0
      },
      "13": {
       "sn": 360,
@@ -1850,8 +1850,8 @@
        2
       ],
       "hr": 0,
-      "sr": 0,
-      "rib": 0,
+      "sr": 1,
+      "rib": 1,
       "ast": 0,
       "tc": 0,
       "blk": 0,
@@ -1859,7 +1859,7 @@
       "faul": 0,
       "af": 1,
       "pm": -3,
-      "vp": 0
+      "vp": 1
      },
      "10": {
       "sn": 256,
