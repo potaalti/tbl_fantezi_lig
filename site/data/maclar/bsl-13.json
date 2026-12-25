@@ -7,13 +7,19 @@
    "lig": "bsl",
    "hafta": 13,
    "tarih": "2026-12-25T19:00:00",
-   "durum": "oynanmadi",
+   "durum": "canli",
    "ev": "BAHÇEŞEHİR KOLEJİ",
    "dep": "TRABZONSPOR",
-   "evSkor": null,
-   "depSkor": null,
+   "evSkor": "3",
+   "depSkor": "0",
    "salon": "Sinan Erdem Spor Salonu",
-   "yayin": "beINSports"
+   "yayin": "beINSports",
+   "canliDurum": {
+    "periyot": 1,
+    "saat": "09:06",
+    "uzatma": false,
+    "hucum": "dep"
+   }
   },
   {
    "id": 346377,
