@@ -26,13 +26,19 @@
    "lig": "bsl",
    "hafta": 13,
    "tarih": "2026-12-26T13:00:00",
-   "durum": "oynanmadi",
+   "durum": "canli",
    "ev": "YUKATEL DENİZLİ BASKET",
    "dep": "FENERBAHÇE TARFİN",
-   "evSkor": null,
-   "depSkor": null,
+   "evSkor": "0",
+   "depSkor": "0",
    "salon": "Pamukkale Üniversitesi Spor Salonu",
-   "yayin": "beINSports"
+   "yayin": "beINSports",
+   "canliDurum": {
+    "periyot": 1,
+    "saat": "09:38",
+    "uzatma": false,
+    "hucum": "dep"
+   }
   },
   {
    "id": 346371,
