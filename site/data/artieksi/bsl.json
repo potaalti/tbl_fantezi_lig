@@ -18053,51 +18053,6 @@
     "ulke": "ABD"
    },
    {
-    "id": "779275",
-    "ad": "Chimezie Metu",
-    "takim": "GALATASARAY MCT TECHNIC",
-    "pm": 2,
-    "fark": 2,
-    "mac": 1,
-    "ulke": "ABD"
-   },
-   {
-    "id": "500054",
-    "ad": "Dyshawn Pierre",
-    "takim": "GALATASARAY MCT TECHNIC",
-    "pm": 2,
-    "fark": 2,
-    "mac": 1,
-    "ulke": "KANADA"
-   },
-   {
-    "id": "779277",
-    "ad": "Nikola Ivanovic",
-    "takim": "GALATASARAY MCT TECHNIC",
-    "pm": 2,
-    "fark": 2,
-    "mac": 1,
-    "ulke": "KARADAĞ"
-   },
-   {
-    "id": "779274",
-    "ad": "Oumar Ballo",
-    "takim": "GALATASARAY MCT TECHNIC",
-    "pm": 2,
-    "fark": 2,
-    "mac": 1,
-    "ulke": "MALİ"
-   },
-   {
-    "id": "250129",
-    "ad": "Şehmus Hazer",
-    "takim": "GALATASARAY MCT TECHNIC",
-    "pm": 2,
-    "fark": 2,
-    "mac": 1,
-    "ulke": "TÜRKİYE"
-   },
-   {
     "id": "608898",
     "ad": "Tyler Cavanaugh",
     "takim": "BAHÇEŞEHİR KOLEJİ",
@@ -18116,47 +18071,74 @@
     "ulke": "ABD"
    },
    {
-    "id": "392627",
-    "ad": "Yaman Alişan",
-    "takim": "YUKATEL DENİZLİ BASKET",
-    "pm": -1,
-    "fark": -24,
+    "id": "202579",
+    "ad": "Ata Kahraman",
+    "takim": "TÜRK TELEKOM",
+    "pm": 0,
+    "fark": 0,
     "mac": 1,
     "ulke": "TÜRKİYE"
    },
    {
-    "id": "202579",
-    "ad": "Ata Kahraman",
-    "takim": "TÜRK TELEKOM",
-    "pm": -2,
-    "fark": -2,
+    "id": "779275",
+    "ad": "Chimezie Metu",
+    "takim": "GALATASARAY MCT TECHNIC",
+    "pm": 0,
+    "fark": 0,
     "mac": 1,
-    "ulke": "TÜRKİYE"
+    "ulke": "ABD"
    },
    {
     "id": "129216",
     "ad": "Doğuş Özdemiroğlu",
     "takim": "TÜRK TELEKOM",
-    "pm": -2,
-    "fark": -2,
+    "pm": 0,
+    "fark": 0,
     "mac": 1,
     "ulke": "TÜRKİYE"
+   },
+   {
+    "id": "500054",
+    "ad": "Dyshawn Pierre",
+    "takim": "GALATASARAY MCT TECHNIC",
+    "pm": 0,
+    "fark": 0,
+    "mac": 1,
+    "ulke": "KANADA"
    },
    {
     "id": "778727",
     "ad": "Ismael Bako",
     "takim": "TÜRK TELEKOM",
-    "pm": -2,
-    "fark": -2,
+    "pm": 0,
+    "fark": 0,
     "mac": 1,
     "ulke": "BELÇİKA"
+   },
+   {
+    "id": "779277",
+    "ad": "Nikola Ivanovic",
+    "takim": "GALATASARAY MCT TECHNIC",
+    "pm": 0,
+    "fark": 0,
+    "mac": 1,
+    "ulke": "KARADAĞ"
+   },
+   {
+    "id": "779274",
+    "ad": "Oumar Ballo",
+    "takim": "GALATASARAY MCT TECHNIC",
+    "pm": 0,
+    "fark": 0,
+    "mac": 1,
+    "ulke": "MALİ"
    },
    {
     "id": "384165",
     "ad": "Tim Schneider",
     "takim": "TÜRK TELEKOM",
-    "pm": -2,
-    "fark": -2,
+    "pm": 0,
+    "fark": 0,
     "mac": 1,
     "ulke": "ALMANYA"
    },
@@ -18164,10 +18146,28 @@
     "id": "418533",
     "ad": "Uros Trifunovic",
     "takim": "TÜRK TELEKOM",
-    "pm": -2,
-    "fark": -2,
+    "pm": 0,
+    "fark": 0,
     "mac": 1,
     "ulke": "SIRBİSTAN"
+   },
+   {
+    "id": "250129",
+    "ad": "Şehmus Hazer",
+    "takim": "GALATASARAY MCT TECHNIC",
+    "pm": 0,
+    "fark": 0,
+    "mac": 1,
+    "ulke": "TÜRKİYE"
+   },
+   {
+    "id": "392627",
+    "ad": "Yaman Alişan",
+    "takim": "YUKATEL DENİZLİ BASKET",
+    "pm": -1,
+    "fark": -24,
+    "mac": 1,
+    "ulke": "TÜRKİYE"
    },
    {
     "id": "373162",
@@ -18497,6 +18497,15 @@
    "ulke": "ABD"
   },
   {
+   "id": "129216",
+   "ad": "Doğuş Özdemiroğlu",
+   "takim": "TÜRK TELEKOM",
+   "pm": 55,
+   "fark": 94,
+   "mac": 13,
+   "ulke": "TÜRKİYE"
+  },
+  {
    "id": "776935",
    "ad": "Aleksa Avramovic",
    "takim": "BAHÇEŞEHİR KOLEJİ",
@@ -18515,15 +18524,6 @@
    "ulke": "ABD"
   },
   {
-   "id": "129216",
-   "ad": "Doğuş Özdemiroğlu",
-   "takim": "TÜRK TELEKOM",
-   "pm": 53,
-   "fark": 92,
-   "mac": 13,
-   "ulke": "TÜRKİYE"
-  },
-  {
    "id": "473261",
    "ad": "Peyton Aldridge",
    "takim": "PİZZABULLS BORDO BANDIRMA",
@@ -18540,6 +18540,15 @@
    "fark": 55,
    "mac": 9,
    "ulke": "ABD"
+  },
+  {
+   "id": "202579",
+   "ad": "Ata Kahraman",
+   "takim": "TÜRK TELEKOM",
+   "pm": 48,
+   "fark": 98,
+   "mac": 12,
+   "ulke": "TÜRKİYE"
   },
   {
    "id": "777676",
@@ -18578,15 +18587,6 @@
    "ulke": "KANADA"
   },
   {
-   "id": "202579",
-   "ad": "Ata Kahraman",
-   "takim": "TÜRK TELEKOM",
-   "pm": 46,
-   "fark": 96,
-   "mac": 12,
-   "ulke": "TÜRKİYE"
-  },
-  {
    "id": "54128",
    "ad": "Buğrahan Tuncer",
    "takim": "GALATASARAY MCT TECHNIC",
@@ -18594,15 +18594,6 @@
    "fark": 43,
    "mac": 11,
    "ulke": "TÜRKİYE"
-  },
-  {
-   "id": "779275",
-   "ad": "Chimezie Metu",
-   "takim": "GALATASARAY MCT TECHNIC",
-   "pm": 45,
-   "fark": 68,
-   "mac": 13,
-   "ulke": "ABD"
   },
   {
    "id": "157002",
@@ -18641,6 +18632,15 @@
    "ulke": "ABD"
   },
   {
+   "id": "779275",
+   "ad": "Chimezie Metu",
+   "takim": "GALATASARAY MCT TECHNIC",
+   "pm": 43,
+   "fark": 66,
+   "mac": 13,
+   "ulke": "ABD"
+  },
+  {
    "id": "358272",
    "ad": "İsmet Akpınar",
    "takim": "BAHÇEŞEHİR KOLEJİ",
@@ -18659,6 +18659,15 @@
    "ulke": "ABD"
   },
   {
+   "id": "418533",
+   "ad": "Uros Trifunovic",
+   "takim": "TÜRK TELEKOM",
+   "pm": 40,
+   "fark": 94,
+   "mac": 13,
+   "ulke": "SIRBİSTAN"
+  },
+  {
    "id": "370740",
    "ad": "Ercan Osmani",
    "takim": "ANADOLU EFES",
@@ -18666,15 +18675,6 @@
    "fark": 51,
    "mac": 9,
    "ulke": "TÜRKİYE"
-  },
-  {
-   "id": "418533",
-   "ad": "Uros Trifunovic",
-   "takim": "TÜRK TELEKOM",
-   "pm": 38,
-   "fark": 92,
-   "mac": 13,
-   "ulke": "SIRBİSTAN"
   },
   {
    "id": "384595",
@@ -18815,8 +18815,8 @@
    "id": "778727",
    "ad": "Ismael Bako",
    "takim": "TÜRK TELEKOM",
-   "pm": 20,
-   "fark": 92,
+   "pm": 22,
+   "fark": 94,
    "mac": 13,
    "ulke": "BELÇİKA"
   },
@@ -18855,15 +18855,6 @@
    "fark": 44,
    "mac": 8,
    "ulke": ""
-  },
-  {
-   "id": "250129",
-   "ad": "Şehmus Hazer",
-   "takim": "GALATASARAY MCT TECHNIC",
-   "pm": 16,
-   "fark": 68,
-   "mac": 13,
-   "ulke": "TÜRKİYE"
   },
   {
    "id": "197570",
@@ -18911,6 +18902,15 @@
    "ulke": "TÜRKİYE"
   },
   {
+   "id": "250129",
+   "ad": "Şehmus Hazer",
+   "takim": "GALATASARAY MCT TECHNIC",
+   "pm": 14,
+   "fark": 66,
+   "mac": 13,
+   "ulke": "TÜRKİYE"
+  },
+  {
    "id": "106461",
    "ad": "Kadir Bayram",
    "takim": "PİZZABULLS BORDO BANDIRMA",
@@ -18936,15 +18936,6 @@
    "fark": -3,
    "mac": 8,
    "ulke": "ABD"
-  },
-  {
-   "id": "500054",
-   "ad": "Dyshawn Pierre",
-   "takim": "GALATASARAY MCT TECHNIC",
-   "pm": 13,
-   "fark": 35,
-   "mac": 11,
-   "ulke": "KANADA"
   },
   {
    "id": "778400",
@@ -18974,15 +18965,6 @@
    "ulke": "ABD"
   },
   {
-   "id": "779277",
-   "ad": "Nikola Ivanovic",
-   "takim": "GALATASARAY MCT TECHNIC",
-   "pm": 12,
-   "fark": 24,
-   "mac": 7,
-   "ulke": "KARADAĞ"
-  },
-  {
    "id": "410568",
    "ad": "Tony Taylor",
    "takim": "TÜRK TELEKOM",
@@ -19008,6 +18990,24 @@
    "fark": 15,
    "mac": 5,
    "ulke": "LİTVANYA"
+  },
+  {
+   "id": "500054",
+   "ad": "Dyshawn Pierre",
+   "takim": "GALATASARAY MCT TECHNIC",
+   "pm": 11,
+   "fark": 33,
+   "mac": 11,
+   "ulke": "KANADA"
+  },
+  {
+   "id": "779277",
+   "ad": "Nikola Ivanovic",
+   "takim": "GALATASARAY MCT TECHNIC",
+   "pm": 10,
+   "fark": 22,
+   "mac": 7,
+   "ulke": "KARADAĞ"
   },
   {
    "id": "776570",
@@ -19053,15 +19053,6 @@
    "fark": 7,
    "mac": 3,
    "ulke": "ABD"
-  },
-  {
-   "id": "779274",
-   "ad": "Oumar Ballo",
-   "takim": "GALATASARAY MCT TECHNIC",
-   "pm": 8,
-   "fark": 68,
-   "mac": 13,
-   "ulke": "MALİ"
   },
   {
    "id": "741031",
@@ -19116,6 +19107,15 @@
    "fark": 57,
    "mac": 5,
    "ulke": "SIRBİSTAN"
+  },
+  {
+   "id": "779274",
+   "ad": "Oumar Ballo",
+   "takim": "GALATASARAY MCT TECHNIC",
+   "pm": 6,
+   "fark": 66,
+   "mac": 13,
+   "ulke": "MALİ"
   },
   {
    "id": "114257",
@@ -19532,6 +19532,15 @@
    "ulke": ""
   },
   {
+   "id": "384165",
+   "ad": "Tim Schneider",
+   "takim": "TÜRK TELEKOM",
+   "pm": -5,
+   "fark": 51,
+   "mac": 8,
+   "ulke": "ALMANYA"
+  },
+  {
    "id": "778996",
    "ad": "Brae Ivey",
    "takim": "YUKATEL DENİZLİ BASKET",
@@ -19584,15 +19593,6 @@
    "fark": 5,
    "mac": 2,
    "ulke": "ABD"
-  },
-  {
-   "id": "384165",
-   "ad": "Tim Schneider",
-   "takim": "TÜRK TELEKOM",
-   "pm": -7,
-   "fark": 49,
-   "mac": 8,
-   "ulke": "ALMANYA"
   },
   {
    "id": "778183",
