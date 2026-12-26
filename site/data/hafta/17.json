@@ -22,13 +22,13 @@
    "durum": "canli",
    "ev": "iLab BASKETBOL",
    "dep": "KEÇİÖREN BELEDİYESİ BAĞLUM",
-   "evSkor": "39",
-   "depSkor": "36",
+   "evSkor": "43",
+   "depSkor": "39",
    "salon": "Beşiktaş Akatlar Spor Kompleksi",
    "yayin": "Youtube / TBF TV",
    "canliDurum": {
     "periyot": 3,
-    "saat": "09:45",
+    "saat": "08:57",
     "uzatma": false,
     "hucum": "ev"
    }
@@ -47,7 +47,7 @@
    "yayin": "Youtube / TBF TV",
    "canliDurum": {
     "periyot": 2,
-    "saat": "06:54",
+    "saat": "06:05",
     "uzatma": false,
     "hucum": "ev"
    }
@@ -61,14 +61,14 @@
    "ev": "GAZİANTEP BASKETBOL",
    "dep": "BALIKESİR BÜYÜKŞEHİR BELEDİYE SPOR",
    "evSkor": "23",
-   "depSkor": "13",
+   "depSkor": "14",
    "salon": "Kamil Ocak Spor Salonu",
    "yayin": "Youtube / TBF TV",
    "canliDurum": {
     "periyot": 2,
     "saat": "09:51",
     "uzatma": false,
-    "hucum": null
+    "hucum": "dep"
    }
   },
   {
@@ -776,14 +776,14 @@
   "223836": {
    "ad": "Eray Akyüz",
    "takim": "iLab BASKETBOL",
-   "vp": 1,
-   "saniye": 1066,
+   "vp": 2,
+   "saniye": 1114,
    "maclar": [
     346044
    ],
    "sayi": 0,
    "rib": 1,
-   "ast": 0,
+   "ast": 1,
    "tc": 1,
    "blk": 0,
    "tk": 0,
@@ -804,7 +804,7 @@
    "ad": "Can Kaan Turgut",
    "takim": "iLab BASKETBOL",
    "vp": 5,
-   "saniye": 839,
+   "saniye": 887,
    "maclar": [
     346044
    ],
@@ -831,7 +831,7 @@
    "ad": "Koralp Türk",
    "takim": "iLab BASKETBOL",
    "vp": 16,
-   "saniye": 619,
+   "saniye": 667,
    "maclar": [
     346044
    ],
@@ -858,7 +858,7 @@
    "ad": "Jeremiah Lamonure Tilmon Jr",
    "takim": "iLab BASKETBOL",
    "vp": 9,
-   "saniye": 768,
+   "saniye": 816,
    "maclar": [
     346044
    ],
@@ -884,24 +884,24 @@
   "386617": {
    "ad": "Stefan Tyler Moody",
    "takim": "iLab BASKETBOL",
-   "vp": 8,
-   "saniye": 917,
+   "vp": 11,
+   "saniye": 965,
    "maclar": [
     346044
    ],
-   "sayi": 4,
+   "sayi": 7,
    "rib": 3,
    "ast": 5,
    "tc": 0,
    "blk": 0,
    "tk": 2,
    "uc": [
-    0,
-    2
+    1,
+    3
    ],
    "sah": [
-    2,
-    4
+    3,
+    5
    ],
    "sa": [
     0,
@@ -1100,24 +1100,24 @@
   "500173": {
    "ad": "Kahlil Dukes",
    "takim": "KEÇİÖREN BELEDİYESİ BAĞLUM",
-   "vp": 5,
-   "saniye": 1152,
+   "vp": 8,
+   "saniye": 1200,
    "maclar": [
     346044
    ],
-   "sayi": 6,
+   "sayi": 9,
    "rib": 0,
    "ast": 4,
    "tc": 0,
    "blk": 0,
    "tk": 0,
    "uc": [
-    0,
-    2
+    1,
+    3
    ],
    "sah": [
-    3,
-    8
+    4,
+    9
    ],
    "sa": [
     0,
@@ -1155,7 +1155,7 @@
    "ad": "Jamari Traylor",
    "takim": "KEÇİÖREN BELEDİYESİ BAĞLUM",
    "vp": 5,
-   "saniye": 1105,
+   "saniye": 1153,
    "maclar": [
     346044
    ],
@@ -1182,7 +1182,7 @@
    "ad": "Oğuzhan Tosun",
    "takim": "KEÇİÖREN BELEDİYESİ BAĞLUM",
    "vp": 2,
-   "saniye": 807,
+   "saniye": 855,
    "maclar": [
     346044
    ],
@@ -1289,8 +1289,8 @@
   "261226": {
    "ad": "Efe Sert",
    "takim": "KEÇİÖREN BELEDİYESİ BAĞLUM",
-   "vp": 14,
-   "saniye": 679,
+   "vp": 13,
+   "saniye": 727,
    "maclar": [
     346044
    ],
@@ -1299,7 +1299,7 @@
    "ast": 1,
    "tc": 1,
    "blk": 0,
-   "tk": 0,
+   "tk": 1,
    "uc": [
     2,
     2
@@ -1344,7 +1344,7 @@
    "ad": "Mert Can Yılmam",
    "takim": "KEÇİÖREN BELEDİYESİ BAĞLUM",
    "vp": 1,
-   "saniye": 599,
+   "saniye": 647,
    "maclar": [
     346044
    ],
@@ -1398,7 +1398,7 @@
    "ad": "Diante Watkins",
    "takim": "OGM ORMANSPOR",
    "vp": 0,
-   "saniye": 582,
+   "saniye": 626,
    "maclar": [
     346047
    ],
@@ -1424,8 +1424,8 @@
   "251001": {
    "ad": "Tolga Kaan Birer",
    "takim": "OGM ORMANSPOR",
-   "vp": 7,
-   "saniye": 401,
+   "vp": 6,
+   "saniye": 445,
    "maclar": [
     346047
    ],
@@ -1441,7 +1441,7 @@
    ],
    "sah": [
     0,
-    1
+    2
    ],
    "sa": [
     3,
@@ -1452,7 +1452,7 @@
    "ad": "Koray Uzunhasan",
    "takim": "OGM ORMANSPOR",
    "vp": 2,
-   "saniye": 283,
+   "saniye": 327,
    "maclar": [
     346047
    ],
@@ -1505,13 +1505,13 @@
   "355280": {
    "ad": "Yağız Baykurt",
    "takim": "OGM ORMANSPOR",
-   "vp": 0,
-   "saniye": 192,
+   "vp": 1,
+   "saniye": 236,
    "maclar": [
     346047
    ],
    "sayi": 0,
-   "rib": 0,
+   "rib": 1,
    "ast": 0,
    "tc": 0,
    "blk": 0,
@@ -1587,7 +1587,7 @@
    "ad": "Arca Tülüoğlu",
    "takim": "OGM ORMANSPOR",
    "vp": 3,
-   "saniye": 436,
+   "saniye": 480,
    "maclar": [
     346047
    ],
@@ -1695,7 +1695,7 @@
    "ad": "Deshon Taylor",
    "takim": "MERSİN SPOR",
    "vp": 8,
-   "saniye": 758,
+   "saniye": 802,
    "maclar": [
     346047
    ],
@@ -1749,7 +1749,7 @@
    "ad": "Emmanuel Akot",
    "takim": "MERSİN SPOR",
    "vp": 5,
-   "saniye": 701,
+   "saniye": 745,
    "maclar": [
     346047
    ],
@@ -1830,12 +1830,12 @@
    "ad": "Turan Altunbaş",
    "takim": "MERSİN SPOR",
    "vp": 3,
-   "saniye": 306,
+   "saniye": 350,
    "maclar": [
     346047
    ],
    "sayi": 0,
-   "rib": 3,
+   "rib": 4,
    "ast": 1,
    "tc": 0,
    "blk": 0,
@@ -1846,7 +1846,7 @@
    ],
    "sah": [
     0,
-    0
+    1
    ],
    "sa": [
     0,
@@ -1938,7 +1938,7 @@
    "ad": "Berkay Gönül",
    "takim": "MERSİN SPOR",
    "vp": 0,
-   "saniye": 226,
+   "saniye": 270,
    "maclar": [
     346047
    ],
@@ -1992,7 +1992,7 @@
    "ad": "Hüseyin Seviğ",
    "takim": "MERSİN SPOR",
    "vp": 6,
-   "saniye": 226,
+   "saniye": 270,
    "maclar": [
     346047
    ],
@@ -2342,12 +2342,12 @@
   "317200": {
    "ad": "Ahmet Kutay Güneş",
    "takim": "BALIKESİR BÜYÜKŞEHİR BELEDİYE SPOR",
-   "vp": 0,
+   "vp": 1,
    "saniye": 318,
    "maclar": [
     346043
    ],
-   "sayi": 0,
+   "sayi": 1,
    "rib": 0,
    "ast": 0,
    "tc": 0,
@@ -2362,8 +2362,8 @@
     0
    ],
    "sa": [
-    0,
-    0
+    1,
+    1
    ]
   },
   "758770": {
