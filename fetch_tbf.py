@@ -487,6 +487,14 @@ def fiba_fark(d):
     return {"sure": 4 * normal + len(uzatmalar) * uzatma, "simdi": simdi, "d": noktalar}
 
 
+def fiba_bitti(d):
+    """FIBA akışında maç sonu kaydı var ve skor eşit değil: TBF kapalıyken maç bitti sayılır (kullanıcı 2026-12-26: TBF 403
+    verdiği için biten maç "kesinleşiyor"da kalıyordu). TBF açılınca kesin veri yine TBF'den gelir."""
+    tm = d.get("tm") or {}
+    skor = [str((tm.get(n) or {}).get("score", "")) for n in ("1", "2")]
+    return skor[0] != skor[1] and any(e.get("actionType") == "game" and e.get("subType") == "end" for e in d.get("pbp") or [])
+
+
 def fiba_basladi(d):
     return any(saniye(p.get("sMinutes")) > 0 for t in d.get("tm", {}).values() for p in (t.get("pl") or {}).values())
 
@@ -700,6 +708,10 @@ def canli_mac(mac, m, rehber):
     # Son güncellemedeki çeyrek ve maç saati ("3. Çeyrek · 04:12")
     mac["canliDurum"] = {"periyot": d.get("period"), "saat": d.get("clock"),
                          "uzatma": d.get("periodType") == "OVERTIME", "hucum": fiba_hucum(d)}
+    # Yedekteki liste her turda maçı yine bitmemiş verir; bu yüzden maç her turda FIBA'dan okunur ve bitti yazılır
+    if TBF_KAPALI and fiba_bitti(d):
+        mac["durum"] = "bitti"
+        mac.pop("canliDurum", None)
     return stat, ozet
 
 
