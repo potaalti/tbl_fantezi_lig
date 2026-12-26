@@ -101,7 +101,8 @@
     "faul": 1,
     "af": 0,
     "pm": "-8",
-    "vp": 6
+    "vp": 6,
+    "sahada": true
    },
    {
     "id": "779277",
@@ -289,8 +290,7 @@
     "faul": 1,
     "af": 0,
     "pm": "7",
-    "vp": 9,
-    "sahada": true
+    "vp": 9
    },
    {
     "id": "363559",
@@ -388,7 +388,8 @@
   ],
   "ceyrekler": [
    14,
-   24
+   24,
+   0
   ],
   "takim": {
    "hr": 0,
@@ -603,7 +604,8 @@
     "faul": 1,
     "af": 0,
     "pm": "-2",
-    "vp": 0
+    "vp": 0,
+    "sahada": true
    },
    {
     "id": "112715",
@@ -696,8 +698,7 @@
     "faul": 0,
     "af": 1,
     "pm": "-2",
-    "vp": -2,
-    "sahada": true
+    "vp": -2
    },
    {
     "id": "668012",
@@ -795,7 +796,8 @@
   ],
   "ceyrekler": [
    17,
-   22
+   22,
+   0
   ],
   "takim": {
    "hr": 0,
@@ -823,8 +825,8 @@
  "salon": "Sinan Erdem Spor Salonu",
  "yayin": "beINSports",
  "canliDurum": {
-  "periyot": 2,
-  "saat": "00:00",
+  "periyot": 3,
+  "saat": "10:00",
   "uzatma": false,
   "hucum": null
  },
@@ -2132,6 +2134,85 @@
      "faul": 0
     }
    }
+  },
+  {
+   "ad": "3",
+   "ev": {
+    "oyuncular": {
+     "11": {
+      "sn": 0,
+      "sayi": 0,
+      "iki": [
+       0,
+       0
+      ],
+      "uc": [
+       0,
+       0
+      ],
+      "sa": [
+       0,
+       0
+      ],
+      "hr": 0,
+      "sr": 0,
+      "rib": 0,
+      "ast": 0,
+      "tc": 0,
+      "blk": 0,
+      "tk": 0,
+      "faul": 0,
+      "af": 0,
+      "pm": 0,
+      "vp": 0
+     }
+    },
+    "takim": {
+     "hr": 0,
+     "sr": 0,
+     "rib": 0,
+     "tk": 0,
+     "faul": 0
+    }
+   },
+   "dep": {
+    "oyuncular": {
+     "5": {
+      "sn": 0,
+      "sayi": 0,
+      "iki": [
+       0,
+       0
+      ],
+      "uc": [
+       0,
+       0
+      ],
+      "sa": [
+       0,
+       0
+      ],
+      "hr": 0,
+      "sr": 0,
+      "rib": 0,
+      "ast": 0,
+      "tc": 0,
+      "blk": 0,
+      "tk": 0,
+      "faul": 0,
+      "af": 0,
+      "pm": 0,
+      "vp": 0
+     }
+    },
+    "takim": {
+     "hr": 0,
+     "sr": 0,
+     "rib": 0,
+     "tk": 0,
+     "faul": 0
+    }
+   }
   }
  ],
  "donemIleri": {
@@ -2185,6 +2266,32 @@
     "lider": 385,
     "degisim": 6,
     "esitlik": 5
+   }
+  },
+  "3": {
+   "ev": {
+    "tks": 0,
+    "hh": 0,
+    "is": 0,
+    "ba": 0,
+    "benc": 0,
+    "fark": 0,
+    "seri": 0,
+    "lider": 0,
+    "degisim": 0,
+    "esitlik": 0
+   },
+   "dep": {
+    "tks": 0,
+    "hh": 0,
+    "is": 0,
+    "ba": 0,
+    "benc": 0,
+    "fark": 0,
+    "seri": 0,
+    "lider": 0,
+    "degisim": 0,
+    "esitlik": 0
    }
   },
   "Y1": {
