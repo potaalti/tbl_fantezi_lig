@@ -59,13 +59,19 @@
    "lig": "bsl",
    "hafta": 13,
    "tarih": "2026-12-26T20:30:00",
-   "durum": "oynanmadi",
+   "durum": "canli",
    "ev": "GLİNT ÇAYIROVA BELEDİYESİ",
    "dep": "ANADOLU EFES",
-   "evSkor": null,
-   "depSkor": null,
+   "evSkor": "0",
+   "depSkor": "0",
    "salon": "Çayırova Belediyesi Spor Kompleksi",
-   "yayin": "beINSports"
+   "yayin": "beINSports",
+   "canliDurum": {
+    "periyot": 1,
+    "saat": "09:26",
+    "uzatma": false,
+    "hucum": "ev"
+   }
   },
   {
    "id": 346373,
