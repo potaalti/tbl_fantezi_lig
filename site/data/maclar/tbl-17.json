@@ -7,13 +7,19 @@
    "lig": "tbl",
    "hafta": 17,
    "tarih": "2026-12-26T14:00:00",
-   "durum": "oynanmadi",
+   "durum": "canli",
    "ev": "FENERBAHÇE GELİŞİM",
    "dep": "TED ANKARA KOLEJLİLER",
-   "evSkor": null,
-   "depSkor": null,
+   "evSkor": "0",
+   "depSkor": "0",
    "salon": "Fenerbahçe Metro Enerji Spor Salonu",
-   "yayin": "HT SPOR"
+   "yayin": "HT SPOR",
+   "canliDurum": {
+    "periyot": 1,
+    "saat": "10:00",
+    "uzatma": false,
+    "hucum": null
+   }
   },
   {
    "id": 346044,
