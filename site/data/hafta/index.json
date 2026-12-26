@@ -9,14 +9,13 @@
   13,
   14,
   15,
-  16
+  16,
+  17
  ],
- "guncelHafta": 16,
- "guncelleme": "2026-12-26T10:49:15+00:00",
+ "guncelHafta": 17,
+ "guncelleme": "2026-12-26T10:50:08+00:00",
  "rehberGuncelleme": "2026-12-22T12:34:39+00:00",
  "macGunleri": [
-  "2026-12-19",
-  "2026-12-20",
   "2026-12-25",
   "2026-12-26",
   "2026-12-27",
@@ -26,46 +25,6 @@
   "2027-01-03"
  ],
  "macSaatleri": [
-  {
-   "tarih": "2026-12-19T15:00:00",
-   "bitti": true,
-   "lig": "tbl"
-  },
-  {
-   "tarih": "2026-12-19T16:00:00",
-   "bitti": true,
-   "lig": "tbl"
-  },
-  {
-   "tarih": "2026-12-19T16:30:00",
-   "bitti": true,
-   "lig": "tbl"
-  },
-  {
-   "tarih": "2026-12-19T17:00:00",
-   "bitti": true,
-   "lig": "tbl"
-  },
-  {
-   "tarih": "2026-12-19T18:00:00",
-   "bitti": true,
-   "lig": "tbl"
-  },
-  {
-   "tarih": "2026-12-20T16:00:00",
-   "bitti": true,
-   "lig": "tbl"
-  },
-  {
-   "tarih": "2026-12-20T16:30:00",
-   "bitti": true,
-   "lig": "tbl"
-  },
-  {
-   "tarih": "2026-12-20T18:00:00",
-   "bitti": true,
-   "lig": "tbl"
-  },
   {
    "tarih": "2026-12-25T19:00:00",
    "bitti": false,
@@ -162,6 +121,21 @@
    "lig": "bsl"
   },
   {
+   "tarih": "2027-01-02T16:00:00",
+   "bitti": false,
+   "lig": "tbl"
+  },
+  {
+   "tarih": "2027-01-02T16:00:00",
+   "bitti": false,
+   "lig": "tbl"
+  },
+  {
+   "tarih": "2027-01-02T16:30:00",
+   "bitti": false,
+   "lig": "tbl"
+  },
+  {
    "tarih": "2027-01-02T18:00:00",
    "bitti": false,
    "lig": "bsl"
@@ -177,9 +151,34 @@
    "lig": "bsl"
   },
   {
+   "tarih": "2027-01-03T15:00:00",
+   "bitti": false,
+   "lig": "tbl"
+  },
+  {
    "tarih": "2027-01-03T15:30:00",
    "bitti": false,
    "lig": "bsl"
+  },
+  {
+   "tarih": "2027-01-03T16:00:00",
+   "bitti": false,
+   "lig": "tbl"
+  },
+  {
+   "tarih": "2027-01-03T16:30:00",
+   "bitti": false,
+   "lig": "tbl"
+  },
+  {
+   "tarih": "2027-01-03T16:30:00",
+   "bitti": false,
+   "lig": "tbl"
+  },
+  {
+   "tarih": "2027-01-03T18:00:00",
+   "bitti": false,
+   "lig": "tbl"
   },
   {
    "tarih": "2027-01-03T18:00:00",
@@ -225,11 +224,11 @@
     33,
     34
    ],
-   "guncel": 16,
-   "guncelBitti": true,
+   "guncel": 17,
+   "guncelBitti": false,
    "siradaki": {
-    "hafta": 17,
-    "gosterim": "2026-12-24T00:00:00+03:00"
+    "hafta": 18,
+    "gosterim": "2026-12-31T00:00:00+03:00"
    }
   },
   "bsl": {
@@ -274,7 +273,7 @@
   }
  },
  "siradaki": {
-  "hafta": 17,
-  "gosterim": "2026-12-24T00:00:00+03:00"
+  "hafta": 18,
+  "gosterim": "2026-12-31T00:00:00+03:00"
  }
 }
