@@ -22,15 +22,15 @@
    "durum": "canli",
    "ev": "iLab BASKETBOL",
    "dep": "KEÇİÖREN BELEDİYESİ BAĞLUM",
-   "evSkor": "63",
+   "evSkor": "65",
    "depSkor": "52",
    "salon": "Beşiktaş Akatlar Spor Kompleksi",
    "yayin": "Youtube / TBF TV",
    "canliDurum": {
     "periyot": 3,
-    "saat": "00:20",
+    "saat": "00:00",
     "uzatma": false,
-    "hucum": "ev"
+    "hucum": "dep"
    }
   },
   {
@@ -46,8 +46,8 @@
    "salon": "M. Sait Zarifoğlu Spor Salonu",
    "yayin": "Youtube / TBF TV",
    "canliDurum": {
-    "periyot": 2,
-    "saat": "00:00",
+    "periyot": 3,
+    "saat": "10:00",
     "uzatma": false,
     "hucum": null
    }
@@ -84,8 +84,8 @@
    "salon": "Altındağ Atatürk Spor Kompleksi",
    "yayin": "HT SPOR",
    "canliDurum": {
-    "periyot": 1,
-    "saat": "00:00",
+    "periyot": 2,
+    "saat": "10:00",
     "uzatma": false,
     "hucum": null
    }
@@ -782,8 +782,8 @@
   "223836": {
    "ad": "Eray Akyüz",
    "takim": "iLab BASKETBOL",
-   "vp": 9,
-   "saniye": 1630,
+   "vp": 8,
+   "saniye": 1651,
    "maclar": [
     346044
    ],
@@ -799,7 +799,7 @@
    ],
    "sah": [
     0,
-    1
+    2
    ],
    "sa": [
     2,
@@ -918,7 +918,7 @@
    "ad": "Meriç Kuntker",
    "takim": "iLab BASKETBOL",
    "vp": 6,
-   "saniye": 602,
+   "saniye": 623,
    "maclar": [
     346044
    ],
@@ -945,7 +945,7 @@
    "ad": "Utku Pelit",
    "takim": "iLab BASKETBOL",
    "vp": 2,
-   "saniye": 592,
+   "saniye": 613,
    "maclar": [
     346044
    ],
@@ -999,7 +999,7 @@
    "ad": "Yesukan Onar",
    "takim": "iLab BASKETBOL",
    "vp": 3,
-   "saniye": 570,
+   "saniye": 591,
    "maclar": [
     346044
    ],
@@ -1025,13 +1025,13 @@
   "221455": {
    "ad": "Hakan Yapar",
    "takim": "iLab BASKETBOL",
-   "vp": 0,
-   "saniye": 909,
+   "vp": 3,
+   "saniye": 930,
    "maclar": [
     346044
    ],
-   "sayi": 2,
-   "rib": 0,
+   "sayi": 4,
+   "rib": 1,
    "ast": 1,
    "tc": 1,
    "blk": 1,
@@ -1041,8 +1041,8 @@
     2
    ],
    "sah": [
-    1,
-    4
+    2,
+    5
    ],
    "sa": [
     0,
@@ -1107,7 +1107,7 @@
    "ad": "Kahlil Dukes",
    "takim": "KEÇİÖREN BELEDİYESİ BAĞLUM",
    "vp": 9,
-   "saniye": 1697,
+   "saniye": 1718,
    "maclar": [
     346044
    ],
@@ -1134,7 +1134,7 @@
    "ad": "Eray Aydoğan",
    "takim": "KEÇİÖREN BELEDİYESİ BAĞLUM",
    "vp": 10,
-   "saniye": 1354,
+   "saniye": 1375,
    "maclar": [
     346044
    ],
@@ -1215,7 +1215,7 @@
    "ad": "Arda Birkeser",
    "takim": "KEÇİÖREN BELEDİYESİ BAĞLUM",
    "vp": -1,
-   "saniye": 632,
+   "saniye": 653,
    "maclar": [
     346044
    ],
@@ -1323,7 +1323,7 @@
    "ad": "Uğur Can Aksoy",
    "takim": "KEÇİÖREN BELEDİYESİ BAĞLUM",
    "vp": 2,
-   "saniye": 190,
+   "saniye": 211,
    "maclar": [
     346044
    ],
@@ -1350,7 +1350,7 @@
    "ad": "Mert Can Yılmam",
    "takim": "KEÇİÖREN BELEDİYESİ BAĞLUM",
    "vp": 5,
-   "saniye": 1163,
+   "saniye": 1184,
    "maclar": [
     346044
    ],
