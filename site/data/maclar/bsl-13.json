@@ -33,13 +33,19 @@
    "lig": "bsl",
    "hafta": 13,
    "tarih": "2026-12-26T15:30:00",
-   "durum": "oynanmadi",
+   "durum": "canli",
    "ev": "GALATASARAY MCT TECHNIC",
    "dep": "TÜRK TELEKOM",
-   "evSkor": null,
-   "depSkor": null,
+   "evSkor": "0",
+   "depSkor": "0",
    "salon": "Sinan Erdem Spor Salonu",
-   "yayin": "beINSports"
+   "yayin": "beINSports",
+   "canliDurum": {
+    "periyot": 1,
+    "saat": "09:31",
+    "uzatma": false,
+    "hucum": "ev"
+   }
   },
   {
    "id": 346375,
