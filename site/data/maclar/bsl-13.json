@@ -85,13 +85,19 @@
    "lig": "bsl",
    "hafta": 13,
    "tarih": "2026-12-27T18:00:00",
-   "durum": "oynanmadi",
+   "durum": "canli",
    "ev": "PİZZABULLS BORDO BANDIRMA",
    "dep": "ESENLER EROKSPOR",
-   "evSkor": null,
-   "depSkor": null,
+   "evSkor": "0",
+   "depSkor": "0",
    "salon": "Bandırma 17 Eylül Üniversitesi Spor Salonu",
-   "yayin": "beINSports"
+   "yayin": "beINSports",
+   "canliDurum": {
+    "periyot": 1,
+    "saat": "09:44",
+    "uzatma": false,
+    "hucum": "dep"
+   }
   },
   {
    "id": 346374,
