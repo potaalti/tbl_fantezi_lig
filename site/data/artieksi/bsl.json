@@ -18191,7 +18191,7 @@
     "id": "120437",
     "ad": "Egehan Arna",
     "takim": "ESENLER EROKSPOR",
-    "pm": 5,
+    "pm": 6,
     "fark": 5,
     "mac": 1,
     "ulke": "TÜRKİYE"
@@ -18200,10 +18200,37 @@
     "id": "667498",
     "ad": "James Webb Iii",
     "takim": "ESENLER EROKSPOR",
+    "pm": 6,
+    "fark": 5,
+    "mac": 1,
+    "ulke": "ABD"
+   },
+   {
+    "id": "778079",
+    "ad": "Amadou Sow",
+    "takim": "ESENLER EROKSPOR",
+    "pm": 5,
+    "fark": 5,
+    "mac": 1,
+    "ulke": "MALİ"
+   },
+   {
+    "id": "359434",
+    "ad": "Errick Mccollum",
+    "takim": "ESENLER EROKSPOR",
     "pm": 5,
     "fark": 5,
     "mac": 1,
     "ulke": "ABD"
+   },
+   {
+    "id": "470574",
+    "ad": "Keye Van Der Vuurst",
+    "takim": "ESENLER EROKSPOR",
+    "pm": 5,
+    "fark": 5,
+    "mac": 1,
+    "ulke": "HOLLANDA"
    },
    {
     "id": "485299",
@@ -18222,33 +18249,6 @@
     "fark": 14,
     "mac": 1,
     "ulke": "TÜRKİYE"
-   },
-   {
-    "id": "778079",
-    "ad": "Amadou Sow",
-    "takim": "ESENLER EROKSPOR",
-    "pm": 4,
-    "fark": 5,
-    "mac": 1,
-    "ulke": "MALİ"
-   },
-   {
-    "id": "359434",
-    "ad": "Errick Mccollum",
-    "takim": "ESENLER EROKSPOR",
-    "pm": 4,
-    "fark": 5,
-    "mac": 1,
-    "ulke": "ABD"
-   },
-   {
-    "id": "470574",
-    "ad": "Keye Van Der Vuurst",
-    "takim": "ESENLER EROKSPOR",
-    "pm": 4,
-    "fark": 5,
-    "mac": 1,
-    "ulke": "HOLLANDA"
    },
    {
     "id": "782949",
@@ -18539,15 +18539,6 @@
     "ulke": "TÜRKİYE"
    },
    {
-    "id": "501076",
-    "ad": "Quentin Peterson",
-    "takim": "PİZZABULLS BORDO BANDIRMA",
-    "pm": -1,
-    "fark": -5,
-    "mac": 1,
-    "ulke": "ABD"
-   },
-   {
     "id": "500074",
     "ad": "Jeremy Simmons",
     "takim": "GLİNT ÇAYIROVA BELEDİYESİ",
@@ -18557,13 +18548,13 @@
     "ulke": "ABD"
    },
    {
-    "id": "109611",
-    "ad": "Berk Demir",
+    "id": "501076",
+    "ad": "Quentin Peterson",
     "takim": "PİZZABULLS BORDO BANDIRMA",
     "pm": -2,
     "fark": -5,
     "mac": 1,
-    "ulke": "TÜRKİYE"
+    "ulke": "ABD"
    },
    {
     "id": "689440",
@@ -18600,6 +18591,15 @@
     "fark": -14,
     "mac": 1,
     "ulke": "AVUSTRALYA"
+   },
+   {
+    "id": "109611",
+    "ad": "Berk Demir",
+    "takim": "PİZZABULLS BORDO BANDIRMA",
+    "pm": -3,
+    "fark": -5,
+    "mac": 1,
+    "ulke": "TÜRKİYE"
    },
    {
     "id": "473261",
@@ -18674,15 +18674,6 @@
     "ulke": "ABD"
    },
    {
-    "id": "106461",
-    "ad": "Kadir Bayram",
-    "takim": "PİZZABULLS BORDO BANDIRMA",
-    "pm": -4,
-    "fark": -5,
-    "mac": 1,
-    "ulke": "TÜRKİYE"
-   },
-   {
     "id": "373162",
     "ad": "Marko Pecarski",
     "takim": "YUKATEL DENİZLİ BASKET",
@@ -18719,22 +18710,13 @@
     "ulke": "SIRBİSTAN"
    },
    {
-    "id": "512379",
-    "ad": "Boubacar Toure",
+    "id": "106461",
+    "ad": "Kadir Bayram",
     "takim": "PİZZABULLS BORDO BANDIRMA",
     "pm": -5,
     "fark": -5,
     "mac": 1,
-    "ulke": "SENEGAL"
-   },
-   {
-    "id": "666515",
-    "ad": "Ty Gordon",
-    "takim": "PİZZABULLS BORDO BANDIRMA",
-    "pm": -5,
-    "fark": -5,
-    "mac": 1,
-    "ulke": "ABD"
+    "ulke": "TÜRKİYE"
    },
    {
     "id": "735850",
@@ -18796,6 +18778,24 @@
     "takim": "GLİNT ÇAYIROVA BELEDİYESİ",
     "pm": -6,
     "fark": -6,
+    "mac": 1,
+    "ulke": "ABD"
+   },
+   {
+    "id": "512379",
+    "ad": "Boubacar Toure",
+    "takim": "PİZZABULLS BORDO BANDIRMA",
+    "pm": -6,
+    "fark": -5,
+    "mac": 1,
+    "ulke": "SENEGAL"
+   },
+   {
+    "id": "666515",
+    "ad": "Ty Gordon",
+    "takim": "PİZZABULLS BORDO BANDIRMA",
+    "pm": -6,
+    "fark": -5,
     "mac": 1,
     "ulke": "ABD"
    },
@@ -19793,15 +19793,6 @@
    "ulke": "ALMANYA"
   },
   {
-   "id": "106461",
-   "ad": "Kadir Bayram",
-   "takim": "PİZZABULLS BORDO BANDIRMA",
-   "pm": 9,
-   "fark": -58,
-   "mac": 11,
-   "ulke": "TÜRKİYE"
-  },
-  {
    "id": "412247",
    "ad": "Nicolo Melli",
    "takim": "FENERBAHÇE TARFİN",
@@ -19809,6 +19800,15 @@
    "fark": 0,
    "mac": 4,
    "ulke": "İTALYA"
+  },
+  {
+   "id": "106461",
+   "ad": "Kadir Bayram",
+   "takim": "PİZZABULLS BORDO BANDIRMA",
+   "pm": 8,
+   "fark": -58,
+   "mac": 11,
+   "ulke": "TÜRKİYE"
   },
   {
    "id": "470765",
@@ -19838,6 +19838,15 @@
    "ulke": "ABD"
   },
   {
+   "id": "470574",
+   "ad": "Keye Van Der Vuurst",
+   "takim": "ESENLER EROKSPOR",
+   "pm": 7,
+   "fark": -39,
+   "mac": 11,
+   "ulke": "HOLLANDA"
+  },
+  {
    "id": "411597",
    "ad": "Isaiah Miles",
    "takim": "YUKATEL DENİZLİ BASKET",
@@ -19845,15 +19854,6 @@
    "fark": -19,
    "mac": 6,
    "ulke": "ABD"
-  },
-  {
-   "id": "470574",
-   "ad": "Keye Van Der Vuurst",
-   "takim": "ESENLER EROKSPOR",
-   "pm": 6,
-   "fark": -39,
-   "mac": 11,
-   "ulke": "HOLLANDA"
   },
   {
    "id": "269217",
@@ -19991,6 +19991,15 @@
    "ulke": "TÜRKİYE"
   },
   {
+   "id": "120437",
+   "ad": "Egehan Arna",
+   "takim": "ESENLER EROKSPOR",
+   "pm": 1,
+   "fark": -66,
+   "mac": 13,
+   "ulke": "TÜRKİYE"
+  },
+  {
    "id": "307500",
    "ad": "Mehmet Oğuzhan Kızıl",
    "takim": "PİZZABULLS BORDO BANDIRMA",
@@ -20025,15 +20034,6 @@
    "fark": 34,
    "mac": 7,
    "ulke": "KARADAĞ"
-  },
-  {
-   "id": "120437",
-   "ad": "Egehan Arna",
-   "takim": "ESENLER EROKSPOR",
-   "pm": 0,
-   "fark": -66,
-   "mac": 13,
-   "ulke": "TÜRKİYE"
   },
   {
    "id": "122136",
@@ -20765,6 +20765,15 @@
    "ulke": "TÜRKİYE"
   },
   {
+   "id": "667498",
+   "ad": "James Webb Iii",
+   "takim": "ESENLER EROKSPOR",
+   "pm": -23,
+   "fark": -66,
+   "mac": 13,
+   "ulke": "ABD"
+  },
+  {
    "id": "133530",
    "ad": "Tolga Geçim",
    "takim": "TRABZONSPOR",
@@ -20786,17 +20795,8 @@
    "id": "501076",
    "ad": "Quentin Peterson",
    "takim": "PİZZABULLS BORDO BANDIRMA",
-   "pm": -23,
-   "fark": -51,
-   "mac": 13,
-   "ulke": "ABD"
-  },
-  {
-   "id": "667498",
-   "ad": "James Webb Iii",
-   "takim": "ESENLER EROKSPOR",
    "pm": -24,
-   "fark": -66,
+   "fark": -51,
    "mac": 13,
    "ulke": "ABD"
   },
@@ -20855,15 +20855,6 @@
    "ulke": "ABD"
   },
   {
-   "id": "109611",
-   "ad": "Berk Demir",
-   "takim": "PİZZABULLS BORDO BANDIRMA",
-   "pm": -27,
-   "fark": -36,
-   "mac": 8,
-   "ulke": "TÜRKİYE"
-  },
-  {
    "id": "278617",
    "ad": "Erten Gazi",
    "takim": "YUKATEL DENİZLİ BASKET",
@@ -20888,6 +20879,15 @@
    "pm": -28,
    "fark": -64,
    "mac": 13,
+   "ulke": "TÜRKİYE"
+  },
+  {
+   "id": "109611",
+   "ad": "Berk Demir",
+   "takim": "PİZZABULLS BORDO BANDIRMA",
+   "pm": -28,
+   "fark": -36,
+   "mac": 8,
    "ulke": "TÜRKİYE"
   },
   {
@@ -21008,6 +21008,15 @@
    "ulke": "ABD"
   },
   {
+   "id": "778079",
+   "ad": "Amadou Sow",
+   "takim": "ESENLER EROKSPOR",
+   "pm": -36,
+   "fark": -66,
+   "mac": 13,
+   "ulke": "MALİ"
+  },
+  {
    "id": "351474",
    "ad": "Melih Tunca",
    "takim": "ESENLER EROKSPOR",
@@ -21017,13 +21026,13 @@
    "ulke": "TÜRKİYE"
   },
   {
-   "id": "778079",
-   "ad": "Amadou Sow",
+   "id": "359434",
+   "ad": "Errick Mccollum",
    "takim": "ESENLER EROKSPOR",
-   "pm": -37,
+   "pm": -38,
    "fark": -66,
    "mac": 13,
-   "ulke": "MALİ"
+   "ulke": "ABD"
   },
   {
    "id": "470691",
@@ -21044,15 +21053,6 @@
    "ulke": "TÜRKİYE"
   },
   {
-   "id": "359434",
-   "ad": "Errick Mccollum",
-   "takim": "ESENLER EROKSPOR",
-   "pm": -39,
-   "fark": -66,
-   "mac": 13,
-   "ulke": "ABD"
-  },
-  {
    "id": "254785",
    "ad": "Mert Akay",
    "takim": "BİOTEKNO KÖRFEZ BASKET",
@@ -21062,15 +21062,6 @@
    "ulke": "TÜRKİYE"
   },
   {
-   "id": "666515",
-   "ad": "Ty Gordon",
-   "takim": "PİZZABULLS BORDO BANDIRMA",
-   "pm": -39,
-   "fark": -51,
-   "mac": 13,
-   "ulke": "ABD"
-  },
-  {
    "id": "218536",
    "ad": "Hakan Sayılı",
    "takim": "KARŞIYAKA",
@@ -21078,6 +21069,15 @@
    "fark": -47,
    "mac": 13,
    "ulke": "TÜRKİYE"
+  },
+  {
+   "id": "666515",
+   "ad": "Ty Gordon",
+   "takim": "PİZZABULLS BORDO BANDIRMA",
+   "pm": -40,
+   "fark": -51,
+   "mac": 13,
+   "ulke": "ABD"
   },
   {
    "id": "303549",
@@ -21152,15 +21152,6 @@
    "ulke": "ABD"
   },
   {
-   "id": "512379",
-   "ad": "Boubacar Toure",
-   "takim": "PİZZABULLS BORDO BANDIRMA",
-   "pm": -49,
-   "fark": -51,
-   "mac": 13,
-   "ulke": "SENEGAL"
-  },
-  {
    "id": "781757",
    "ad": "Yakuba Ouattara",
    "takim": "KARŞIYAKA",
@@ -21177,6 +21168,15 @@
    "fark": -64,
    "mac": 13,
    "ulke": "ABD"
+  },
+  {
+   "id": "512379",
+   "ad": "Boubacar Toure",
+   "takim": "PİZZABULLS BORDO BANDIRMA",
+   "pm": -50,
+   "fark": -51,
+   "mac": 13,
+   "ulke": "SENEGAL"
   },
   {
    "id": "736260",
