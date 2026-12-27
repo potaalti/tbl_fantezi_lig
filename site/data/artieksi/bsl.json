@@ -18305,6 +18305,51 @@
     "ulke": "KANADA"
    },
    {
+    "id": "389934",
+    "ad": "Efe Postel",
+    "takim": "TOFAŞ",
+    "pm": 2,
+    "fark": 2,
+    "mac": 1,
+    "ulke": "TÜRKİYE"
+   },
+   {
+    "id": "778398",
+    "ad": "Gabe Brown",
+    "takim": "TOFAŞ",
+    "pm": 2,
+    "fark": 2,
+    "mac": 1,
+    "ulke": "ABD"
+   },
+   {
+    "id": "778399",
+    "ad": "Shavar Reynolds Jr.",
+    "takim": "TOFAŞ",
+    "pm": 2,
+    "fark": 2,
+    "mac": 1,
+    "ulke": "ABD"
+   },
+   {
+    "id": "485299",
+    "ad": "Terrell Carter Ii",
+    "takim": "TOFAŞ",
+    "pm": 2,
+    "fark": 2,
+    "mac": 1,
+    "ulke": "ABD"
+   },
+   {
+    "id": "196413",
+    "ad": "Yiğitcan Saybir",
+    "takim": "TOFAŞ",
+    "pm": 2,
+    "fark": 2,
+    "mac": 1,
+    "ulke": "TÜRKİYE"
+   },
+   {
     "id": "608898",
     "ad": "Tyler Cavanaugh",
     "takim": "BAHÇEŞEHİR KOLEJİ",
@@ -18332,96 +18377,6 @@
     "ulke": "ABD"
    },
    {
-    "id": "573226",
-    "ad": "Briante Weber",
-    "takim": "KARŞIYAKA",
-    "pm": 0,
-    "fark": 0,
-    "mac": 1,
-    "ulke": "ABD"
-   },
-   {
-    "id": "389934",
-    "ad": "Efe Postel",
-    "takim": "TOFAŞ",
-    "pm": 0,
-    "fark": 0,
-    "mac": 1,
-    "ulke": "TÜRKİYE"
-   },
-   {
-    "id": "778398",
-    "ad": "Gabe Brown",
-    "takim": "TOFAŞ",
-    "pm": 0,
-    "fark": 0,
-    "mac": 1,
-    "ulke": "ABD"
-   },
-   {
-    "id": "779071",
-    "ad": "Ishmael El-Amin",
-    "takim": "KARŞIYAKA",
-    "pm": 0,
-    "fark": 0,
-    "mac": 1,
-    "ulke": "ABD"
-   },
-   {
-    "id": "500079",
-    "ad": "Rashard Kelly",
-    "takim": "KARŞIYAKA",
-    "pm": 0,
-    "fark": 0,
-    "mac": 1,
-    "ulke": "ABD"
-   },
-   {
-    "id": "778399",
-    "ad": "Shavar Reynolds Jr.",
-    "takim": "TOFAŞ",
-    "pm": 0,
-    "fark": 0,
-    "mac": 1,
-    "ulke": "ABD"
-   },
-   {
-    "id": "609083",
-    "ad": "Steven Enoch",
-    "takim": "KARŞIYAKA",
-    "pm": 0,
-    "fark": 0,
-    "mac": 1,
-    "ulke": "ABD"
-   },
-   {
-    "id": "485299",
-    "ad": "Terrell Carter Ii",
-    "takim": "TOFAŞ",
-    "pm": 0,
-    "fark": 0,
-    "mac": 1,
-    "ulke": "ABD"
-   },
-   {
-    "id": "254789",
-    "ad": "Yavuz Gültekin",
-    "takim": "KARŞIYAKA",
-    "pm": 0,
-    "fark": 0,
-    "mac": 1,
-    "ulke": "TÜRKİYE"
-   },
-   {
-    "id": "196413",
-    "ad": "Yiğitcan Saybir",
-    "takim": "TOFAŞ",
-    "pm": 0,
-    "fark": 0,
-    "mac": 1,
-    "ulke": "TÜRKİYE"
-   },
-   {
     "id": "392627",
     "ad": "Yaman Alişan",
     "takim": "YUKATEL DENİZLİ BASKET",
@@ -18447,6 +18402,51 @@
     "fark": -6,
     "mac": 1,
     "ulke": "ABD"
+   },
+   {
+    "id": "573226",
+    "ad": "Briante Weber",
+    "takim": "KARŞIYAKA",
+    "pm": -2,
+    "fark": -2,
+    "mac": 1,
+    "ulke": "ABD"
+   },
+   {
+    "id": "779071",
+    "ad": "Ishmael El-Amin",
+    "takim": "KARŞIYAKA",
+    "pm": -2,
+    "fark": -2,
+    "mac": 1,
+    "ulke": "ABD"
+   },
+   {
+    "id": "500079",
+    "ad": "Rashard Kelly",
+    "takim": "KARŞIYAKA",
+    "pm": -2,
+    "fark": -2,
+    "mac": 1,
+    "ulke": "ABD"
+   },
+   {
+    "id": "609083",
+    "ad": "Steven Enoch",
+    "takim": "KARŞIYAKA",
+    "pm": -2,
+    "fark": -2,
+    "mac": 1,
+    "ulke": "ABD"
+   },
+   {
+    "id": "254789",
+    "ad": "Yavuz Gültekin",
+    "takim": "KARŞIYAKA",
+    "pm": -2,
+    "fark": -2,
+    "mac": 1,
+    "ulke": "TÜRKİYE"
    },
    {
     "id": "689440",
@@ -19325,21 +19325,21 @@
    "ulke": "ABD"
   },
   {
+   "id": "485299",
+   "ad": "Terrell Carter Ii",
+   "takim": "TOFAŞ",
+   "pm": 26,
+   "fark": -20,
+   "mac": 13,
+   "ulke": "ABD"
+  },
+  {
    "id": "778728",
    "ad": "Jerrick Harding",
    "takim": "TÜRK TELEKOM",
    "pm": 25,
    "fark": 58,
    "mac": 9,
-   "ulke": "ABD"
-  },
-  {
-   "id": "485299",
-   "ad": "Terrell Carter Ii",
-   "takim": "TOFAŞ",
-   "pm": 24,
-   "fark": -22,
-   "mac": 13,
    "ulke": "ABD"
   },
   {
@@ -19406,6 +19406,15 @@
    "ulke": "YUNANİSTAN"
   },
   {
+   "id": "389934",
+   "ad": "Efe Postel",
+   "takim": "TOFAŞ",
+   "pm": 16,
+   "fark": -20,
+   "mac": 13,
+   "ulke": "TÜRKİYE"
+  },
+  {
    "id": "777637",
    "ad": "Jaylen Nowell",
    "takim": "BEŞİKTAŞ FUZUL",
@@ -19457,15 +19466,6 @@
    "pm": 14,
    "fark": -74,
    "mac": 12,
-   "ulke": "TÜRKİYE"
-  },
-  {
-   "id": "389934",
-   "ad": "Efe Postel",
-   "takim": "TOFAŞ",
-   "pm": 14,
-   "fark": -22,
-   "mac": 13,
    "ulke": "TÜRKİYE"
   },
   {
@@ -19568,15 +19568,6 @@
    "ulke": "TÜRKİYE"
   },
   {
-   "id": "609083",
-   "ad": "Steven Enoch",
-   "takim": "KARŞIYAKA",
-   "pm": 8,
-   "fark": -35,
-   "mac": 13,
-   "ulke": "ABD"
-  },
-  {
    "id": "790524",
    "ad": "Chasson Randle",
    "takim": "TOFAŞ",
@@ -19610,6 +19601,15 @@
    "pm": 7,
    "fark": -19,
    "mac": 6,
+   "ulke": "ABD"
+  },
+  {
+   "id": "609083",
+   "ad": "Steven Enoch",
+   "takim": "KARŞIYAKA",
+   "pm": 6,
+   "fark": -37,
+   "mac": 13,
    "ulke": "ABD"
   },
   {
@@ -19757,6 +19757,15 @@
    "ulke": "TÜRKİYE"
   },
   {
+   "id": "778398",
+   "ad": "Gabe Brown",
+   "takim": "TOFAŞ",
+   "pm": 1,
+   "fark": -21,
+   "mac": 10,
+   "ulke": "ABD"
+  },
+  {
    "id": "452216",
    "ad": "Kerem Çorumlular",
    "takim": "TOFAŞ",
@@ -19865,24 +19874,6 @@
    "ulke": "TÜRKİYE"
   },
   {
-   "id": "254789",
-   "ad": "Yavuz Gültekin",
-   "takim": "KARŞIYAKA",
-   "pm": -1,
-   "fark": -35,
-   "mac": 13,
-   "ulke": "TÜRKİYE"
-  },
-  {
-   "id": "778398",
-   "ad": "Gabe Brown",
-   "takim": "TOFAŞ",
-   "pm": -1,
-   "fark": -23,
-   "mac": 10,
-   "ulke": "ABD"
-  },
-  {
    "id": "777635",
    "ad": "Wenyen Gabriel",
    "takim": "BEŞİKTAŞ FUZUL",
@@ -19937,15 +19928,6 @@
    "ulke": "TÜRKİYE"
   },
   {
-   "id": "573226",
-   "ad": "Briante Weber",
-   "takim": "KARŞIYAKA",
-   "pm": -2,
-   "fark": -35,
-   "mac": 13,
-   "ulke": "ABD"
-  },
-  {
    "id": "400519",
    "ad": "Yalın Yıldız",
    "takim": "KARŞIYAKA",
@@ -19982,6 +19964,15 @@
    "ulke": "ABD"
   },
   {
+   "id": "254789",
+   "ad": "Yavuz Gültekin",
+   "takim": "KARŞIYAKA",
+   "pm": -3,
+   "fark": -37,
+   "mac": 13,
+   "ulke": "TÜRKİYE"
+  },
+  {
    "id": "382357",
    "ad": "Zekeriya Tekin",
    "takim": "GALATASARAY MCT TECHNIC",
@@ -19989,6 +19980,15 @@
    "fark": 2,
    "mac": 2,
    "ulke": "TÜRKİYE"
+  },
+  {
+   "id": "573226",
+   "ad": "Briante Weber",
+   "takim": "KARŞIYAKA",
+   "pm": -4,
+   "fark": -37,
+   "mac": 13,
+   "ulke": "ABD"
   },
   {
    "id": "444058",
@@ -20243,15 +20243,6 @@
    "ulke": "BÜYÜK BRİTANYA VE KUZEY İRLANDA BİRLEŞİK KRALLIĞI"
   },
   {
-   "id": "779071",
-   "ad": "Ishmael El-Amin",
-   "takim": "KARŞIYAKA",
-   "pm": -11,
-   "fark": -35,
-   "mac": 13,
-   "ulke": "ABD"
-  },
-  {
    "id": "609134",
    "ad": "Phill Scrubb",
    "takim": "GLİNT ÇAYIROVA BELEDİYESİ",
@@ -20333,6 +20324,15 @@
    "ulke": "TÜRKİYE"
   },
   {
+   "id": "779071",
+   "ad": "Ishmael El-Amin",
+   "takim": "KARŞIYAKA",
+   "pm": -13,
+   "fark": -37,
+   "mac": 13,
+   "ulke": "ABD"
+  },
+  {
    "id": "379563",
    "ad": "Mustafa Yılmaz",
    "takim": "YUKATEL DENİZLİ BASKET",
@@ -20396,15 +20396,6 @@
    "ulke": "TÜRKİYE"
   },
   {
-   "id": "500079",
-   "ad": "Rashard Kelly",
-   "takim": "KARŞIYAKA",
-   "pm": -16,
-   "fark": -35,
-   "mac": 13,
-   "ulke": "ABD"
-  },
-  {
    "id": "47659",
    "ad": "Maxim Mutaf",
    "takim": "BAHÇEŞEHİR KOLEJİ",
@@ -20448,6 +20439,15 @@
    "fark": 36,
    "mac": 6,
    "ulke": "ANGOLA"
+  },
+  {
+   "id": "500079",
+   "ad": "Rashard Kelly",
+   "takim": "KARŞIYAKA",
+   "pm": -18,
+   "fark": -37,
+   "mac": 13,
+   "ulke": "ABD"
   },
   {
    "id": "777636",
@@ -20639,6 +20639,15 @@
    "ulke": ""
   },
   {
+   "id": "778399",
+   "ad": "Shavar Reynolds Jr.",
+   "takim": "TOFAŞ",
+   "pm": -29,
+   "fark": -20,
+   "mac": 13,
+   "ulke": "ABD"
+  },
+  {
    "id": "130898",
    "ad": "Okben Ulubay",
    "takim": "PİZZABULLS BORDO BANDIRMA",
@@ -20682,15 +20691,6 @@
    "fark": -41,
    "mac": 8,
    "ulke": ""
-  },
-  {
-   "id": "778399",
-   "ad": "Shavar Reynolds Jr.",
-   "takim": "TOFAŞ",
-   "pm": -31,
-   "fark": -22,
-   "mac": 13,
-   "ulke": "ABD"
   },
   {
    "id": "675128",
@@ -20900,6 +20900,15 @@
    "ulke": "ABD"
   },
   {
+   "id": "196413",
+   "ad": "Yiğitcan Saybir",
+   "takim": "TOFAŞ",
+   "pm": -47,
+   "fark": -10,
+   "mac": 8,
+   "ulke": "TÜRKİYE"
+  },
+  {
    "id": "668986",
    "ad": "Tyler Cook",
    "takim": "TRABZONSPOR",
@@ -20916,15 +20925,6 @@
    "fark": -31,
    "mac": 9,
    "ulke": "FRANSA"
-  },
-  {
-   "id": "196413",
-   "ad": "Yiğitcan Saybir",
-   "takim": "TOFAŞ",
-   "pm": -49,
-   "fark": -12,
-   "mac": 8,
-   "ulke": "TÜRKİYE"
   },
   {
    "id": "666080",
