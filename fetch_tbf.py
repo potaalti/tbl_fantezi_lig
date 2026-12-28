@@ -461,17 +461,18 @@ def fiba_ileri(tm):
 
 
 def fiba_fark(d):
-    """Pota Altı App'in skor farkı grafiği: maç başından geçen saniye ve skor farkı (ev - deplasman), sadece fark değişince.
+    """Pota Altı App'in skor farkı grafiği: maç başından geçen saniye, skor farkı (ev - deplasman) ve ev
+    sahibinin sayısı, sadece skor değişince.
     sure: maçın toplam süresi (uzatmalar dahil), simdi: son olayın saniyesi (canlıda grafik buraya kadar çizilir).
     Aynısı pota-alti-app veri/uret.py'de (fiba_fark) biten maçlar için var: ikisi aynı kalmalı."""
     normal = int(d.get("periodLengthREGULAR") or 10) * 60
     uzatma = int(d.get("periodLengthOVERTIME") or 5) * 60
-    noktalar, son, simdi, uzatmalar = [[0, 0]], 0, 0, set()
+    noktalar, son, simdi, uzatmalar = [[0, 0, 0]], (0, 0), 0, set()
     for e in reversed(d.get("pbp") or []):
         try:
             per = int(e.get("period") or 1)
             dk, sn = (int(x) for x in str(e.get("clock") or "0:0").split(":")[:2])
-            fark = int(e.get("s1") or 0) - int(e.get("s2") or 0)
+            skor = int(e.get("s1") or 0), int(e.get("s2") or 0)
         except ValueError:
             continue
         if e.get("periodType") == "OVERTIME":
@@ -481,9 +482,9 @@ def fiba_fark(d):
         else:
             t = per * normal - (dk * 60 + sn)
         simdi = max(simdi, t)
-        if fark != son:
-            noktalar.append([t, fark])
-            son = fark
+        if skor != son:
+            noktalar.append([t, skor[0] - skor[1], skor[0]])
+            son = skor
     return {"sure": 4 * normal + len(uzatmalar) * uzatma, "simdi": simdi, "d": noktalar}
 
 
