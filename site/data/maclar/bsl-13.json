@@ -98,13 +98,19 @@
    "lig": "bsl",
    "hafta": 13,
    "tarih": "2026-12-28T19:00:00",
-   "durum": "oynanmadi",
+   "durum": "canli",
    "ev": "BURSASPOR BASKETBOL",
    "dep": "ALİAĞA PETKİM SPOR",
-   "evSkor": null,
-   "depSkor": null,
+   "evSkor": "6",
+   "depSkor": "3",
    "salon": "Tofaş Spor Salonu",
-   "yayin": "beINSports"
+   "yayin": "beINSports",
+   "canliDurum": {
+    "periyot": 1,
+    "saat": "08:43",
+    "uzatma": false,
+    "hucum": "dep"
+   }
   }
  ]
 }
