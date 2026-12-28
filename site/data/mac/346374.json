@@ -6,7 +6,7 @@
  "durum": "canli",
  "ev": {
   "ad": "BURSASPOR BASKETBOL",
-  "skor": "53",
+  "skor": "55",
   "oyuncular": [
    {
     "id": "510723",
@@ -44,8 +44,8 @@
     "ad": "Brandon Taylor",
     "no": "11",
     "ilk5": true,
-    "sure": "24:58",
-    "sayi": 7,
+    "sure": "25:16",
+    "sayi": 9,
     "iki": [
      2,
      4
@@ -55,8 +55,8 @@
      5
     ],
     "sa": [
-     0,
-     0
+     2,
+     2
     ],
     "hr": 0,
     "sr": 2,
@@ -66,9 +66,9 @@
     "blk": 0,
     "tk": 1,
     "faul": 1,
-    "af": 2,
-    "pm": "9",
-    "vp": 12,
+    "af": 3,
+    "pm": "11",
+    "vp": 14,
     "sahada": true
    },
    {
@@ -169,7 +169,7 @@
     "ad": "Micheal Moore",
     "no": "1",
     "ilk5": false,
-    "sure": "10:31",
+    "sure": "10:49",
     "sayi": 5,
     "iki": [
      1,
@@ -192,7 +192,7 @@
     "tk": 0,
     "faul": 0,
     "af": 0,
-    "pm": "8",
+    "pm": "10",
     "vp": 6,
     "sahada": true
    },
@@ -263,7 +263,7 @@
     "ad": "Ergi Tırpancı",
     "no": "10",
     "ilk5": false,
-    "sure": "13:12",
+    "sure": "13:30",
     "sayi": 2,
     "iki": [
      1,
@@ -286,7 +286,7 @@
     "tk": 1,
     "faul": 1,
     "af": 0,
-    "pm": "15",
+    "pm": "17",
     "vp": -1,
     "sahada": true
    },
@@ -326,7 +326,7 @@
     "ad": "Warren Washington",
     "no": "22",
     "ilk5": false,
-    "sure": "9:41",
+    "sure": "9:59",
     "sayi": 2,
     "iki": [
      1,
@@ -349,7 +349,7 @@
     "tk": 1,
     "faul": 1,
     "af": 0,
-    "pm": "6",
+    "pm": "8",
     "vp": 6,
     "sahada": true
    },
@@ -358,7 +358,7 @@
     "ad": "Bryce Brown",
     "no": "31",
     "ilk5": false,
-    "sure": "13:12",
+    "sure": "13:30",
     "sayi": 7,
     "iki": [
      0,
@@ -381,7 +381,7 @@
     "tk": 0,
     "faul": 1,
     "af": 2,
-    "pm": "9",
+    "pm": "11",
     "vp": 6,
     "sahada": true
    }
@@ -389,7 +389,7 @@
   "ceyrekler": [
    27,
    10,
-   16
+   18
   ],
   "takim": {
    "hr": 0,
@@ -406,7 +406,7 @@
    "benc": 16,
    "fark": 18,
    "seri": 15,
-   "lider": 1614,
+   "lider": 1632,
    "degisim": 1,
    "esitlik": 2
   },
@@ -421,7 +421,7 @@
     "ad": "Khyri Thomas",
     "no": "0",
     "ilk5": true,
-    "sure": "19:35",
+    "sure": "19:54",
     "sayi": 12,
     "iki": [
      4,
@@ -444,15 +444,16 @@
     "tk": 1,
     "faul": 2,
     "af": 3,
-    "pm": "0",
-    "vp": 13
+    "pm": "-2",
+    "vp": 13,
+    "sahada": true
    },
    {
     "id": "778249",
     "ad": "Keandre Cook",
     "no": "1",
     "ilk5": true,
-    "sure": "15:04",
+    "sure": "15:22",
     "sayi": 4,
     "iki": [
      0,
@@ -475,7 +476,7 @@
     "tk": 2,
     "faul": 2,
     "af": 1,
-    "pm": "-15",
+    "pm": "-17",
     "vp": 4,
     "sahada": true
    },
@@ -546,7 +547,7 @@
     "ad": "Anzejs Pasecniks",
     "no": "18",
     "ilk5": true,
-    "sure": "13:49",
+    "sure": "14:07",
     "sayi": 4,
     "iki": [
      2,
@@ -569,7 +570,7 @@
     "tk": 1,
     "faul": 1,
     "af": 0,
-    "pm": "-4",
+    "pm": "-6",
     "vp": 7,
     "sahada": true
    },
@@ -609,7 +610,7 @@
     "ad": "Tibet Görener",
     "no": "5",
     "ilk5": false,
-    "sure": "6:13",
+    "sure": "6:31",
     "sayi": 0,
     "iki": [
      0,
@@ -632,7 +633,7 @@
     "tk": 2,
     "faul": 0,
     "af": 0,
-    "pm": "-6",
+    "pm": "-8",
     "vp": -4,
     "sahada": true
    },
@@ -672,7 +673,7 @@
     "ad": "Vrenz Bleijenbergh",
     "no": "10",
     "ilk5": false,
-    "sure": "18:26",
+    "sure": "18:25",
     "sayi": 3,
     "iki": [
      0,
@@ -696,8 +697,7 @@
     "faul": 1,
     "af": 0,
     "pm": "-1",
-    "vp": 4,
-    "sahada": true
+    "vp": 4
    },
    {
     "id": "470691",
@@ -735,7 +735,7 @@
     "ad": "Olivier Hanlan",
     "no": "21",
     "ilk5": false,
-    "sure": "10:16",
+    "sure": "10:34",
     "sayi": 2,
     "iki": [
      1,
@@ -758,7 +758,7 @@
     "tk": 1,
     "faul": 0,
     "af": 1,
-    "pm": "-10",
+    "pm": "-12",
     "vp": 1,
     "sahada": true
    },
@@ -820,7 +820,7 @@
   },
   "koc": "Orhun Ene"
  },
- "evSkor": "53",
+ "evSkor": "55",
  "depSkor": "46",
  "salon": "Tofaş Spor Salonu",
  "yayin": "beINSports",
@@ -828,7 +828,7 @@
   "periyot": 3,
   "saat": "01:15",
   "uzatma": false,
-  "hucum": "ev"
+  "hucum": "dep"
  },
  "fark": {
   "sure": 2400,
@@ -1037,6 +1037,14 @@
    [
     1702,
     7
+   ],
+   [
+    1725,
+    8
+   ],
+   [
+    1725,
+    9
    ]
   ]
  },
@@ -2150,7 +2158,7 @@
      },
      "11": {
       "sn": 525,
-      "sayi": 2,
+      "sayi": 4,
       "iki": [
        1,
        1
@@ -2160,8 +2168,8 @@
        2
       ],
       "sa": [
-       0,
-       0
+       2,
+       2
       ],
       "hr": 0,
       "sr": 1,
@@ -2171,9 +2179,9 @@
       "blk": 0,
       "tk": 0,
       "faul": 0,
-      "af": 1,
-      "pm": -3,
-      "vp": 5
+      "af": 2,
+      "pm": -1,
+      "vp": 7
      },
      "2": {
       "sn": 391,
@@ -2280,7 +2288,7 @@
       "tk": 0,
       "faul": 0,
       "af": 0,
-      "pm": 7,
+      "pm": 9,
       "vp": -1
      },
      "31": {
@@ -2307,7 +2315,7 @@
       "tk": 0,
       "faul": 0,
       "af": 1,
-      "pm": 3,
+      "pm": 5,
       "vp": 3
      },
      "1": {
@@ -2334,7 +2342,7 @@
       "tk": 0,
       "faul": 0,
       "af": 0,
-      "pm": 2,
+      "pm": 4,
       "vp": 0
      },
      "22": {
@@ -2361,7 +2369,7 @@
       "tk": 1,
       "faul": 0,
       "af": 0,
-      "pm": 2,
+      "pm": 4,
       "vp": 1
      }
     },
@@ -2399,7 +2407,7 @@
       "tk": 0,
       "faul": 2,
       "af": 0,
-      "pm": 5,
+      "pm": 3,
       "vp": 5
      },
      "2": {
@@ -2534,7 +2542,7 @@
       "tk": 0,
       "faul": 1,
       "af": 0,
-      "pm": -2,
+      "pm": -4,
       "vp": 0
      },
      "18": {
@@ -2561,7 +2569,7 @@
       "tk": 0,
       "faul": 0,
       "af": 0,
-      "pm": -2,
+      "pm": -4,
       "vp": 3
      },
      "21": {
@@ -2588,7 +2596,7 @@
       "tk": 0,
       "faul": 0,
       "af": 0,
-      "pm": -2,
+      "pm": -4,
       "vp": -1
      },
      "5": {
@@ -2615,7 +2623,7 @@
       "tk": 1,
       "faul": 0,
       "af": 0,
-      "pm": -1,
+      "pm": -3,
       "vp": -1
      }
     },
