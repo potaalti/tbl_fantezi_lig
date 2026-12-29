@@ -15,6 +15,7 @@ Kullanım:  python fetch_tbf.py              -> her şeyi günceller
            python fetch_tbf.py --akilli     -> sadece maç saatlerinde çalışır (zamanlanmış görev için)
            python fetch_tbf.py --kadrolar   -> TBL takım kadrolarını da hemen yeniler
 """
+import gzip
 import json
 import re
 import sys
@@ -168,9 +169,10 @@ def ad_anahtari(ad):
 
 def fiba_canli(genius_id):
     try:
-        req = urllib.request.Request(FIBA_URL.format(genius_id), headers={"User-Agent": HEADERS["User-Agent"]})
+        req = urllib.request.Request(FIBA_URL.format(genius_id), headers={"User-Agent": HEADERS["User-Agent"], "Accept-Encoding": "gzip"})  # 444 KB yerine 31 KB
         with urllib.request.urlopen(req, timeout=30) as r:
-            return json.load(r)
+            ham = r.read()
+            return json.loads(gzip.decompress(ham) if r.headers.get("Content-Encoding") == "gzip" else ham)
     except Exception as e:  # noqa: BLE001 - canlı veri yoksa maç "oynanmadı" kalır
         print(f"  FIBA canlı veri alınamadı ({genius_id}): {e}")
         return None
