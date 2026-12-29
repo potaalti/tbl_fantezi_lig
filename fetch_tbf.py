@@ -18,10 +18,11 @@ Kullanım:  python fetch_tbf.py              -> her şeyi günceller
 import json
 import re
 import sys
-import time
 import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+
+import tbf_fren
 
 ROOT = Path(__file__).resolve().parent
 SITE_DATA = ROOT / "site" / "data"
@@ -72,19 +73,13 @@ def api(yol, deneme=3):
     global TBF_KAPALI
     hata = None
     if not TBF_KAPALI:
-        for i in range(deneme):
-            try:
-                req = urllib.request.Request(API + yol, headers=HEADERS)
-                with urllib.request.urlopen(req, timeout=30) as r:
-                    veri = json.load(r)
-                time.sleep(0.3)
-                if yol.startswith(YEDEKLENEN):
-                    json_yaz(yedek_yolu(yol), veri["data"])
-                return veri["data"]
-            except Exception as e:  # noqa: BLE001 - ağ hatalarında yeniden dene
-                hata = e
-                if i < deneme - 1:
-                    time.sleep(2 * (i + 1))
+        try:
+            veri = tbf_fren.getir(API + yol, HEADERS, deneme)
+            if yol.startswith(YEDEKLENEN):
+                json_yaz(yedek_yolu(yol), veri["data"])
+            return veri["data"]
+        except Exception as e:  # noqa: BLE001 - TBF'ye ulaşılamıyor
+            hata = e
         TBF_KAPALI = True
         print(f"TBF'ye ulaşılamıyor ({hata}): bu çalışmada listeler yedekten, canlı maçlar FIBA'dan")
     if yol.startswith(YEDEKLENEN) and yedek_yolu(yol).exists():
