@@ -904,7 +904,8 @@ def main():
     rehber_zamani = onceki_index.get("rehberGuncelleme")
     rehber_eski = (not rehber_yol.exists() or not rehber_zamani or
                    (datetime.now(timezone.utc) - datetime.fromisoformat(rehber_zamani)).total_seconds() > REHBER_YENILEME_SN)
-    if akilli and not rehber_eski and not guncelleme_gerekli(guncel, onceki_index):
+    # TBF kapalıyken rehber yenilenemez: "eski" sayılırsa maç yokken de her dakika boş gönderim yapılıyordu (2026-12-30)
+    if akilli and (not rehber_eski or TBF_KAPALI) and not guncelleme_gerekli(guncel, onceki_index):
         print("Şu an oynanan ya da yeni biten maç yok, atlandı.")
         return
 
