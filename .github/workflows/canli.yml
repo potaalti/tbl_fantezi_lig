@@ -61,7 +61,7 @@ jobs:
           git config user.name "tbl-fantezi-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           for deneme in 1 2 3; do
-            timeout 420 python fetch_tbf.py --akilli || echo "fetch_tbf.py hata verdi"
+            timeout 420 python fetch_tbf.py --akilli || { echo "fetch_tbf.py hata verdi: gönderim yok"; git reset -q --hard; exit 0; }
             git add -A site cache
             if git diff --cached --quiet; then echo "Değişiklik yok"; exit 0; fi
             git commit -q -m "Veriler güncellendi (github)"

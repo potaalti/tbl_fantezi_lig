@@ -19,6 +19,7 @@ import gzip
 import json
 import re
 import sys
+import time
 import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -88,11 +89,19 @@ def api(yol, deneme=3):
     raise RuntimeError(f"TBF isteği başarısız: {yol} ({hata or 'TBF kapalı'})")
 
 
+DEGISTI = False  # bu çalışmada herhangi bir dosyanın içeriği değişti mi (değişmediyse index.json'un saati de yenilenmez)
+
+
 def json_yaz(yol, veri):
+    global DEGISTI
     yol.parent.mkdir(parents=True, exist_ok=True)
     # newline="\n": Windows'ta da Linux satır sonu yaz; yoksa telefon ve bilgisayar her çalıştığında
     # aynı içerikli dosyalar satır sonu yüzünden değişmiş görünür
-    yol.write_text(json.dumps(veri, ensure_ascii=False, indent=1), encoding="utf-8", newline="\n")
+    metin = json.dumps(veri, ensure_ascii=False, indent=1)
+    if yol.exists() and yol.read_text(encoding="utf-8") == metin:
+        return
+    DEGISTI = True
+    yol.write_text(metin, encoding="utf-8", newline="\n")
 
 
 def saniye(sure):
@@ -372,6 +381,10 @@ def donem_ekle(stat, m, mac, hafta):
     yol = CACHE / f"fiba-{m['genuisId']}.json"
     d = json.loads(yol.read_text(encoding="utf-8")) if yol.exists() else fiba_canli(m["genuisId"])
     if not d or not d.get("pbp"):
+        # FIBA'ya ulaşılamadı: sitedeki çeyrek kutu skoru kalsın (silinip geri geliyordu, 2027-01-01)
+        eski = SITE_DATA / "mac" / f"{mac['id']}.json"
+        eski = json.loads(eski.read_text(encoding="utf-8")) if eski.exists() else {}
+        stat.update({k: eski[k] for k in ("donemler", "donemIleri") if eski.get(k)})
         return
     if not yol.exists() and any(e.get("actionType") == "game" and e.get("subType") == "end" for e in d["pbp"]):
         json_yaz(yol, d)
@@ -688,13 +701,52 @@ def fiba_takimlari_tutuyor(d, mac):
     return all(kelime((tm.get(n) or {}).get("name", "")) & kelime(mac[t]) for n, t in (("1", "ev"), ("2", "dep")))
 
 
+class FibaYok(Exception):
+    """Skoru sitede olan maç için FIBA'ya ulaşılamadı, elde kopyası da yok: bu tur hiçbir şey gönderilmez."""
+
+
+FIBA_SON = Path.home() / ".pota-fiba"  # canlı maçların son okunan hali (yalnız bu cihazda; kopan turda skor geri gitmesin)
+
+
+def fiba_oku(mac, no):
+    """Maçın FIBA verisi. TBF kapalıyken biten maç her turda yeniden okunuyordu; telefon FIBA'ya ulaşamayınca 17. haftanın skor
+    ve puanları üç kez silindi (2027-01-01). Biten maç cache/fiba-<no>.json'da saklanır (depoda, bütün cihazlar kullanır);
+    ilk 6 saat düzeltme gelebilir diye yine okunur. Ulaşılamazsa son okunan hali, o da yoksa FibaYok."""
+    yol, son = CACHE / f"fiba-{no}.json", FIBA_SON / f"{no}.json"
+    baslama = datetime.fromisoformat(mac["tarih"])
+    if yol.exists() and datetime.now(TURKIYE).replace(tzinfo=None) - baslama > timedelta(hours=6):
+        return json.loads(yol.read_text(encoding="utf-8"))
+    d = fiba_canli(no)
+    if d:
+        if fiba_basladi(d) and fiba_takimlari_tutuyor(d, mac):
+            if TBF_KAPALI and fiba_bitti(d):
+                json_yaz(yol, d)
+            try:
+                FIBA_SON.mkdir(exist_ok=True)
+                for eski in FIBA_SON.glob("*.json"):
+                    if time.time() - eski.stat().st_mtime > 2 * 86400:
+                        eski.unlink()
+                son.write_text(json.dumps(d), encoding="utf-8")
+            except OSError:
+                pass
+        return d
+    for y in (yol, son):
+        if y.exists():
+            return json.loads(y.read_text(encoding="utf-8"))
+    site = SITE_DATA / "maclar" / f"{mac['lig']}-{mac['hafta']}.json"
+    onceki = json.loads(site.read_text(encoding="utf-8"))["maclar"] if site.exists() else []
+    if any(x["id"] == mac["id"] and x["durum"] in ("canli", "bitti") for x in onceki):
+        raise FibaYok(f"{mac['ev']} - {mac['dep']}")
+    return None
+
+
 def canli_mac(mac, m, rehber):
     """TBF'de henüz "oynanmadı" görünen ama başlamış maçın canlı verisi FIBA'dan: mac sözlüğünü
     günceller, (stat, ozet) döndürür; canlı veri yoksa None."""
     basladi = datetime.fromisoformat(m["matchDate"]) <= datetime.now(TURKIYE).replace(tzinfo=None)
     if mac["durum"] == "bitti" or not m.get("genuisId") or not (mac_saatinde(m) or (TBF_KAPALI and basladi)):
         return None
-    d = fiba_canli(m["genuisId"])
+    d = fiba_oku(mac, m["genuisId"])
     if not d or not fiba_basladi(d):
         return None
     # TBF yedeğinde FIBA numarası tahminle verilmiş olabilir: takım adları tutmuyorsa bu veri kullanılmaz
@@ -991,6 +1043,8 @@ def main():
     try:
         maclar_index["bsl"], bsl_saatleri = bsl_guncelle(fikstur_yenile)
         mac_saatleri += bsl_saatleri
+    except FibaYok:
+        raise
     except Exception as e:  # noqa: BLE001 - BSL hatası fantezi verisini engellemesin
         print(f"BSL maçları alınamadı: {e}")
         if onceki_index.get("maclar", {}).get("bsl"):
@@ -1031,7 +1085,7 @@ def main():
 
     transferleri_uygula(rehber, guncel)  # kadro yenilemesi TBF'deki eski takımı yazmış olabilir
     json_yaz(rehber_yol, dict(sorted(rehber.items(), key=lambda kv: kv[1]["ad"])))
-    json_yaz(index_yol, {
+    yeni_index = {
         "haftalar": list(range(baslangic, guncel + 1)), "guncelHafta": guncel,
         "guncelleme": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "rehberGuncelleme": rehber_zamani,
@@ -1039,9 +1093,15 @@ def main():
         "macSaatleri": sorted(mac_saatleri, key=lambda x: x["tarih"]),
         "maclar": maclar_index,
         "siradaki": siradaki,
-    })
+    }
+    # Hiçbir veri değişmediyse saat de değişmez: telefon maç saatinde veri alamadan dakikada bir boş gönderim yapıyordu (2027-01-01)
+    if DEGISTI or {**yeni_index, "guncelleme": 0} != {**onceki_index, "guncelleme": 0}:
+        json_yaz(index_yol, yeni_index)
     print(f"Oyuncu rehberi: {len(rehber)} oyuncu. Tamamlandı.")
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except FibaYok as e:
+        sys.exit(f"FIBA'ya ulaşılamadı ({e}): sitedeki skorlar korunuyor, bu tur gönderim yok")
