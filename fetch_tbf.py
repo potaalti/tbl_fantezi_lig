@@ -870,6 +870,9 @@ def bsl_guncelle(yenile):
         guncel += 1
     son = guncel + 1 if any(int(h["sezon_Hafta"]) == guncel + 1 for h in haftalar) else guncel
     oyuncular = {}  # oyuncu id -> {ad, takim, maclar}: BSL oyuncu sayfaları için
+    # Lisanslı oyuncular (pota-alti-app veri/tarayici_veri.py yazar): TBF kapalıyken ilk maçına çıkan yeni oyuncu da tanınsın
+    kimlik_yol = CACHE / "bsl-kimlik.json"
+    lisansli = json.loads(kimlik_yol.read_text(encoding="utf-8")) if kimlik_yol.exists() else {}
     artieksi = {}
     hafta_maclari = {}
     for hafta in range(1, son + 1):
@@ -879,7 +882,7 @@ def bsl_guncelle(yenile):
             mac = mac_kaydi(m, hafta, "bsl")
             maclar.append(mac)
             # Canlı maçta oyuncular, daha önce oynadıkları BSL maçlarındaki TBF kimliğiyle eşleşir
-            canli = canli_mac(mac, m, oyuncular)
+            canli = canli_mac(mac, m, {**lisansli, **oyuncular})
             if mac["durum"] == "oynanmadi":
                 continue
             if canli:
@@ -887,7 +890,7 @@ def bsl_guncelle(yenile):
             else:
                 bitti = mac["durum"] == "bitti"
                 stat, ozet = mac_istatistik(mac["id"], bitti), mac_ozet(mac["id"], bitti)
-                bos_tarafi_fibadan(stat, ozet, m, mac, oyuncular)
+                bos_tarafi_fibadan(stat, ozet, m, mac, {**lisansli, **oyuncular})
                 donem_ekle(stat, m, mac, hafta)
             json_yaz(SITE_DATA / "mac" / f"{mac['id']}.json", kutu_skor(mac, stat, ozet))
             for liste, taraf in STAT_LISTELERI:
