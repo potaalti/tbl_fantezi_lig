@@ -37,8 +37,7 @@
     "faul": 0,
     "af": 2,
     "pm": "18",
-    "vp": 10,
-    "sahada": true
+    "vp": 10
    },
    {
     "id": "777125",
@@ -100,7 +99,8 @@
     "faul": 2,
     "af": 6,
     "pm": "28",
-    "vp": 18
+    "vp": 18,
+    "sahada": true
    },
    {
     "id": "277425",
@@ -131,7 +131,8 @@
     "faul": 3,
     "af": 2,
     "pm": "20",
-    "vp": 11
+    "vp": 11,
+    "sahada": true
    },
    {
     "id": "777124",
@@ -162,7 +163,8 @@
     "faul": 3,
     "af": 3,
     "pm": "27",
-    "vp": 19
+    "vp": 19,
+    "sahada": true
    },
    {
     "id": "782948",
@@ -193,8 +195,7 @@
     "faul": 0,
     "af": 0,
     "pm": "-2",
-    "vp": 0,
-    "sahada": true
+    "vp": 0
    },
    {
     "id": "305920",
@@ -289,8 +290,7 @@
     "faul": 1,
     "af": 0,
     "pm": "-7",
-    "vp": -1,
-    "sahada": true
+    "vp": -1
    },
    {
     "id": "202113",
@@ -389,7 +389,8 @@
   "ceyrekler": [
    19,
    26,
-   23
+   23,
+   0
   ],
   "takim": {
    "hr": 2,
@@ -797,7 +798,8 @@
   "ceyrekler": [
    24,
    10,
-   14
+   14,
+   0
   ],
   "takim": {
    "hr": 0,
@@ -825,8 +827,8 @@
  "salon": "Kahramanmaraş Merkez Spor Salonu",
  "yayin": "HT SPOR",
  "canliDurum": {
-  "periyot": 3,
-  "saat": "00:00",
+  "periyot": 4,
+  "saat": "10:00",
   "uzatma": false,
   "hucum": null
  },
@@ -2709,6 +2711,111 @@
      "faul": 0
     }
    }
+  },
+  {
+   "ad": "4",
+   "ev": {
+    "oyuncular": {
+     "4": {
+      "sn": 0,
+      "sayi": 0,
+      "iki": [
+       0,
+       0
+      ],
+      "uc": [
+       0,
+       0
+      ],
+      "sa": [
+       0,
+       0
+      ],
+      "hr": 0,
+      "sr": 0,
+      "rib": 0,
+      "ast": 0,
+      "tc": 0,
+      "blk": 0,
+      "tk": 0,
+      "faul": 0,
+      "af": 0,
+      "pm": 0,
+      "vp": 0
+     },
+     "6": {
+      "sn": 0,
+      "sayi": 0,
+      "iki": [
+       0,
+       0
+      ],
+      "uc": [
+       0,
+       0
+      ],
+      "sa": [
+       0,
+       0
+      ],
+      "hr": 0,
+      "sr": 0,
+      "rib": 0,
+      "ast": 0,
+      "tc": 0,
+      "blk": 0,
+      "tk": 0,
+      "faul": 0,
+      "af": 0,
+      "pm": 0,
+      "vp": 0
+     },
+     "15": {
+      "sn": 0,
+      "sayi": 0,
+      "iki": [
+       0,
+       0
+      ],
+      "uc": [
+       0,
+       0
+      ],
+      "sa": [
+       0,
+       0
+      ],
+      "hr": 0,
+      "sr": 0,
+      "rib": 0,
+      "ast": 0,
+      "tc": 0,
+      "blk": 0,
+      "tk": 0,
+      "faul": 0,
+      "af": 0,
+      "pm": 0,
+      "vp": 0
+     }
+    },
+    "takim": {
+     "hr": 0,
+     "sr": 0,
+     "rib": 0,
+     "tk": 0,
+     "faul": 0
+    }
+   },
+   "dep": {
+    "oyuncular": {},
+    "takim": {
+     "hr": 0,
+     "sr": 0,
+     "rib": 0,
+     "tk": 0,
+     "faul": 0
+    }
+   }
   }
  ],
  "donemIleri": {
@@ -2790,6 +2897,32 @@
     "esitlik": 0
    }
   },
+  "4": {
+   "ev": {
+    "tks": 0,
+    "hh": 0,
+    "is": 0,
+    "ba": 0,
+    "benc": 0,
+    "fark": 0,
+    "seri": 0,
+    "lider": 0,
+    "degisim": 0,
+    "esitlik": 0
+   },
+   "dep": {
+    "tks": 0,
+    "hh": 0,
+    "is": 0,
+    "ba": 0,
+    "benc": 0,
+    "fark": 0,
+    "seri": 0,
+    "lider": 0,
+    "degisim": 0,
+    "esitlik": 0
+   }
+  },
   "Y1": {
    "ev": {
     "tks": 8,
@@ -2814,6 +2947,32 @@
     "lider": 531,
     "degisim": 5,
     "esitlik": 4
+   }
+  },
+  "Y2": {
+   "ev": {
+    "tks": 5,
+    "hh": 2,
+    "is": 4,
+    "ba": 10,
+    "benc": 0,
+    "fark": 23,
+    "seri": 9,
+    "lider": 600,
+    "degisim": 0,
+    "esitlik": 0
+   },
+   "dep": {
+    "tks": 7,
+    "hh": 4,
+    "is": 0,
+    "ba": 8,
+    "benc": 0,
+    "fark": 0,
+    "seri": 3,
+    "lider": 0,
+    "degisim": 0,
+    "esitlik": 0
    }
   }
  }
