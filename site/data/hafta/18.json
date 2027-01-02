@@ -10,14 +10,14 @@
    "ev": "OGM ORMANSPOR",
    "dep": "BÜYÜKÇEKMECE BASKETBOL",
    "evSkor": "87",
-   "depSkor": "86",
+   "depSkor": "87",
    "salon": "M. Sait Zarifoğlu Spor Salonu",
    "yayin": "Youtube / TBF TV",
    "canliDurum": {
     "periyot": 1,
     "saat": "01:25",
     "uzatma": true,
-    "hucum": "dep"
+    "hucum": "ev"
    }
   },
   {
@@ -41,15 +41,15 @@
    "durum": "canli",
    "ev": "KİPAŞ K.B.B.",
    "dep": "GÖZTEPE ISONEM",
-   "evSkor": "64",
+   "evSkor": "66",
    "depSkor": "43",
    "salon": "Kahramanmaraş Merkez Spor Salonu",
    "yayin": "HT SPOR",
    "canliDurum": {
     "periyot": 3,
-    "saat": "02:53",
+    "saat": "02:26",
     "uzatma": false,
-    "hucum": "dep"
+    "hucum": "ev"
    }
   },
   {
@@ -123,7 +123,7 @@
    "ad": "Göktürk Gökalp Ural",
    "takim": "OGM ORMANSPOR",
    "vp": 6,
-   "saniye": 1581,
+   "saniye": 1605,
    "maclar": [
     346049
    ],
@@ -150,7 +150,7 @@
    "ad": "Diante Watkins",
    "takim": "OGM ORMANSPOR",
    "vp": 28,
-   "saniye": 2075,
+   "saniye": 2099,
    "maclar": [
     346049
    ],
@@ -204,7 +204,7 @@
    "ad": "Koray Uzunhasan",
    "takim": "OGM ORMANSPOR",
    "vp": 12,
-   "saniye": 1642,
+   "saniye": 1666,
    "maclar": [
     346049
    ],
@@ -231,7 +231,7 @@
    "ad": "Tobin Carberry",
    "takim": "OGM ORMANSPOR",
    "vp": 10,
-   "saniye": 2155,
+   "saniye": 2179,
    "maclar": [
     346049
    ],
@@ -366,7 +366,7 @@
    "ad": "Arca Tülüoğlu",
    "takim": "OGM ORMANSPOR",
    "vp": 12,
-   "saniye": 1826,
+   "saniye": 1850,
    "maclar": [
     346049
    ],
@@ -447,7 +447,7 @@
    "ad": "Jordan Barnes",
    "takim": "BÜYÜKÇEKMECE BASKETBOL",
    "vp": 16,
-   "saniye": 2183,
+   "saniye": 2207,
    "maclar": [
     346049
    ],
@@ -501,7 +501,7 @@
    "ad": "Kerem Aydan Özel",
    "takim": "BÜYÜKÇEKMECE BASKETBOL",
    "vp": 12,
-   "saniye": 1490,
+   "saniye": 1514,
    "maclar": [
     346049
    ],
@@ -528,7 +528,7 @@
    "ad": "Mustafa Baştürk",
    "takim": "BÜYÜKÇEKMECE BASKETBOL",
    "vp": 9,
-   "saniye": 1920,
+   "saniye": 1944,
    "maclar": [
     346049
    ],
@@ -554,12 +554,12 @@
   "616402": {
    "ad": "Julien Ducree",
    "takim": "BÜYÜKÇEKMECE BASKETBOL",
-   "vp": 38,
-   "saniye": 1958,
+   "vp": 39,
+   "saniye": 1982,
    "maclar": [
     346049
    ],
-   "sayi": 36,
+   "sayi": 37,
    "rib": 11,
    "ast": 0,
    "tc": 2,
@@ -574,8 +574,8 @@
     23
    ],
    "sa": [
-    4,
-    7
+    5,
+    8
    ]
   },
   "229642": {
@@ -717,7 +717,7 @@
    "ad": "Can Uğur Öğüt",
    "takim": "BÜYÜKÇEKMECE BASKETBOL",
    "vp": 13,
-   "saniye": 1873,
+   "saniye": 1897,
    "maclar": [
     346049
    ],
@@ -1419,7 +1419,7 @@
    "ad": "Karahan Efeoğlu",
    "takim": "KİPAŞ K.B.B.",
    "vp": 9,
-   "saniye": 1211,
+   "saniye": 1238,
    "maclar": [
     346048
    ],
@@ -1445,13 +1445,13 @@
   "777125": {
    "ad": "Brandon Jefferson",
    "takim": "KİPAŞ K.B.B.",
-   "vp": 23,
-   "saniye": 1582,
+   "vp": 24,
+   "saniye": 1609,
    "maclar": [
     346048
    ],
    "sayi": 17,
-   "rib": 3,
+   "rib": 4,
    "ast": 6,
    "tc": 2,
    "blk": 0,
@@ -1472,14 +1472,14 @@
   "214552": {
    "ad": "Burak Gözeneli",
    "takim": "KİPAŞ K.B.B.",
-   "vp": 15,
-   "saniye": 1521,
+   "vp": 16,
+   "saniye": 1548,
    "maclar": [
     346048
    ],
    "sayi": 11,
    "rib": 4,
-   "ast": 8,
+   "ast": 9,
    "tc": 2,
    "blk": 0,
    "tk": 2,
@@ -1526,12 +1526,12 @@
   "777124": {
    "ad": "Ike Nweke",
    "takim": "KİPAŞ K.B.B.",
-   "vp": 17,
-   "saniye": 1532,
+   "vp": 19,
+   "saniye": 1559,
    "maclar": [
     346048
    ],
-   "sayi": 12,
+   "sayi": 14,
    "rib": 6,
    "ast": 2,
    "tc": 1,
@@ -1542,8 +1542,8 @@
     0
    ],
    "sah": [
-    5,
-    6
+    6,
+    7
    ],
    "sa": [
     2,
@@ -1608,7 +1608,7 @@
    "ad": "Baran Avşar",
    "takim": "KİPAŞ K.B.B.",
    "vp": 3,
-   "saniye": 385,
+   "saniye": 412,
    "maclar": [
     346048
    ],
@@ -1742,8 +1742,8 @@
   "786709": {
    "ad": "Deandre Pinckney",
    "takim": "GÖZTEPE ISONEM",
-   "vp": 3,
-   "saniye": 1577,
+   "vp": 2,
+   "saniye": 1604,
    "maclar": [
     346048
    ],
@@ -1755,11 +1755,11 @@
    "tk": 5,
    "uc": [
     0,
-    2
+    3
    ],
    "sah": [
     2,
-    7
+    8
    ],
    "sa": [
     1,
@@ -1770,7 +1770,7 @@
    "ad": "Emir Arda Sivas",
    "takim": "GÖZTEPE ISONEM",
    "vp": 4,
-   "saniye": 1250,
+   "saniye": 1277,
    "maclar": [
     346048
    ],
@@ -1797,7 +1797,7 @@
    "ad": "Fatih Cantitiz",
    "takim": "GÖZTEPE ISONEM",
    "vp": 11,
-   "saniye": 1560,
+   "saniye": 1587,
    "maclar": [
     346048
    ],
@@ -1824,7 +1824,7 @@
    "ad": "Ahmet Can Duran",
    "takim": "GÖZTEPE ISONEM",
    "vp": 6,
-   "saniye": 766,
+   "saniye": 793,
    "maclar": [
     346048
    ],
@@ -1851,7 +1851,7 @@
    "ad": "Kaan Sarıaslan",
    "takim": "GÖZTEPE ISONEM",
    "vp": 12,
-   "saniye": 1260,
+   "saniye": 1287,
    "maclar": [
     346048
    ],
