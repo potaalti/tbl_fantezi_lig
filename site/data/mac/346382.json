@@ -6,7 +6,7 @@
  "durum": "canli",
  "ev": {
   "ad": "TOFAŞ",
-  "skor": "18",
+  "skor": "23",
   "oyuncular": [
    {
     "id": "196413",
@@ -44,11 +44,11 @@
     "ad": "Terrell Carter Ii",
     "no": "5",
     "ilk5": true,
-    "sure": "5:08",
-    "sayi": 2,
+    "sure": "5:58",
+    "sayi": 4,
     "iki": [
-     1,
-     2
+     2,
+     3
     ],
     "uc": [
      0,
@@ -68,7 +68,7 @@
     "faul": 0,
     "af": 0,
     "pm": "1",
-    "vp": 6,
+    "vp": 8,
     "sahada": true
    },
    {
@@ -107,7 +107,7 @@
     "ad": "Shavar Reynolds Jr.",
     "no": "33",
     "ilk5": true,
-    "sure": "7:45",
+    "sure": "8:35",
     "sayi": 0,
     "iki": [
      0,
@@ -201,15 +201,15 @@
     "ad": "Zach Nutall",
     "no": "10",
     "ilk5": false,
-    "sure": "4:26",
-    "sayi": 0,
+    "sure": "5:16",
+    "sayi": 3,
     "iki": [
      0,
      0
     ],
     "uc": [
-     0,
-     0
+     1,
+     1
     ],
     "sa": [
      0,
@@ -218,14 +218,14 @@
     "hr": 0,
     "sr": 0,
     "rib": 0,
-    "ast": 0,
+    "ast": 1,
     "tc": 0,
     "blk": 0,
     "tk": 0,
-    "faul": 0,
+    "faul": 1,
     "af": 0,
     "pm": "-2",
-    "vp": 0,
+    "vp": 4,
     "sahada": true
    },
    {
@@ -233,7 +233,7 @@
     "ad": "Tre'shawn Thurman",
     "no": "15",
     "ilk5": false,
-    "sure": "4:26",
+    "sure": "5:16",
     "sayi": 2,
     "iki": [
      1,
@@ -358,7 +358,7 @@
     "ad": "Leon Apaydın",
     "no": "55",
     "ilk5": false,
-    "sure": "0:12",
+    "sure": "1:02",
     "sayi": 0,
     "iki": [
      0,
@@ -388,7 +388,7 @@
   ],
   "ceyrekler": [
    18,
-   2
+   5
   ],
   "takim": {
    "hr": 0,
@@ -402,7 +402,7 @@
    "hh": 5,
    "is": 4,
    "ba": 14,
-   "benc": 10,
+   "benc": 11,
    "fark": 3,
    "seri": 3,
    "lider": 142,
@@ -413,14 +413,14 @@
  },
  "dep": {
   "ad": "BURSASPOR BASKETBOL",
-  "skor": "22",
+  "skor": "25",
   "oyuncular": [
    {
     "id": "510723",
     "ad": "Leyton Hammonds",
     "no": "2",
     "ilk5": true,
-    "sure": "7:50",
+    "sure": "8:40",
     "sayi": 5,
     "iki": [
      1,
@@ -442,7 +442,7 @@
     "blk": 0,
     "tk": 0,
     "faul": 0,
-    "af": 0,
+    "af": 1,
     "pm": "-1",
     "vp": 7,
     "sahada": true
@@ -452,7 +452,7 @@
     "ad": "Will Cummings",
     "no": "12",
     "ilk5": true,
-    "sure": "7:45",
+    "sure": "8:35",
     "sayi": 1,
     "iki": [
      0,
@@ -577,7 +577,7 @@
     "ad": "Micheal Moore",
     "no": "1",
     "ilk5": false,
-    "sure": "6:48",
+    "sure": "7:38",
     "sayi": 4,
     "iki": [
      1,
@@ -671,7 +671,7 @@
     "ad": "Ergi Tırpancı",
     "no": "10",
     "ilk5": false,
-    "sure": "5:48",
+    "sure": "6:38",
     "sayi": 3,
     "iki": [
      0,
@@ -734,15 +734,15 @@
     "ad": "Ömer Can İlyasoğlu",
     "no": "21",
     "ilk5": false,
-    "sure": "4:26",
-    "sayi": 2,
+    "sure": "5:16",
+    "sayi": 5,
     "iki": [
      1,
      1
     ],
     "uc": [
-     0,
-     0
+     1,
+     1
     ],
     "sa": [
      0,
@@ -758,13 +758,13 @@
     "faul": 2,
     "af": 0,
     "pm": "2",
-    "vp": 1,
+    "vp": 4,
     "sahada": true
    }
   ],
   "ceyrekler": [
    22,
-   0
+   3
   ],
   "takim": {
    "hr": 0,
@@ -778,28 +778,28 @@
    "hh": 6,
    "is": 2,
    "ba": 12,
-   "benc": 9,
-   "fark": 4,
+   "benc": 12,
+   "fark": 5,
    "seri": 4,
-   "lider": 340,
+   "lider": 390,
    "degisim": 2,
    "esitlik": 5
   },
   "koc": "Roger Grimau Gragera"
  },
- "evSkor": "18",
- "depSkor": "22",
+ "evSkor": "23",
+ "depSkor": "25",
  "salon": "Tofaş Spor Salonu",
  "yayin": "beINSports",
  "canliDurum": {
   "periyot": 2,
-  "saat": "09:57",
+  "saat": "08:58",
   "uzatma": false,
-  "hucum": null
+  "hucum": "dep"
  },
  "fark": {
   "sure": 2400,
-  "simdi": 600,
+  "simdi": 662,
   "d": [
    [
     0,
@@ -915,6 +915,21 @@
     573,
     -4,
     18
+   ],
+   [
+    612,
+    -2,
+    20
+   ],
+   [
+    635,
+    -5,
+    20
+   ],
+   [
+    651,
+    -2,
+    23
    ]
   ]
  },
@@ -1435,11 +1450,11 @@
    "ev": {
     "oyuncular": {
      "5": {
-      "sn": 0,
-      "sayi": 0,
+      "sn": 62,
+      "sayi": 2,
       "iki": [
-       0,
-       0
+       1,
+       1
       ],
       "uc": [
        0,
@@ -1458,11 +1473,11 @@
       "tk": 0,
       "faul": 0,
       "af": 0,
-      "pm": 0,
-      "vp": 0
+      "pm": 2,
+      "vp": 2
      },
      "55": {
-      "sn": 0,
+      "sn": 62,
       "sayi": 0,
       "iki": [
        0,
@@ -1485,7 +1500,88 @@
       "tk": 0,
       "faul": 0,
       "af": 0,
-      "pm": 0,
+      "pm": 2,
+      "vp": 0
+     },
+     "10": {
+      "sn": 62,
+      "sayi": 3,
+      "iki": [
+       0,
+       0
+      ],
+      "uc": [
+       1,
+       1
+      ],
+      "sa": [
+       0,
+       0
+      ],
+      "hr": 0,
+      "sr": 0,
+      "rib": 0,
+      "ast": 1,
+      "tc": 0,
+      "blk": 0,
+      "tk": 0,
+      "faul": 1,
+      "af": 0,
+      "pm": 2,
+      "vp": 4
+     },
+     "33": {
+      "sn": 62,
+      "sayi": 0,
+      "iki": [
+       0,
+       0
+      ],
+      "uc": [
+       0,
+       0
+      ],
+      "sa": [
+       0,
+       0
+      ],
+      "hr": 0,
+      "sr": 0,
+      "rib": 0,
+      "ast": 0,
+      "tc": 0,
+      "blk": 0,
+      "tk": 0,
+      "faul": 0,
+      "af": 0,
+      "pm": 2,
+      "vp": 0
+     },
+     "15": {
+      "sn": 62,
+      "sayi": 0,
+      "iki": [
+       0,
+       0
+      ],
+      "uc": [
+       0,
+       0
+      ],
+      "sa": [
+       0,
+       0
+      ],
+      "hr": 0,
+      "sr": 0,
+      "rib": 0,
+      "ast": 0,
+      "tc": 0,
+      "blk": 0,
+      "tk": 0,
+      "faul": 0,
+      "af": 0,
+      "pm": 2,
       "vp": 0
      }
     },
@@ -1498,7 +1594,143 @@
     }
    },
    "dep": {
-    "oyuncular": {},
+    "oyuncular": {
+     "10": {
+      "sn": 62,
+      "sayi": 0,
+      "iki": [
+       0,
+       0
+      ],
+      "uc": [
+       0,
+       0
+      ],
+      "sa": [
+       0,
+       0
+      ],
+      "hr": 0,
+      "sr": 0,
+      "rib": 0,
+      "ast": 0,
+      "tc": 0,
+      "blk": 0,
+      "tk": 0,
+      "faul": 0,
+      "af": 0,
+      "pm": -2,
+      "vp": 0
+     },
+     "2": {
+      "sn": 62,
+      "sayi": 0,
+      "iki": [
+       0,
+       0
+      ],
+      "uc": [
+       0,
+       0
+      ],
+      "sa": [
+       0,
+       0
+      ],
+      "hr": 0,
+      "sr": 0,
+      "rib": 0,
+      "ast": 0,
+      "tc": 0,
+      "blk": 0,
+      "tk": 0,
+      "faul": 0,
+      "af": 0,
+      "pm": -2,
+      "vp": 0
+     },
+     "21": {
+      "sn": 62,
+      "sayi": 3,
+      "iki": [
+       0,
+       0
+      ],
+      "uc": [
+       1,
+       1
+      ],
+      "sa": [
+       0,
+       0
+      ],
+      "hr": 0,
+      "sr": 0,
+      "rib": 0,
+      "ast": 0,
+      "tc": 0,
+      "blk": 0,
+      "tk": 0,
+      "faul": 0,
+      "af": 0,
+      "pm": -2,
+      "vp": 3
+     },
+     "1": {
+      "sn": 62,
+      "sayi": 0,
+      "iki": [
+       0,
+       0
+      ],
+      "uc": [
+       0,
+       0
+      ],
+      "sa": [
+       0,
+       0
+      ],
+      "hr": 0,
+      "sr": 0,
+      "rib": 0,
+      "ast": 0,
+      "tc": 0,
+      "blk": 0,
+      "tk": 0,
+      "faul": 0,
+      "af": 0,
+      "pm": -2,
+      "vp": 0
+     },
+     "12": {
+      "sn": 62,
+      "sayi": 0,
+      "iki": [
+       0,
+       0
+      ],
+      "uc": [
+       0,
+       0
+      ],
+      "sa": [
+       0,
+       0
+      ],
+      "hr": 0,
+      "sr": 0,
+      "rib": 0,
+      "ast": 0,
+      "tc": 0,
+      "blk": 0,
+      "tk": 0,
+      "faul": 0,
+      "af": 0,
+      "pm": -2,
+      "vp": 0
+     }
+    },
     "takim": {
      "hr": 0,
      "sr": 0,
@@ -1541,10 +1773,10 @@
     "tks": 0,
     "hh": 0,
     "is": 0,
-    "ba": 0,
-    "benc": 0,
+    "ba": 2,
+    "benc": 3,
     "fark": 0,
-    "seri": 0,
+    "seri": 3,
     "lider": 0,
     "degisim": 0,
     "esitlik": 0
@@ -1554,10 +1786,10 @@
     "hh": 0,
     "is": 0,
     "ba": 0,
-    "benc": 0,
-    "fark": 0,
-    "seri": 0,
-    "lider": 0,
+    "benc": 3,
+    "fark": 5,
+    "seri": 3,
+    "lider": 62,
     "degisim": 0,
     "esitlik": 0
    }
@@ -1567,8 +1799,8 @@
     "tks": 6,
     "hh": 5,
     "is": 4,
-    "ba": 12,
-    "benc": 8,
+    "ba": 14,
+    "benc": 11,
     "fark": 3,
     "seri": 3,
     "lider": 142,
@@ -1580,10 +1812,10 @@
     "hh": 6,
     "is": 2,
     "ba": 12,
-    "benc": 9,
-    "fark": 4,
+    "benc": 12,
+    "fark": 5,
     "seri": 4,
-    "lider": 328,
+    "lider": 390,
     "degisim": 2,
     "esitlik": 5
    }
