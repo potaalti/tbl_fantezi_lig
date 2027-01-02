@@ -6,7 +6,7 @@
  "durum": "canli",
  "ev": {
   "ad": "FENERBAHÇE TARFİN",
-  "skor": "54",
+  "skor": "56",
   "oyuncular": [
    {
     "id": "54659",
@@ -129,7 +129,7 @@
     "tk": 1,
     "faul": 2,
     "af": 4,
-    "pm": "4",
+    "pm": "6",
     "vp": 10,
     "sahada": true
    },
@@ -170,7 +170,7 @@
     "no": "8",
     "ilk5": false,
     "sure": "11:20",
-    "sayi": 16,
+    "sayi": 18,
     "iki": [
      4,
      6
@@ -180,8 +180,8 @@
      2
     ],
     "sa": [
-     2,
-     4
+     4,
+     6
     ],
     "hr": 1,
     "sr": 2,
@@ -192,8 +192,8 @@
     "tk": 0,
     "faul": 2,
     "af": 4,
-    "pm": "5",
-    "vp": 15,
+    "pm": "7",
+    "vp": 17,
     "sahada": true
    },
    {
@@ -218,14 +218,14 @@
     "hr": 1,
     "sr": 0,
     "rib": 1,
-    "ast": 0,
+    "ast": 1,
     "tc": 1,
     "blk": 0,
     "tk": 0,
     "faul": 2,
     "af": 0,
-    "pm": "-2",
-    "vp": 6,
+    "pm": "0",
+    "vp": 7,
     "sahada": true
    },
    {
@@ -318,7 +318,7 @@
     "tk": 0,
     "faul": 2,
     "af": 0,
-    "pm": "9",
+    "pm": "11",
     "vp": 2,
     "sahada": true
    },
@@ -350,7 +350,7 @@
     "tk": 0,
     "faul": 1,
     "af": 1,
-    "pm": "-12",
+    "pm": "-10",
     "vp": 6,
     "sahada": true
    },
@@ -389,7 +389,7 @@
   "ceyrekler": [
    22,
    22,
-   10
+   12
   ],
   "takim": {
    "hr": 0,
@@ -399,16 +399,16 @@
    "faul": 1
   },
   "ileri": {
-   "tks": 7,
-   "hh": 5,
+   "tks": 9,
+   "hh": 7,
    "is": 10,
    "ba": 26,
-   "benc": 27,
+   "benc": 29,
    "fark": 12,
    "seri": 7,
    "lider": 1325,
-   "degisim": 1,
-   "esitlik": 1
+   "degisim": 2,
+   "esitlik": 2
   },
   "koc": "SARUNAS JASIKEVICIUS"
  },
@@ -475,7 +475,7 @@
     "tk": 0,
     "faul": 2,
     "af": 1,
-    "pm": "0",
+    "pm": "-2",
     "vp": 8,
     "sahada": true
    },
@@ -507,7 +507,7 @@
     "tk": 0,
     "faul": 1,
     "af": 3,
-    "pm": "-3",
+    "pm": "-5",
     "vp": 10,
     "sahada": true
    },
@@ -601,7 +601,7 @@
     "tk": 1,
     "faul": 2,
     "af": 0,
-    "pm": "3",
+    "pm": "1",
     "vp": 8,
     "sahada": true
    },
@@ -757,7 +757,7 @@
     "tk": 0,
     "faul": 0,
     "af": 1,
-    "pm": "9",
+    "pm": "7",
     "vp": 8,
     "sahada": true
    },
@@ -789,7 +789,7 @@
     "tk": 0,
     "faul": 3,
     "af": 2,
-    "pm": "-1",
+    "pm": "-3",
     "vp": 13,
     "sahada": true
    }
@@ -815,12 +815,12 @@
    "fark": 4,
    "seri": 11,
    "lider": 140,
-   "degisim": 1,
-   "esitlik": 1
+   "degisim": 2,
+   "esitlik": 2
   },
   "koc": "MANUCHAR MARKOISHVILI"
  },
- "evSkor": "54",
+ "evSkor": "56",
  "depSkor": "55",
  "salon": "Ülker Spor ve Etkinlik Salonu",
  "yayin": "beINSports",
@@ -828,7 +828,7 @@
   "periyot": 3,
   "saat": "04:54",
   "uzatma": false,
-  "hucum": "ev"
+  "hucum": "dep"
  },
  "fark": {
   "sure": 2400,
@@ -1143,6 +1143,16 @@
     1486,
     -1,
     54
+   ],
+   [
+    1506,
+    0,
+    55
+   ],
+   [
+    1506,
+    1,
+    56
    ]
   ]
  },
@@ -2224,7 +2234,7 @@
       "tk": 0,
       "faul": 2,
       "af": 2,
-      "pm": -6,
+      "pm": -4,
       "vp": 2
      },
      "11": {
@@ -2305,12 +2315,12 @@
       "tk": 0,
       "faul": 1,
       "af": 1,
-      "pm": -4,
+      "pm": -2,
       "vp": 3
      },
      "8": {
       "sn": 128,
-      "sayi": 3,
+      "sayi": 5,
       "iki": [
        1,
        1
@@ -2320,8 +2330,8 @@
        0
       ],
       "sa": [
-       1,
-       1
+       3,
+       3
       ],
       "hr": 0,
       "sr": 0,
@@ -2332,8 +2342,8 @@
       "tk": 0,
       "faul": 0,
       "af": 2,
-      "pm": 2,
-      "vp": 3
+      "pm": 4,
+      "vp": 5
      },
      "10": {
       "sn": 125,
@@ -2353,14 +2363,14 @@
       "hr": 0,
       "sr": 0,
       "rib": 0,
-      "ast": 0,
+      "ast": 1,
       "tc": 1,
       "blk": 0,
       "tk": 0,
       "faul": 0,
       "af": 0,
-      "pm": 1,
-      "vp": 3
+      "pm": 3,
+      "vp": 4
      },
      "16": {
       "sn": 107,
@@ -2386,7 +2396,7 @@
       "tk": 0,
       "faul": 0,
       "af": 0,
-      "pm": 0,
+      "pm": 2,
       "vp": 1
      }
     },
@@ -2424,7 +2434,7 @@
       "tk": 1,
       "faul": 1,
       "af": 0,
-      "pm": 6,
+      "pm": 4,
       "vp": 1
      },
      "2": {
@@ -2478,7 +2488,7 @@
       "tk": 0,
       "faul": 1,
       "af": 2,
-      "pm": 6,
+      "pm": 4,
       "vp": 5
      },
      "18": {
@@ -2532,7 +2542,7 @@
       "tk": 0,
       "faul": 0,
       "af": 1,
-      "pm": 6,
+      "pm": 4,
       "vp": 3
      },
      "25": {
@@ -2559,7 +2569,7 @@
       "tk": 0,
       "faul": 2,
       "af": 0,
-      "pm": -2,
+      "pm": -4,
       "vp": 4
      },
      "19": {
@@ -2586,7 +2596,7 @@
       "tk": 0,
       "faul": 0,
       "af": 0,
-      "pm": 0,
+      "pm": -2,
       "vp": 0
      }
     },
@@ -2655,16 +2665,16 @@
   },
   "3": {
    "ev": {
-    "tks": 0,
-    "hh": 0,
+    "tks": 2,
+    "hh": 2,
     "is": 0,
     "ba": 4,
-    "benc": 7,
+    "benc": 9,
     "fark": 4,
-    "seri": 3,
+    "seri": 4,
     "lider": 157,
-    "degisim": 1,
-    "esitlik": 2
+    "degisim": 2,
+    "esitlik": 3
    },
    "dep": {
     "tks": 2,
@@ -2675,8 +2685,8 @@
     "fark": 4,
     "seri": 8,
     "lider": 140,
-    "degisim": 1,
-    "esitlik": 2
+    "degisim": 2,
+    "esitlik": 3
    }
   },
   "Y1": {
