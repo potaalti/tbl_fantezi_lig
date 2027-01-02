@@ -866,8 +866,10 @@ def bsl_guncelle(yenile):
     gibi FIBA LiveStats'ten gelir. Döndürür: (lig özeti, telefonun maç saatleri listesi)"""
     haftalar = api(f"/League/get-league-weeks?leagueId={BSL_LIG_ID}&seasonId={SEZON_ID}")
     guncel = next((int(h["sezon_Hafta"]) for h in haftalar if h["isCurrentWeek"]), 1)
-    if sonraki_hafta_basladi(haftalar, guncel, BSL_LIG_ID):
+    while sonraki_hafta_basladi(haftalar, guncel, BSL_LIG_ID):
         guncel += 1
+        if not TBF_KAPALI:
+            break
     son = guncel + 1 if any(int(h["sezon_Hafta"]) == guncel + 1 for h in haftalar) else guncel
     oyuncular = {}  # oyuncu id -> {ad, takim, maclar}: BSL oyuncu sayfaları için
     # Lisanslı oyuncular (pota-alti-app veri/tarayici_veri.py yazar): TBF kapalıyken ilk maçına çıkan yeni oyuncu da tanınsın
@@ -950,8 +952,12 @@ def main():
 
     haftalar = api(f"/League/get-league-weeks?leagueId={LIG_ID}&seasonId={SEZON_ID}")
     guncel = next((int(h["sezon_Hafta"]) for h in haftalar if h["isCurrentWeek"]), baslangic)
-    if sonraki_hafta_basladi(haftalar, guncel):
+    # TBF kapalıyken yedekteki "güncel hafta" eskir, aradaki bütün haftalar sırayla geçilir (2027-01-02: TBL 17'de takılı
+    # kaldı, 18. haftanın maçları başlamadı göründü). TBF açıkken en çok bir hafta ilerlenir.
+    while sonraki_hafta_basladi(haftalar, guncel):
         guncel += 1
+        if not TBF_KAPALI:
+            break
     print(f"Güncel TBL haftası: {guncel}")
 
     rehber_yol = SITE_DATA / "oyuncular.json"
