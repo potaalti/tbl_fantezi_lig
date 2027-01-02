@@ -34,9 +34,9 @@
    "yayin": "Youtube / TBF TV",
    "canliDurum": {
     "periyot": 4,
-    "saat": "00:03",
+    "saat": "00:00",
     "uzatma": false,
-    "hucum": "dep"
+    "hucum": null
    }
   },
   {
@@ -47,13 +47,13 @@
    "durum": "canli",
    "ev": "KİPAŞ K.B.B.",
    "dep": "GÖZTEPE ISONEM",
-   "evSkor": "47",
-   "depSkor": "36",
+   "evSkor": "49",
+   "depSkor": "38",
    "salon": "Kahramanmaraş Merkez Spor Salonu",
    "yayin": "HT SPOR",
    "canliDurum": {
     "periyot": 3,
-    "saat": "08:35",
+    "saat": "08:10",
     "uzatma": false,
     "hucum": "dep"
    }
@@ -777,7 +777,7 @@
    "ad": "Jacob Pullen",
    "takim": "MKE ANKARAGÜCÜ",
    "vp": 22,
-   "saniye": 2363,
+   "saniye": 2366,
    "maclar": [
     346050
    ],
@@ -804,7 +804,7 @@
    "ad": "Tyler Harris",
    "takim": "MKE ANKARAGÜCÜ",
    "vp": 22,
-   "saniye": 2286,
+   "saniye": 2289,
    "maclar": [
     346050
    ],
@@ -885,7 +885,7 @@
    "ad": "Atakan Akçam",
    "takim": "MKE ANKARAGÜCÜ",
    "vp": 4,
-   "saniye": 1193,
+   "saniye": 1196,
    "maclar": [
     346050
    ],
@@ -1020,7 +1020,7 @@
    "ad": "İnanç Mert Hotamış",
    "takim": "MKE ANKARAGÜCÜ",
    "vp": 7,
-   "saniye": 1515,
+   "saniye": 1518,
    "maclar": [
     346050
    ],
@@ -1074,7 +1074,7 @@
    "ad": "Emirali Göktürk",
    "takim": "MKE ANKARAGÜCÜ",
    "vp": 9,
-   "saniye": 707,
+   "saniye": 710,
    "maclar": [
     346050
    ],
@@ -1100,8 +1100,8 @@
   "776537": {
    "ad": "Samuel Lee Sessoms",
    "takim": "YALOVA HAREM SPOR",
-   "vp": 11,
-   "saniye": 1729,
+   "vp": 10,
+   "saniye": 1732,
    "maclar": [
     346050
    ],
@@ -1117,7 +1117,7 @@
    ],
    "sah": [
     6,
-    16
+    17
    ],
    "sa": [
     3,
@@ -1155,7 +1155,7 @@
    "ad": "Abdoulaye Gueye",
    "takim": "YALOVA HAREM SPOR",
    "vp": 24,
-   "saniye": 1759,
+   "saniye": 1762,
    "maclar": [
     346050
    ],
@@ -1263,7 +1263,7 @@
    "ad": "Ege Havsa",
    "takim": "YALOVA HAREM SPOR",
    "vp": 1,
-   "saniye": 826,
+   "saniye": 829,
    "maclar": [
     346050
    ],
@@ -1290,7 +1290,7 @@
    "ad": "Berke Aygündüz",
    "takim": "YALOVA HAREM SPOR",
    "vp": 2,
-   "saniye": 383,
+   "saniye": 386,
    "maclar": [
     346050
    ],
@@ -1371,7 +1371,7 @@
    "ad": "Dorukhan Engindeniz",
    "takim": "YALOVA HAREM SPOR",
    "vp": 9,
-   "saniye": 1136,
+   "saniye": 1139,
    "maclar": [
     346050
    ],
@@ -1425,7 +1425,7 @@
    "ad": "Karahan Efeoğlu",
    "takim": "KİPAŞ K.B.B.",
    "vp": -1,
-   "saniye": 865,
+   "saniye": 893,
    "maclar": [
     346048
    ],
@@ -1451,12 +1451,12 @@
   "777125": {
    "ad": "Brandon Jefferson",
    "takim": "KİPAŞ K.B.B.",
-   "vp": 18,
-   "saniye": 1236,
+   "vp": 20,
+   "saniye": 1264,
    "maclar": [
     346048
    ],
-   "sayi": 12,
+   "sayi": 14,
    "rib": 2,
    "ast": 6,
    "tc": 1,
@@ -1467,8 +1467,8 @@
     5
    ],
    "sah": [
-    4,
-    7
+    5,
+    8
    ],
    "sa": [
     2,
@@ -1479,7 +1479,7 @@
    "ad": "Burak Gözeneli",
    "takim": "KİPAŞ K.B.B.",
    "vp": 11,
-   "saniye": 1175,
+   "saniye": 1203,
    "maclar": [
     346048
    ],
@@ -1506,7 +1506,7 @@
    "ad": "Koray Çekici",
    "takim": "KİPAŞ K.B.B.",
    "vp": 7,
-   "saniye": 786,
+   "saniye": 814,
    "maclar": [
     346048
    ],
@@ -1533,7 +1533,7 @@
    "ad": "Ike Nweke",
    "takim": "KİPAŞ K.B.B.",
    "vp": 15,
-   "saniye": 1186,
+   "saniye": 1214,
    "maclar": [
     346048
    ],
@@ -1749,7 +1749,7 @@
    "ad": "Deandre Pinckney",
    "takim": "GÖZTEPE ISONEM",
    "vp": 6,
-   "saniye": 1231,
+   "saniye": 1259,
    "maclar": [
     346048
    ],
@@ -1775,14 +1775,14 @@
   "316467": {
    "ad": "Emir Arda Sivas",
    "takim": "GÖZTEPE ISONEM",
-   "vp": 1,
-   "saniye": 1040,
+   "vp": 2,
+   "saniye": 1068,
    "maclar": [
     346048
    ],
    "sayi": 4,
    "rib": 2,
-   "ast": 1,
+   "ast": 2,
    "tc": 0,
    "blk": 0,
    "tk": 1,
@@ -1803,7 +1803,7 @@
    "ad": "Fatih Cantitiz",
    "takim": "GÖZTEPE ISONEM",
    "vp": 9,
-   "saniye": 1214,
+   "saniye": 1242,
    "maclar": [
     346048
    ],
@@ -1856,12 +1856,12 @@
   "132341": {
    "ad": "Kaan Sarıaslan",
    "takim": "GÖZTEPE ISONEM",
-   "vp": 7,
-   "saniye": 958,
+   "vp": 9,
+   "saniye": 986,
    "maclar": [
     346048
    ],
-   "sayi": 6,
+   "sayi": 8,
    "rib": 1,
    "ast": 2,
    "tc": 1,
@@ -1872,8 +1872,8 @@
     2
    ],
    "sah": [
-    3,
-    6
+    4,
+    7
    ],
    "sa": [
     0,
@@ -1884,7 +1884,7 @@
    "ad": "Berke Atar",
    "takim": "GÖZTEPE ISONEM",
    "vp": 5,
-   "saniye": 505,
+   "saniye": 533,
    "maclar": [
     346048
    ],
