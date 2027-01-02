@@ -15,10 +15,10 @@
    "salon": "M. Sait Zarifoğlu Spor Salonu",
    "yayin": "Youtube / TBF TV",
    "canliDurum": {
-    "periyot": 4,
-    "saat": "00:00",
-    "uzatma": false,
-    "hucum": "ev"
+    "periyot": 1,
+    "saat": "05:00",
+    "uzatma": true,
+    "hucum": null
    }
   },
   {
@@ -48,15 +48,15 @@
    "durum": "canli",
    "ev": "KİPAŞ K.B.B.",
    "dep": "GÖZTEPE ISONEM",
-   "evSkor": "45",
-   "depSkor": "34",
+   "evSkor": "47",
+   "depSkor": "36",
    "salon": "Kahramanmaraş Merkez Spor Salonu",
    "yayin": "HT SPOR",
    "canliDurum": {
     "periyot": 3,
-    "saat": "09:37",
+    "saat": "08:35",
     "uzatma": false,
-    "hucum": null
+    "hucum": "dep"
    }
   },
   {
