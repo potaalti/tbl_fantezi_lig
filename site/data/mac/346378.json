@@ -13,7 +13,7 @@
     "ad": "Jalen Blackmon",
     "no": "5",
     "ilk5": true,
-    "sure": "11:36",
+    "sure": "11:48",
     "sayi": 5,
     "iki": [
      0,
@@ -45,7 +45,7 @@
     "ad": "Uros Trifunovic",
     "no": "10",
     "ilk5": true,
-    "sure": "29:14",
+    "sure": "29:26",
     "sayi": 11,
     "iki": [
      1,
@@ -77,7 +77,7 @@
     "ad": "Doğuş Özdemiroğlu",
     "no": "18",
     "ilk5": true,
-    "sure": "28:03",
+    "sure": "28:15",
     "sayi": 10,
     "iki": [
      5,
@@ -109,7 +109,7 @@
     "ad": "Kris Bankston",
     "no": "30",
     "ilk5": true,
-    "sure": "24:00",
+    "sure": "24:12",
     "sayi": 9,
     "iki": [
      4,
@@ -133,7 +133,8 @@
     "faul": 3,
     "af": 1,
     "pm": "3",
-    "vp": 13
+    "vp": 13,
+    "sahada": true
    },
    {
     "id": "277894",
@@ -233,7 +234,7 @@
     "ad": "Jerrick Harding",
     "no": "7",
     "ilk5": false,
-    "sure": "18:04",
+    "sure": "18:16",
     "sayi": 18,
     "iki": [
      2,
@@ -257,7 +258,8 @@
     "faul": 4,
     "af": 4,
     "pm": "0",
-    "vp": 17
+    "vp": 17,
+    "sahada": true
    },
    {
     "id": "112715",
@@ -350,8 +352,7 @@
     "faul": 1,
     "af": 4,
     "pm": "-5",
-    "vp": 5,
-    "sahada": true
+    "vp": 5
    },
    {
     "id": "778727",
@@ -382,8 +383,7 @@
     "faul": 1,
     "af": 0,
     "pm": "-8",
-    "vp": 6,
-    "sahada": true
+    "vp": 6
    }
   ],
   "ceyrekler": [
@@ -422,7 +422,7 @@
     "ad": "Malachi Flynn",
     "no": "22",
     "ilk5": true,
-    "sure": "22:28",
+    "sure": "22:40",
     "sayi": 8,
     "iki": [
      2,
@@ -485,7 +485,7 @@
     "ad": "Tyler Cavanaugh",
     "no": "34",
     "ilk5": true,
-    "sure": "22:01",
+    "sure": "22:13",
     "sayi": 9,
     "iki": [
      1,
@@ -517,7 +517,7 @@
     "ad": "Kenan Sipahi",
     "no": "55",
     "ilk5": true,
-    "sure": "21:48",
+    "sure": "22:00",
     "sayi": 5,
     "iki": [
      1,
@@ -549,7 +549,7 @@
     "ad": "Luka Mitrovic",
     "no": "99",
     "ilk5": true,
-    "sure": "19:09",
+    "sure": "19:21",
     "sayi": 6,
     "iki": [
      3,
@@ -581,7 +581,7 @@
     "ad": "Marcquise Reed",
     "no": "0",
     "ilk5": false,
-    "sure": "22:22",
+    "sure": "22:34",
     "sayi": 25,
     "iki": [
      6,
@@ -816,7 +816,7 @@
    "benc": 36,
    "fark": 15,
    "seri": 8,
-   "lider": 2089,
+   "lider": 2101,
    "degisim": 0,
    "esitlik": 0
   },
@@ -828,7 +828,7 @@
  "yayin": "beINSports",
  "canliDurum": {
   "periyot": 4,
-  "saat": "03:39",
+  "saat": "03:27",
   "uzatma": false,
   "hucum": "ev"
  },
