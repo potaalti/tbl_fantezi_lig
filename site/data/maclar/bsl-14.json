@@ -33,13 +33,19 @@
    "lig": "bsl",
    "hafta": 14,
    "tarih": "2027-01-02T15:30:00",
-   "durum": "oynanmadi",
+   "durum": "canli",
    "ev": "FENERBAHÇE TARFİN",
    "dep": "GALATASARAY MCT TECHNIC",
-   "evSkor": null,
-   "depSkor": null,
+   "evSkor": "0",
+   "depSkor": "0",
    "salon": "Ülker Spor ve Etkinlik Salonu",
-   "yayin": "beINSports"
+   "yayin": "beINSports",
+   "canliDurum": {
+    "periyot": 1,
+    "saat": "09:59",
+    "uzatma": false,
+    "hucum": "ev"
+   }
   },
   {
    "id": 346378,
