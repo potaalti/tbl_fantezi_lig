@@ -24925,7 +24925,7 @@
     "ad": "Ike Nweke",
     "takim": "KİPAŞ K.B.B.",
     "pm": 30,
-    "fark": 21,
+    "fark": 25,
     "mac": 1,
     "ulke": "ABD"
    },
@@ -24934,7 +24934,7 @@
     "ad": "Burak Gözeneli",
     "takim": "KİPAŞ K.B.B.",
     "pm": 29,
-    "fark": 21,
+    "fark": 25,
     "mac": 1,
     "ulke": "TÜRKİYE"
    },
@@ -24943,7 +24943,7 @@
     "ad": "Brandon Jefferson",
     "takim": "KİPAŞ K.B.B.",
     "pm": 21,
-    "fark": 21,
+    "fark": 25,
     "mac": 1,
     "ulke": "ABD"
    },
@@ -24952,7 +24952,7 @@
     "ad": "Koray Çekici",
     "takim": "KİPAŞ K.B.B.",
     "pm": 21,
-    "fark": 21,
+    "fark": 25,
     "mac": 1,
     "ulke": "TÜRKİYE"
    },
@@ -24960,8 +24960,17 @@
     "id": "381976",
     "ad": "Karahan Efeoğlu",
     "takim": "KİPAŞ K.B.B.",
-    "pm": 16,
-    "fark": 21,
+    "pm": 20,
+    "fark": 25,
+    "mac": 1,
+    "ulke": "TÜRKİYE"
+   },
+   {
+    "id": "229233",
+    "ad": "Baran Avşar",
+    "takim": "KİPAŞ K.B.B.",
+    "pm": 11,
+    "fark": 25,
     "mac": 1,
     "ulke": "TÜRKİYE"
    },
@@ -25038,15 +25047,6 @@
     "ulke": "TÜRKİYE"
    },
    {
-    "id": "229233",
-    "ad": "Baran Avşar",
-    "takim": "KİPAŞ K.B.B.",
-    "pm": 7,
-    "fark": 21,
-    "mac": 1,
-    "ulke": "TÜRKİYE"
-   },
-   {
     "id": "335737",
     "ad": "Emirali Göktürk",
     "takim": "MKE ANKARAGÜCÜ",
@@ -25088,15 +25088,6 @@
     "takim": "MKE ANKARAGÜCÜ",
     "pm": 4,
     "fark": 1,
-    "mac": 1,
-    "ulke": "TÜRKİYE"
-   },
-   {
-    "id": "384273",
-    "ad": "Rijad Aydın",
-    "takim": "GÖZTEPE ISONEM",
-    "pm": 3,
-    "fark": -21,
     "mac": 1,
     "ulke": "TÜRKİYE"
    },
@@ -25146,11 +25137,11 @@
     "ulke": "TÜRKİYE"
    },
    {
-    "id": "223176",
-    "ad": "Murat Can Esen",
-    "takim": "GÖZTEPE ISONEM",
-    "pm": 0,
-    "fark": -21,
+    "id": "782948",
+    "ad": "Kaya Bayram",
+    "takim": "KİPAŞ K.B.B.",
+    "pm": 2,
+    "fark": 25,
     "mac": 1,
     "ulke": "TÜRKİYE"
    },
@@ -25191,6 +25182,15 @@
     "ulke": "ABD"
    },
    {
+    "id": "384273",
+    "ad": "Rijad Aydın",
+    "takim": "GÖZTEPE ISONEM",
+    "pm": -1,
+    "fark": -25,
+    "mac": 1,
+    "ulke": "TÜRKİYE"
+   },
+   {
     "id": "23926",
     "ad": "Mustafa Baki Görür",
     "takim": "OGM ORMANSPOR",
@@ -25200,20 +25200,20 @@
     "ulke": "TÜRKİYE"
    },
    {
+    "id": "305920",
+    "ad": "Batın Tuna",
+    "takim": "KİPAŞ K.B.B.",
+    "pm": -1,
+    "fark": 25,
+    "mac": 1,
+    "ulke": "TÜRKİYE"
+   },
+   {
     "id": "113781",
     "ad": "Ege Havsa",
     "takim": "YALOVA HAREM SPOR",
     "pm": -2,
     "fark": -1,
-    "mac": 1,
-    "ulke": "TÜRKİYE"
-   },
-   {
-    "id": "782948",
-    "ad": "Kaya Bayram",
-    "takim": "KİPAŞ K.B.B.",
-    "pm": -2,
-    "fark": 21,
     "mac": 1,
     "ulke": "TÜRKİYE"
    },
@@ -25272,11 +25272,29 @@
     "ulke": "ABD"
    },
    {
+    "id": "354964",
+    "ad": "Arda Özdoğan",
+    "takim": "KİPAŞ K.B.B.",
+    "pm": -3,
+    "fark": 25,
+    "mac": 1,
+    "ulke": "TÜRKİYE"
+   },
+   {
     "id": "287583",
     "ad": "Eray Büyükcangaz",
     "takim": "GÖZTEPE ISONEM",
     "pm": -4,
-    "fark": -21,
+    "fark": -25,
+    "mac": 1,
+    "ulke": "TÜRKİYE"
+   },
+   {
+    "id": "223176",
+    "ad": "Murat Can Esen",
+    "takim": "GÖZTEPE ISONEM",
+    "pm": -4,
+    "fark": -25,
     "mac": 1,
     "ulke": "TÜRKİYE"
    },
@@ -25317,20 +25335,11 @@
     "ulke": "TÜRKİYE"
    },
    {
-    "id": "305920",
-    "ad": "Batın Tuna",
-    "takim": "KİPAŞ K.B.B.",
-    "pm": -5,
-    "fark": 21,
-    "mac": 1,
-    "ulke": "TÜRKİYE"
-   },
-   {
     "id": "202113",
     "ad": "Deniz Çelen",
     "takim": "KİPAŞ K.B.B.",
     "pm": -5,
-    "fark": 21,
+    "fark": 25,
     "mac": 1,
     "ulke": "TÜRKİYE"
    },
@@ -25362,20 +25371,11 @@
     "ulke": "TÜRKİYE"
    },
    {
-    "id": "354964",
-    "ad": "Arda Özdoğan",
-    "takim": "KİPAŞ K.B.B.",
-    "pm": -7,
-    "fark": 21,
-    "mac": 1,
-    "ulke": "TÜRKİYE"
-   },
-   {
     "id": "163820",
     "ad": "Berke Atar",
     "takim": "GÖZTEPE ISONEM",
     "pm": -8,
-    "fark": -21,
+    "fark": -25,
     "mac": 1,
     "ulke": "TÜRKİYE"
    },
@@ -25402,7 +25402,7 @@
     "ad": "Ahmet Can Duran",
     "takim": "GÖZTEPE ISONEM",
     "pm": -12,
-    "fark": -21,
+    "fark": -25,
     "mac": 1,
     "ulke": "TÜRKİYE"
    },
@@ -25428,8 +25428,8 @@
     "id": "132341",
     "ad": "Kaan Sarıaslan",
     "takim": "GÖZTEPE ISONEM",
-    "pm": -15,
-    "fark": -21,
+    "pm": -19,
+    "fark": -25,
     "mac": 1,
     "ulke": "TÜRKİYE"
    },
@@ -25438,7 +25438,7 @@
     "ad": "Fatih Cantitiz",
     "takim": "GÖZTEPE ISONEM",
     "pm": -21,
-    "fark": -21,
+    "fark": -25,
     "mac": 1,
     "ulke": "TÜRKİYE"
    },
@@ -25446,8 +25446,8 @@
     "id": "786709",
     "ad": "Deandre Pinckney",
     "takim": "GÖZTEPE ISONEM",
-    "pm": -24,
-    "fark": -21,
+    "pm": -28,
+    "fark": -25,
     "mac": 1,
     "ulke": "ABD"
    },
@@ -25455,8 +25455,8 @@
     "id": "316467",
     "ad": "Emir Arda Sivas",
     "takim": "GÖZTEPE ISONEM",
-    "pm": -24,
-    "fark": -21,
+    "pm": -28,
+    "fark": -25,
     "mac": 1,
     "ulke": "TÜRKİYE"
    }
@@ -25468,7 +25468,7 @@
    "ad": "Ike Nweke",
    "takim": "KİPAŞ K.B.B.",
    "pm": 177,
-   "fark": 150,
+   "fark": 154,
    "mac": 17,
    "ulke": "ABD"
   },
@@ -25477,7 +25477,7 @@
    "ad": "Brandon Jefferson",
    "takim": "KİPAŞ K.B.B.",
    "pm": 151,
-   "fark": 150,
+   "fark": 154,
    "mac": 17,
    "ulke": "ABD"
   },
@@ -25486,7 +25486,7 @@
    "ad": "Koray Çekici",
    "takim": "KİPAŞ K.B.B.",
    "pm": 141,
-   "fark": 150,
+   "fark": 154,
    "mac": 17,
    "ulke": "TÜRKİYE"
   },
@@ -25531,7 +25531,7 @@
    "ad": "Burak Gözeneli",
    "takim": "KİPAŞ K.B.B.",
    "pm": 105,
-   "fark": 150,
+   "fark": 154,
    "mac": 17,
    "ulke": "TÜRKİYE"
   },
@@ -25566,8 +25566,8 @@
    "id": "305920",
    "ad": "Batın Tuna",
    "takim": "KİPAŞ K.B.B.",
-   "pm": 98,
-   "fark": 145,
+   "pm": 102,
+   "fark": 149,
    "mac": 16,
    "ulke": "TÜRKİYE"
   },
@@ -25608,21 +25608,21 @@
    "ulke": "ABD"
   },
   {
-   "id": "384273",
-   "ad": "Rijad Aydın",
-   "takim": "GÖZTEPE ISONEM",
-   "pm": 89,
-   "fark": 94,
-   "mac": 17,
-   "ulke": "TÜRKİYE"
-  },
-  {
    "id": "51504",
    "ad": "Samet Geyik",
    "takim": "GAZİANTEP BASKETBOL",
    "pm": 86,
    "fark": 147,
    "mac": 15,
+   "ulke": "TÜRKİYE"
+  },
+  {
+   "id": "384273",
+   "ad": "Rijad Aydın",
+   "takim": "GÖZTEPE ISONEM",
+   "pm": 85,
+   "fark": 90,
+   "mac": 17,
    "ulke": "TÜRKİYE"
   },
   {
@@ -25720,7 +25720,7 @@
    "ad": "Ahmet Can Duran",
    "takim": "GÖZTEPE ISONEM",
    "pm": 66,
-   "fark": 94,
+   "fark": 90,
    "mac": 17,
    "ulke": "TÜRKİYE"
   },
@@ -25728,8 +25728,8 @@
    "id": "316467",
    "ad": "Emir Arda Sivas",
    "takim": "GÖZTEPE ISONEM",
-   "pm": 66,
-   "fark": 94,
+   "pm": 62,
+   "fark": 90,
    "mac": 17,
    "ulke": "TÜRKİYE"
   },
@@ -25756,7 +25756,7 @@
    "ad": "Deniz Çelen",
    "takim": "KİPAŞ K.B.B.",
    "pm": 57,
-   "fark": 145,
+   "fark": 149,
    "mac": 15,
    "ulke": "TÜRKİYE"
   },
@@ -25806,15 +25806,6 @@
    "ulke": "TÜRKİYE"
   },
   {
-   "id": "132341",
-   "ad": "Kaan Sarıaslan",
-   "takim": "GÖZTEPE ISONEM",
-   "pm": 51,
-   "fark": 141,
-   "mac": 17,
-   "ulke": "TÜRKİYE"
-  },
-  {
    "id": "132328",
    "ad": "Mehmet Fırat Alemdaroğlu",
    "takim": "GAZİANTEP BASKETBOL",
@@ -25840,6 +25831,15 @@
    "fark": 28,
    "mac": 12,
    "ulke": "ABD"
+  },
+  {
+   "id": "132341",
+   "ad": "Kaan Sarıaslan",
+   "takim": "GÖZTEPE ISONEM",
+   "pm": 47,
+   "fark": 137,
+   "mac": 17,
+   "ulke": "TÜRKİYE"
   },
   {
    "id": "116084",
@@ -25900,7 +25900,16 @@
    "ad": "Eray Büyükcangaz",
    "takim": "GÖZTEPE ISONEM",
    "pm": 41,
-   "fark": 94,
+   "fark": 90,
+   "mac": 17,
+   "ulke": "TÜRKİYE"
+  },
+  {
+   "id": "229233",
+   "ad": "Baran Avşar",
+   "takim": "KİPAŞ K.B.B.",
+   "pm": 41,
+   "fark": 154,
    "mac": 17,
    "ulke": "TÜRKİYE"
   },
@@ -25911,15 +25920,6 @@
    "pm": 37,
    "fark": -29,
    "mac": 13,
-   "ulke": "TÜRKİYE"
-  },
-  {
-   "id": "229233",
-   "ad": "Baran Avşar",
-   "takim": "KİPAŞ K.B.B.",
-   "pm": 37,
-   "fark": 150,
-   "mac": 17,
    "ulke": "TÜRKİYE"
   },
   {
@@ -25995,6 +25995,15 @@
    "ulke": "ABD"
   },
   {
+   "id": "782948",
+   "ad": "Kaya Bayram",
+   "takim": "KİPAŞ K.B.B.",
+   "pm": 29,
+   "fark": 71,
+   "mac": 10,
+   "ulke": "TÜRKİYE"
+  },
+  {
    "id": "25674",
    "ad": "Erdem İlter",
    "takim": "GAZİANTEP BASKETBOL",
@@ -26026,17 +26035,8 @@
    "ad": "Berke Atar",
    "takim": "GÖZTEPE ISONEM",
    "pm": 28,
-   "fark": 65,
+   "fark": 61,
    "mac": 14,
-   "ulke": "TÜRKİYE"
-  },
-  {
-   "id": "782948",
-   "ad": "Kaya Bayram",
-   "takim": "KİPAŞ K.B.B.",
-   "pm": 25,
-   "fark": 67,
-   "mac": 10,
    "ulke": "TÜRKİYE"
   },
   {
@@ -26055,6 +26055,15 @@
    "pm": 23,
    "fark": 7,
    "mac": 12,
+   "ulke": "TÜRKİYE"
+  },
+  {
+   "id": "381976",
+   "ad": "Karahan Efeoğlu",
+   "takim": "KİPAŞ K.B.B.",
+   "pm": 23,
+   "fark": 31,
+   "mac": 5,
    "ulke": "TÜRKİYE"
   },
   {
@@ -26089,7 +26098,7 @@
    "ad": "Fatih Cantitiz",
    "takim": "GÖZTEPE ISONEM",
    "pm": 21,
-   "fark": 81,
+   "fark": 77,
    "mac": 15,
    "ulke": "TÜRKİYE"
   },
@@ -26121,30 +26130,12 @@
    "ulke": "TÜRKİYE"
   },
   {
-   "id": "381976",
-   "ad": "Karahan Efeoğlu",
-   "takim": "KİPAŞ K.B.B.",
-   "pm": 19,
-   "fark": 27,
-   "mac": 5,
-   "ulke": "TÜRKİYE"
-  },
-  {
    "id": "218578",
    "ad": "Ömer Yasir Küçük",
    "takim": "KONYA BÜYÜKŞEHİR BELEDİYESİ SPOR",
    "pm": 17,
    "fark": 9,
    "mac": 12,
-   "ulke": "TÜRKİYE"
-  },
-  {
-   "id": "223176",
-   "ad": "Murat Can Esen",
-   "takim": "GÖZTEPE ISONEM",
-   "pm": 17,
-   "fark": 89,
-   "mac": 7,
    "ulke": "TÜRKİYE"
   },
   {
@@ -26218,6 +26209,15 @@
    "fark": 56,
    "mac": 12,
    "ulke": "ABD"
+  },
+  {
+   "id": "223176",
+   "ad": "Murat Can Esen",
+   "takim": "GÖZTEPE ISONEM",
+   "pm": 13,
+   "fark": 85,
+   "mac": 7,
+   "ulke": "TÜRKİYE"
   },
   {
    "id": "223836",
@@ -26490,15 +26490,6 @@
    "ulke": "TÜRKİYE"
   },
   {
-   "id": "786709",
-   "ad": "Deandre Pinckney",
-   "takim": "GÖZTEPE ISONEM",
-   "pm": 1,
-   "fark": 35,
-   "mac": 8,
-   "ulke": "ABD"
-  },
-  {
    "id": "454037",
    "ad": "Emir Boran Deldağ",
    "takim": "iLab BASKETBOL",
@@ -26623,6 +26614,15 @@
    "fark": 20,
    "mac": 3,
    "ulke": "TÜRKİYE"
+  },
+  {
+   "id": "786709",
+   "ad": "Deandre Pinckney",
+   "takim": "GÖZTEPE ISONEM",
+   "pm": -3,
+   "fark": 31,
+   "mac": 8,
+   "ulke": "ABD"
   },
   {
    "id": "395623",
@@ -27165,6 +27165,15 @@
    "ulke": "TÜRKİYE"
   },
   {
+   "id": "354964",
+   "ad": "Arda Özdoğan",
+   "takim": "KİPAŞ K.B.B.",
+   "pm": -31,
+   "fark": 171,
+   "mac": 16,
+   "ulke": "TÜRKİYE"
+  },
+  {
    "id": "378292",
    "ad": "Yiğit Yancı",
    "takim": "FENERBAHÇE GELİŞİM",
@@ -27252,15 +27261,6 @@
    "pm": -35,
    "fark": -24,
    "mac": 6,
-   "ulke": "TÜRKİYE"
-  },
-  {
-   "id": "354964",
-   "ad": "Arda Özdoğan",
-   "takim": "KİPAŞ K.B.B.",
-   "pm": -35,
-   "fark": 167,
-   "mac": 16,
    "ulke": "TÜRKİYE"
   },
   {
