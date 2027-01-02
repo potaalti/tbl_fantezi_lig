@@ -59,13 +59,19 @@
    "lig": "bsl",
    "hafta": 14,
    "tarih": "2027-01-02T20:30:00",
-   "durum": "oynanmadi",
+   "durum": "canli",
    "ev": "TOFAŞ",
    "dep": "BURSASPOR BASKETBOL",
-   "evSkor": null,
-   "depSkor": null,
+   "evSkor": "0",
+   "depSkor": "0",
    "salon": "Tofaş Spor Salonu",
-   "yayin": "beINSports"
+   "yayin": "beINSports",
+   "canliDurum": {
+    "periyot": 1,
+    "saat": "09:37",
+    "uzatma": false,
+    "hucum": "dep"
+   }
   },
   {
    "id": 346383,
