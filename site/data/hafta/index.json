@@ -10,101 +10,20 @@
   14,
   15,
   16,
-  17
+  17,
+  18
  ],
- "guncelHafta": 17,
- "guncelleme": "2027-01-02T14:28:36+00:00",
+ "guncelHafta": 18,
+ "guncelleme": "2027-01-02T14:39:56+00:00",
  "rehberGuncelleme": "2027-01-01T21:48:55+00:00",
  "macGunleri": [
-  "2026-12-25",
-  "2026-12-26",
-  "2026-12-27",
-  "2026-12-28",
   "2027-01-01",
   "2027-01-02",
-  "2027-01-03"
+  "2027-01-03",
+  "2027-01-09",
+  "2027-01-10"
  ],
  "macSaatleri": [
-  {
-   "tarih": "2026-12-25T19:00:00",
-   "bitti": true,
-   "lig": "bsl"
-  },
-  {
-   "tarih": "2026-12-26T13:00:00",
-   "bitti": true,
-   "lig": "bsl"
-  },
-  {
-   "tarih": "2026-12-26T14:00:00",
-   "bitti": true,
-   "lig": "tbl"
-  },
-  {
-   "tarih": "2026-12-26T15:30:00",
-   "bitti": true,
-   "lig": "tbl"
-  },
-  {
-   "tarih": "2026-12-26T15:30:00",
-   "bitti": true,
-   "lig": "bsl"
-  },
-  {
-   "tarih": "2026-12-26T16:00:00",
-   "bitti": true,
-   "lig": "tbl"
-  },
-  {
-   "tarih": "2026-12-26T16:00:00",
-   "bitti": true,
-   "lig": "tbl"
-  },
-  {
-   "tarih": "2026-12-26T16:30:00",
-   "bitti": true,
-   "lig": "tbl"
-  },
-  {
-   "tarih": "2026-12-26T18:00:00",
-   "bitti": true,
-   "lig": "tbl"
-  },
-  {
-   "tarih": "2026-12-26T18:00:00",
-   "bitti": true,
-   "lig": "bsl"
-  },
-  {
-   "tarih": "2026-12-26T20:30:00",
-   "bitti": true,
-   "lig": "bsl"
-  },
-  {
-   "tarih": "2026-12-27T15:00:00",
-   "bitti": true,
-   "lig": "tbl"
-  },
-  {
-   "tarih": "2026-12-27T15:30:00",
-   "bitti": true,
-   "lig": "bsl"
-  },
-  {
-   "tarih": "2026-12-27T18:00:00",
-   "bitti": true,
-   "lig": "tbl"
-  },
-  {
-   "tarih": "2026-12-27T18:00:00",
-   "bitti": true,
-   "lig": "bsl"
-  },
-  {
-   "tarih": "2026-12-28T19:00:00",
-   "bitti": true,
-   "lig": "bsl"
-  },
   {
    "tarih": "2027-01-01T19:00:00",
    "bitti": true,
@@ -184,6 +103,86 @@
    "tarih": "2027-01-03T18:00:00",
    "bitti": false,
    "lig": "bsl"
+  },
+  {
+   "tarih": "2027-01-09T13:00:00",
+   "bitti": false,
+   "lig": "bsl"
+  },
+  {
+   "tarih": "2027-01-09T14:00:00",
+   "bitti": false,
+   "lig": "tbl"
+  },
+  {
+   "tarih": "2027-01-09T15:00:00",
+   "bitti": false,
+   "lig": "tbl"
+  },
+  {
+   "tarih": "2027-01-09T15:30:00",
+   "bitti": false,
+   "lig": "bsl"
+  },
+  {
+   "tarih": "2027-01-09T16:00:00",
+   "bitti": false,
+   "lig": "tbl"
+  },
+  {
+   "tarih": "2027-01-09T16:00:00",
+   "bitti": false,
+   "lig": "tbl"
+  },
+  {
+   "tarih": "2027-01-09T16:30:00",
+   "bitti": false,
+   "lig": "tbl"
+  },
+  {
+   "tarih": "2027-01-09T18:00:00",
+   "bitti": false,
+   "lig": "bsl"
+  },
+  {
+   "tarih": "2027-01-09T20:30:00",
+   "bitti": false,
+   "lig": "bsl"
+  },
+  {
+   "tarih": "2027-01-10T13:00:00",
+   "bitti": false,
+   "lig": "bsl"
+  },
+  {
+   "tarih": "2027-01-10T15:30:00",
+   "bitti": false,
+   "lig": "bsl"
+  },
+  {
+   "tarih": "2027-01-10T16:00:00",
+   "bitti": false,
+   "lig": "tbl"
+  },
+  {
+   "tarih": "2027-01-10T16:30:00",
+   "bitti": false,
+   "lig": "tbl"
+  },
+  {
+   "tarih": "2027-01-10T18:00:00",
+   "bitti": false,
+   "lig": "bsl"
+  },
+  {
+   "tarih": "2027-01-10T19:00:00",
+   "bitti": false,
+   "lig": "tbl"
+  },
+  {
+   "tarih": "2027-01-10T20:30:00",
+   "bitti": false,
+   "lig": "bsl"
   }
  ],
  "maclar": {
@@ -224,11 +223,11 @@
     33,
     34
    ],
-   "guncel": 17,
-   "guncelBitti": true,
+   "guncel": 18,
+   "guncelBitti": false,
    "siradaki": {
-    "hafta": 18,
-    "gosterim": "2026-12-31T00:00:00+03:00"
+    "hafta": 19,
+    "gosterim": "2027-01-07T00:00:00+03:00"
    }
   },
   "bsl": {
@@ -264,16 +263,16 @@
     29,
     30
    ],
-   "guncel": 13,
-   "guncelBitti": true,
+   "guncel": 14,
+   "guncelBitti": false,
    "siradaki": {
-    "hafta": 14,
-    "gosterim": "2026-12-31T00:00:00+03:00"
+    "hafta": 15,
+    "gosterim": "2027-01-07T00:00:00+03:00"
    }
   }
  },
  "siradaki": {
-  "hafta": 18,
-  "gosterim": "2026-12-31T00:00:00+03:00"
+  "hafta": 19,
+  "gosterim": "2027-01-07T00:00:00+03:00"
  }
 }

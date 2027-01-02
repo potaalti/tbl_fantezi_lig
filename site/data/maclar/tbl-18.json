@@ -7,39 +7,57 @@
    "lig": "tbl",
    "hafta": 18,
    "tarih": "2027-01-02T16:00:00",
-   "durum": "oynanmadi",
+   "durum": "canli",
    "ev": "OGM ORMANSPOR",
    "dep": "BÜYÜKÇEKMECE BASKETBOL",
-   "evSkor": null,
-   "depSkor": null,
+   "evSkor": "77",
+   "depSkor": "81",
    "salon": "M. Sait Zarifoğlu Spor Salonu",
-   "yayin": "Youtube / TBF TV"
+   "yayin": "Youtube / TBF TV",
+   "canliDurum": {
+    "periyot": 4,
+    "saat": "00:28",
+    "uzatma": false,
+    "hucum": "ev"
+   }
   },
   {
    "id": 346050,
    "lig": "tbl",
    "hafta": 18,
    "tarih": "2027-01-02T16:00:00",
-   "durum": "oynanmadi",
+   "durum": "canli",
    "ev": "MKE ANKARAGÜCÜ",
    "dep": "YALOVA HAREM SPOR",
-   "evSkor": null,
-   "depSkor": null,
+   "evSkor": "80",
+   "depSkor": "82",
    "salon": "Mamak Belediyesi Hidayet Türkoğlu Spor Salonu",
-   "yayin": "Youtube / TBF TV"
+   "yayin": "Youtube / TBF TV",
+   "canliDurum": {
+    "periyot": 4,
+    "saat": "00:51",
+    "uzatma": false,
+    "hucum": "ev"
+   }
   },
   {
    "id": 346048,
    "lig": "tbl",
    "hafta": 18,
    "tarih": "2027-01-02T16:30:00",
-   "durum": "oynanmadi",
+   "durum": "canli",
    "ev": "KİPAŞ K.B.B.",
    "dep": "GÖZTEPE ISONEM",
-   "evSkor": null,
-   "depSkor": null,
+   "evSkor": "45",
+   "depSkor": "34",
    "salon": "Kahramanmaraş Merkez Spor Salonu",
-   "yayin": "HT SPOR"
+   "yayin": "HT SPOR",
+   "canliDurum": {
+    "periyot": 2,
+    "saat": "00:00",
+    "uzatma": false,
+    "hucum": null
+   }
   },
   {
    "id": 346053,
